@@ -1,0 +1,16 @@
+{
+  "rows": 1700,
+  "full_rows": 900,
+  "unique_seeds": 100,
+  "unique_days": 100,
+  "summary_checks": 102,
+  "summary_all_agree": true,
+  "false_alarm_denominator": "Healthy trials only; any within-attack off-window alarm is reported separately",
+  "uncertain": "any uncertain time step in day, not final abstention and not 1-coverage",
+  "limitations": [
+    "Days share a historical tariff series and assumed generative model",
+    "A0/A1/A2/A3 ablations paired by seed and case",
+    "No same-condition evaluation of original Fig5 versus improved algorithm",
+    "No human A/B effect estimate without research sessions"
+  ]
+}

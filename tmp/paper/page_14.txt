@@ -1,0 +1,129 @@
+to the relationship between price and temperature. Specifically, the 
+gauge summarised this relationship and acted as a visual indicator of an 
+attack (with red sections communicating to a user if their price sensi­
+tivity was abnormally high, or low). Guided by the helper tool, many 
+participants used the gauge as a shortcut to initially glean if there was an 
+attack. Nonetheless, while using Squid three participants activated the 
+gauge’s red sections as part of their normal heating practices. Two of 
+them, whose gauge was sometimes pointing to red, used this as a pri­
+mary method to detect attacks showing little recognition of how the 
+gauge reflected what constituted as normal for their household. 
+Similarly, others only considered the baseline model adequate due to its 
+target temperature, ignoring or misinterpreting the unusual price 
+sensitivity indicated by the gauge. In relying on this indicator, it was 
+thus critical to have some prior understanding of how it reacted in 
+response to one’s everyday living, which Carrie expressed: “The gauge 
+was and wasn’t useful because I think, also, I was setting the temperature. It 
+was saying I was very sensitive to price changes so it was quite often across in 
+the red and that’s partly… I guess, if you were using the system in reality, 
+you’d set it to hit the temperature you would want and I thought… I think 
+that’s where I found things a bit difficult to spot because it was often in the 
+red”.
+6.3.2. Lack of prior knowledge to inform price benchmarks
+The price dimension of the AI model also raised challenges as par­
+ticipants entered the research without any prior price benchmarks, in 
+support of decision making. This gap was negotiated in several ways. 
+Lacking a reference point, twelve participants reported looking for ir­
+regularities in the temperatures, discarding price altogether. Theo 
+captured this idea arguing that “I just found it too abstract about what 
+represented high and low for a given time of day.” Two participants, Sam 
+and Kevin, who were not responsible for their heating bills and thus had 
+little engagement with energy prices, shared extreme or inaccurate as­
+sumptions of benchmarks for assessing price irregularity: “I know pretty 
+much the prices that it should be, it shouldn’t be £1 or £100 or whatever” 
+[Sam]. Recognising her limited knowledge of prices, and informed by 
+the initial training, Simone employed the side panel to develop an 
+ongoing understanding of the price ranges.
+With most noting a lack of understanding in price benchmarks and 
+their ranges, A3 was the least detected attack, which Ender explained “I 
+don’t know the numbers. I mean, 20, it can be okay, but 50, maybe it can be, I 
+don’t know. I mean, I don’t have a reference point, so probably I would never 
+[…] detect that (A3)”. Moreover, it is noteworthy that three participants 
+reported noticing the low temperatures, reaching the conclusion that the 
+high prices they observed offered a plausible explanation for the attack: 
+“So I checked the overall temperature/price ratio and I thought,’maybe it’s 
+thinking the price is really high so it had to make it like 7C◦’, so I was thinking 
+it’s the logic of the AI, basically” [Maya]. Given the plausibility of the high 
+prices observed in A3, even those who triggered the helper tool upon 
+observing the attack, such as Simone, reported experiencing doubt. The 
+interviews also highlighted a second challenge relating to the expect­
+edness of A3. Several participants expressed surprise when hearing or 
+corroborating the price attack. As two of them shared, this was due to 
+the regulation they expected on energy pricing, and thus their reliance 
+on the provider in how they were billed, which extended to Squid.
+6.3.3. Actions for resolving uncertainty and anxiety
+During the study, five households reported eight false positives 
+against 48 correct diagnoses. The false positives were partly caused by 
+the ambiguity introduced when using the baseline AI models as dis­
+cussed under 6.3.1. However, there were a range of other reasons 
+leading participants to suspect an attack. In several households there 
+were standard hardware issues that occasionally triggered more buzzing 
+in the smart valve, creating confusion since buzzing was an auditory cue 
+of a cyber-attack. Another household felt the room was colder than 
+normal, which was caused by the physical distance between the Squid’s 
+valve temperature reading (that was attached to the heat source) and the 
+central thermostat that was in a different room requiring the thermostat 
+to be set higher than expected to align with one’s sensory preferences. 
+All of those experiencing a false positive successfully used the helper 
+tool to establish that these events were not cyber-attacks.
+Alongside the helper tool’s value in these occasions, the action of 
+resetting the infected profile emerged as particularly important. As 
+reported in 6.3.2, all the households used the reset button following 
+their suspicion of an attack. This provided some respite before they 
+could engage with the procedures of the helper tool. According to 
+Wendy and Naadir, the ability to act alleviated their anxiety, with 
+Ernesto discussing the profile reset as a “low-cost action.” Additionally, 
+a few participants used this action to resolve uncertainty. The reset 
+button was vital when participants were unsure if there was an 
+unfolding attack, such as in the case of Ender whose gauge had a fault 
+during the A2 attack using the button to restore the system back to its 
+original state and thus verify the attack. After receiving a false positive 
+outcome from the helper tool, the reset button was also used by Carrie to 
+ease her own anxiety: “I think I’d got into my head that you needed to reset 
+to be safe and sure, put everything back and then you can start again.”
+7. Discussion
+This research set out to explore a new cybersecurity intervention 
+designed to support users to recognise, understand, and address integ­
+rity cyber-attacks on the AI component of a smart device, using an AI- 
+enabled heating system called Squid as an exemplar to inform the 
+intersection of AI domestic technologies and cybersecurity. Below we 
+reflect on the design implications suggested by our findings. We draw 
+from lessons learned in the context of Squid to inform other AI-enabled 
+devices used in the home which could be vulnerable to similar attacks. 
+We are careful to situate our findings within the context and limitations 
+of this research. An important point of consideration is that the proposed 
+scenario did not involve sensitive personal data, making the conse­
+quences of an attack potentially less concerning than other AI-enabled 
+devices such as voice assistants or cameras. Additionally, participants 
+were primed to proactively look for attacks, whereas real-world users 
+are unlikely to be regularly checking for cyber-attacks. Therefore, in this 
+section we consider what we can learn given our research design.
+7.1. Multimodal indicators are effective at raising attention to cyber- 
+attacks
+Previous research has highlighted that AI-enabled device malfunc­
+tions and unexpected technology behaviours (Huijts et al., 2023; Ros­
+tami et al., 2022) introduce inherent ambiguities and consequently pose 
+challenges for users, who justifiably struggle to differentiate them from 
+cyber-attacks. It is thus crucial to design perceivable indicators that can 
+make users aware of a potential cyber-attack (Kuzlu et al., 2021), but 
+what these may be for AI attacks and how salient they should be for users 
+to detect them remains an open question.
+Our study advances this research gap by demonstrating that the vi­
+sual indicators (some reliant on Explainable AI techniques e.g., the 
+gauge, the notification log), were particularly effective and valuable to 
+the participants, supported by the fact that A1 and A2 were identified 
+most of the time. However, it was also observed that these were rarely 
+perceived in isolation. Instead, participants relied on diverse combina­
+tions of indicators – a finding we return to in 7.3. Whereas designing 
+multiple visual indicators may be one approach to mitigate cyber- 
+attacks, it is also important to recognise that oftentimes visual in­
+dicators can be explicitly crafted to hide in plain sight as part of the 
+attack (Comiter, 2019; Kuzlu et al., 2021), which suggests the impor­
+tance of considering the introduction of other modalities.
+Speaking to this question, it is instructive to consider the effective­
+ness of the sensory and auditory indicators activated during the cyber- 
+attacks simulated in the study, and the trade-offs we identified. The 
+sensory indicator (i.e., feeling cold) enhanced the cyber-attack detection 
+A. Vasalou et al.                                                                                                                                                                                                                                
+Computers & Security 148 (2025) 104112 
+14 

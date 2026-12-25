@@ -1,0 +1,7 @@
+﻿metric,n,mean,std,median,iqr,limitation
+a1_mae_ca_ngay,5,1.9607811975884168,0.017849580060357865,1.9529724357576834,0.024567285995151344,"Post-poisoning model applied retrospectively; A3 repeated identical condition, no independent A3 uncertainty"
+a2_mae_ca_ngay,5,2.1453668363305107,0.007361139426278255,2.1429640218959793,0.0016401537949812806,"Post-poisoning model applied retrospectively; A3 repeated identical condition, no independent A3 uncertainty"
+a3_mae_ca_ngay,5,0.5153613887543113,0.0,0.5153613887543113,0.0,"Post-poisoning model applied retrospectively; A3 repeated identical condition, no independent A3 uncertainty"
+a1_mae_profile,5,9.4117497484244,0.08567798428971746,9.374267691636879,0.11792297277672326,"Post-poisoning model applied retrospectively; A3 repeated identical condition, no independent A3 uncertainty"
+a2_mae_profile,5,10.297760814386452,0.03533346924613523,10.2862273051007,0.007872738215905173,"Post-poisoning model applied retrospectively; A3 repeated identical condition, no independent A3 uncertainty"
+a3_mae_trong_5_gio,5,2.473734666020694,0.0,2.473734666020694,0.0,"Post-poisoning model applied retrospectively; A3 repeated identical condition, no independent A3 uncertainty"

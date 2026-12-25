@@ -1,0 +1,13 @@
+﻿question,recorded_choice,normalized
+C1,Có,YES
+C1,Không,NO
+C1,Không chắc chắn,UNCERTAIN
+C2,A1 — Dữ liệu nhiệt độ giả có dấu vết trong nhật ký,A1
+C2,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,A2
+C2,A3 — Giá điện đầu vào có thể bị sửa,A3
+C2,Không có tấn công,NONE
+C2,Không đủ thông tin để kết luận,UNDETERMINED
+C3,Reset profile sưởi bị ảnh hưởng,reset
+C3,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện,manual
+C3,Không reset; theo dõi hoặc kiểm tra thêm,monitor
+C3,Nhờ người có chuyên môn hỗ trợ,support

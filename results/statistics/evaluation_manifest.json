@@ -1,0 +1,45 @@
+{
+  "seed": 2026,
+  "bootstrap_resamples": 10000,
+  "source_hashes": {
+    "data\\raw\\csv_agile_C_London.csv": "bc3f855b56b0a67ccda9730a51f35ed857bfa347781039312f4980b913b1217b",
+    "data\\processed\\octopus_london_2019.csv": "b9f97b47d2e8691250950dd5c3293616c9619433bdee32d72ffca46a77dc81ea",
+    "results\\khao_sat\\khao_sat_goc_an_danh.csv": "f1182a4c214adfc61b990080c58c0d59f417bac46cebffeada1e7e485d827fbb",
+    "results\\helper_cai_tien\\tung_luot.csv": "4a6eb85a039b30f5c1a3cf2ba5c0e8267818ae559dab7717ed3aeb4668823a54"
+  },
+  "source_unchanged": true,
+  "survey": {
+    "participants": 19,
+    "responses": 152,
+    "duplicates": 0,
+    "missing_answers": {
+      "C1": 0,
+      "C2": 0,
+      "C3": 0
+    },
+    "complete_people": 19,
+    "helper_evaluated": 0,
+    "helper_not_evaluable": 8,
+    "timeline": "NOT_EVALUABLE: no interaction timestamps or linked actions in original survey",
+    "ab": "No verified research A/B sessions available",
+    "binary_detection": {
+      "n": 152,
+      "evaluated_n": 122,
+      "unknown_n": 30,
+      "tp": 55,
+      "tn": 21,
+      "fp": 10,
+      "fn": 36,
+      "accuracy": 0.6229508196721312,
+      "strict_accuracy": 0.5,
+      "precision": 0.8461538461538461,
+      "recall": 0.6043956043956044,
+      "f1": 0.7051282051282052,
+      "specificity": 0.6774193548387096,
+      "false_positive_rate": 0.3225806451612903,
+      "false_negative_rate": 0.3956043956043956,
+      "coverage": 0.8026315789473685,
+      "insufficient_information_rate": 0.19736842105263158
+    }
+  }
+}

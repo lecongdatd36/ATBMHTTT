@@ -1,0 +1,339 @@
+=== SLIDE 1 ===
+Giảng viên hướng dẫn  ................................................
+Sinh viên thực hiện  .....................................................
+Mã số sinh viên  ...........................     Lớp  .....................
+TRƯỜNG ĐẠI HỌC TÀI NGUYÊN VÀ MÔI TRƯỜNG THÀNH PHỐ HỒ CHÍ MINH
+AN NINH MẠNG TRONG NHÀ THÔNG MINH
+HỆ THỐNG SƯỞI SQUID VÀ VAI TRÒ CỦA NGƯỜI DÙNG
+KHOA CÔNG NGHỆ THÔNG TIN
+=== SLIDE 2 ===
+1. Giới thiệu – Khi nào phòng lạnh là dấu hiệu của sự cố?
+Hệ sinh thái Squid (Hình 1, trang 4)
+Squid học cách người dùng điều chỉnh nhiệt độ theo giá năng lượng. Khi giá tăng, hệ thống có thể chủ động giảm nhiệt độ để tiết kiệm chi phí.
+Nếu phòng lạnh hơn thường lệ, người dùng dựa vào đâu để phân biệt quyết định hợp lý của AI với một sự cố?
+=== SLIDE 3 ===
+1. 
+Giới
+ 
+thiệu
+ — 
+Bảng
+ 
+tổng
+ 
+hợp
+ 
+các
+ 
+nghiên
+ 
+cứu
+ 
+liên
+ 
+quan
+ 
+tiêu
+ 
+biểu
+{5940675A-B579-460E-94D1-54222C63F5DA}
+Công trình (Tác giả, Năm)
+Tạp chí / Hội nghị
+Đóng góp / Phương pháp chính
+Hạn chế / Điểm mở
+Mã số DOI
+Vasalou et al. (2025) [Bài báo gốc]
+Computers & Security, 148, 104112
+Thử nghiệm Squid tại 10 hộ. Đánh giá cách người dùng nhận biết và xử lý sự cố AI.
+Chỉ thử trên một hệ thống sưởi. Tác giả không có quyền chia sẻ dữ liệu.
+10.1016/
+j.cose.2024.104112
+Vasalou et al. (2024)
+International Journal of Human-Computer Studies
+Nghiên cứu 11 hộ để tìm hiểu cách thói quen sinh hoạt ảnh hưởng đến việc dùng AI điều khiển sưởi.
+Tập trung vào nhu cầu giữ ấm. Chưa đo khả năng nhận biết sự cố AI.
+10.1016/
+j.ijhcs.2024.103245
+Alan et al. (2016)
+ACM CHI 2016
+So sánh ba thiết kế điều nhiệt theo giá năng lượng và sở thích tại 30 hộ ở Anh trong một tháng.
+Cần đánh giá thêm cách người dùng phản ứng khi dữ liệu giá sai.
+10.1145/
+2858036.2858222
+Turner et al. (2022)
+Proceedings of the ACM on Human-Computer Interaction, 6 (CSCW2)
+Khảo sát 553 phụ huynh và phỏng vấn 25 gia đình ở Anh về bảo mật nhà thông minh.
+Khảo sát và phỏng vấn chưa cho biết người dùng xử lý sự cố thực tế ra sao.
+10.1145/3555159
+Turner et al. (2021)
+HAISA 2021, IFIP AICT, tập 613
+Phân tích lời khuyên về bảo mật mà người dùng thiết bị nhà thông minh có thể tìm thấy trên mạng.
+Cần kiểm tra hiệu quả của hướng dẫn ngay trong ứng dụng khi có sự cố.
+10.1007/
+978-3-030-81111-2_10
+=== SLIDE 4 ===
+1. Giới thiệu – Nguồn dữ liệu và kịch bản nghiên cứu
+{5940675A-B579-460E-94D1-54222C63F5DA}
+Dữ liệu
+Nguồn
+Thời gian
+Quan sát
+Ảnh hưởng
+Vai trò
+Giá năng lượng
+Octopus Energy
+2019, mỗi 30 phút
+Giá theo khung giờ
+Thay đổi dự báo
+Đầu vào của AI
+Sở thích
+Người dùng
+Khi điều chỉnh
+Nhiệt độ đã chọn
+Cập nhật hồ sơ
+Học sở thích
+A1
+Mô phỏng của tác giả
+Đến khi xử lý
+Nhiều bản ghi lạ
+Nhiệt độ thấp
+Đánh giá nhận biết
+A2
+Mô phỏng của tác giả
+Đến khi xử lý
+Ít dấu hiệu hơn A1
+Nhiệt độ thấp
+Đánh giá chẩn đoán
+A3
+Mô phỏng của tác giả
+5 giờ
+Giá cao bất thường
+Nhiệt độ thấp tạm thời
+Đánh giá xử lý
+=== SLIDE 5 ===
+1. Giới thiệu – Khó khăn khi nhận biết bất thường
+Nhiệt độ bình thường thay đổi theo từng hộ
+Mỗi lần người dùng chỉnh nhiệt độ, Squid học thêm về sở thích của họ. Cùng một mức giá có thể dẫn đến các mức nhiệt khác nhau giữa các hồ sơ.
+Người dùng thiếu mốc so sánh giá
+Khi giá tăng, nhiệt độ mục tiêu có thể giảm đúng theo thiết kế. Người dùng khó biết mức giá hiện tại có hợp lý nếu chỉ nhìn một con số.
+Câu hỏi cho đồ án
+Nếu giao diện đặt giá hiện tại cạnh giá các ngày trước và hiển thị dự báo của AI, người dùng có thêm căn cứ nào để kiểm tra một cảnh báo?
+=== SLIDE 6 ===
+1. Giới thiệu – Vì sao người dùng dễ xử lý sai?
+Cùng một biểu hiện có thể có nhiều nguyên nhân
+Cả ba tình huống đều khiến phòng lạnh đi. Với A1 và A2, hồ sơ đã thay đổi. Với A3, dữ liệu giá chỉ sai trong một khoảng thời gian.
+Thói quen đặt lại hồ sơ
+Trong khoảng một phần ba số lần xảy ra sự cố, người tham gia đặt lại hồ sơ trước khi dùng công cụ hỗ trợ. Cách này không giải quyết được nguyên nhân của A3.
+Hướng cải tiến đề xuất
+Trước khi người dùng xác nhận, giao diện nên giải thích thao tác sẽ thay đổi điều gì và khi nào cần dạy lại sở thích cho AI.
+=== SLIDE 7 ===
+2. Mục tiêu nghiên cứu
+Mục tiêu của bài báo
+Nghiên cứu cách người dùng bảo vệ hệ thống sưởi tích hợp AI trong sinh hoạt hằng ngày.
+1. Loại sự cố nào dễ nhận biết nhất? Dấu hiệu nào giúp người dùng phát hiện?
+2. Người dùng kết hợp giao diện Squid và công cụ hỗ trợ như thế nào để xử lý sự cố?
+3. Người dùng làm gì khi chưa chắc AI có hoạt động đúng hay không?
+Mục tiêu lập trình của đồ án
+Xây dựng bản mô phỏng có thể giải thích dự báo nhiệt độ và so sánh các cách phát hiện bất thường trên cùng một tập kiểm thử.
+=== SLIDE 8 ===
+3. Dữ liệu và phương pháp – Nghiên cứu tại 10 hộ gia đình
+Hình 2. Lịch sưởi và bảng điều khiển Squid (trang 5).
+Giai đoạn làm quen
+Các hộ sử dụng Squid trong 3 tuần. Một hộ chỉ có 2 tuần do hạn chế về lịch trình.
+Giai đoạn đánh giá
+Trong 4 tuần, mỗi hộ trải nghiệm 6 sự cố mô phỏng, mỗi loại xuất hiện 2 lần.
+Dữ liệu thu thập
+Nhóm nghiên cứu đối chiếu nhật ký hệ thống với ghi chép và phỏng vấn người tham gia.
+=== SLIDE 9 ===
+3. Dữ liệu và phương pháp – Kiến trúc bản mô phỏng đề xuất
+Dữ liệu đầu vào
+Chương trình Python tạo chuỗi giá và nhiệt độ người dùng chọn cho từng hồ sơ.
+Dự báo và giám sát
+Mô hình Bayes dự báo nhiệt độ. Bộ giám sát so sánh giá trị quan sát với khoảng dự đoán.
+Giao diện Streamlit
+Người dùng xem biểu đồ và kiểm tra nguyên nhân trước khi chọn cách xử lý.
+Giá năng lượng và hồ sơ người dùng
+Hồi quy tuyến tính Bayes
+Giải thích dự báo
+Đồ thị giá và nhiệt độ
+Giám sát bất thường
+Sai lệch so với dự báo
+Giao diện Streamlit và công cụ hỗ trợ
+Người dùng xem bằng chứng và chọn cách xử lý
+Kiến trúc đề xuất cho đồ án cuối kỳ
+=== SLIDE 10 ===
+3. Dữ liệu và phương pháp – Hồi quy tuyến tính Bayes
+T = β₀ + β₁P + ε
+P là giá năng lượng. T là nhiệt độ mục tiêu, còn ε là sai số.
+β₀ biểu thị nhiệt độ mong muốn khi giá bằng 0. β₁ cho biết nhiệt độ thay đổi bao nhiêu khi giá tăng một đơn vị.
+Hồ sơ mặc định
+Squid bắt đầu ở 22°C với độ nhạy giá trung bình. Mỗi lần người dùng chỉnh nhiệt độ, mô hình cập nhật ước lượng.
+Hình 3. Squid hiển thị lịch nhiệt độ, độ nhạy giá, khoảng bất định 99% và nhật ký quyết định (trang 5).
+=== SLIDE 11 ===
+3. Dữ liệu và phương pháp – Kế hoạch kiểm thử của đồ án
+{5940675A-B579-460E-94D1-54222C63F5DA}
+Thử nghiệm
+Dữ liệu
+Phương pháp
+Đối chứng
+Chỉ số
+Mục đích
+Dự báo
+Nhiệt độ mô phỏng
+Hồi quy Bayes
+Hồi quy tuyến tính
+MAE, RMSE (°C)
+Đo sai số nhiệt độ
+Độ bất định
+Giai đoạn bình thường
+Khoảng dự đoán 99%
+Mức 99% kỳ vọng
+Tỷ lệ bao phủ
+Kiểm tra độ tin cậy
+Bất thường
+Các mẫu giống A1–A3
+Isolation Forest
+Ngưỡng sai số
+Precision, Recall, F1
+So sánh khả năng phát hiện
+Báo nhầm
+Thay đổi hợp lệ
+Khoảng dự đoán
+Ngưỡng cố định
+Tỷ lệ báo nhầm
+Đo ảnh hưởng đến người dùng
+Tính ổn định
+Nhiều lần sinh dữ liệu
+Cùng cấu hình
+Chia theo thời gian
+Độ lệch chuẩn F1
+Kiểm tra độ ổn định
+=== SLIDE 12 ===
+4. Kết quả thực nghiệm – Tỷ lệ theo từng loại sự cố trong bài gốc
+{5940675A-B579-460E-94D1-54222C63F5DA}
+Kịch bản
+Số lần
+Nhận biết
+Chẩn đoán đúng
+Xử lý đúng
+Thời gian ảnh hưởng
+Nguyên nhân
+Cách xử lý
+A1
+20
+100%
+90%
+93%
+Đến khi xử lý
+Hồ sơ sai
+Đặt lại hồ sơ
+A2
+20
+95%
+45%
+93%
+Đến khi xử lý
+Hồ sơ sai
+Đặt lại hồ sơ
+A3
+20
+40%
+10%
+0%
+5 giờ
+Giá sai
+Chế độ thủ công
+Chênh lệch A1 và A2
+0
+5 điểm %
+45 điểm %
+0 điểm %
+Cùng kéo dài
+Cùng loại
+Cùng cách
+Chênh lệch A1 và A3
+0
+60 điểm %
+80 điểm %
+93 điểm %
+Khác nhau
+Khác loại
+Khác cách
+Nguồn số liệu từ Hình 6 (trang 10). Hai dòng cuối tính chênh lệch theo điểm phần trăm. Các tỷ lệ phản ánh hành vi người dùng, không đo độ chính xác của mô hình dự báo.
+=== SLIDE 13 ===
+4. Kết quả thực nghiệm – Dấu hiệu giúp người dùng nhận ra sự cố
+Hình 4, trang 7
+A1 dễ nhận biết nhất
+Nhật ký xuất hiện nhiều mức nhiệt thấp bất thường. Đồng hồ độ nhạy chuyển sang vùng đỏ.
+A3 khó nhận biết hơn
+Người dùng phải so sánh giá với các ngày khác để biết vì sao nhiệt độ giảm.
+=== SLIDE 14 ===
+4. Kết quả thực nghiệm – Cách người dùng chẩn đoán bằng Helper Tool
+Hình 5, trang 7
+Vì sao chẩn đoán dễ sai?
+Khi đã quen với thao tác đặt lại hồ sơ, một số người trả lời nhanh các câu hỏi và thường đi theo nhánh A1.
+Hệ quả với A2
+Dù chỉ 45% trường hợp có chẩn đoán đúng, tỷ lệ xử lý đúng vẫn đạt 93% vì A1 và A2 có cùng cách khắc phục.
+=== SLIDE 15 ===
+4. Kết quả thực nghiệm – Kết quả của từng hộ gia đình
+Hình 6, trang 10
+Mỗi hàng tương ứng với một hộ
+Ba nhóm cột lần lượt thể hiện việc nhận biết, chẩn đoán bằng công cụ và hành động xử lý.
+Năm hộ nhận ra A3 ít nhất một lần
+Chỉ ba hộ nhận ra cả hai lần. Năm hộ cũng từng báo nhầm ít nhất một lần trong thời gian nghiên cứu.
+=== SLIDE 16 ===
+4. Kết quả thực nghiệm – Người dùng làm gì sau khi nhận thấy bất thường?
+Hình 7, trang 12
+Trình tự thao tác
+Dấu sao trên dòng thời gian cho biết người dùng đã đặt lại hồ sơ trước khi dùng công cụ hỗ trợ.
+Sau khi đặt lại hồ sơ
+Tám trong mười hộ không thường xuyên dạy lại sở thích cho AI. Vì vậy, hệ thống có thể tiếp tục dùng mức mặc định.
+Hàm ý thiết kế
+Giao diện nên cho biết hồ sơ nào vừa thay đổi và khi nào người dùng cần điều chỉnh lại nhiệt độ.
+=== SLIDE 17 ===
+5. Thảo luận – Từ kết quả bài báo đến đề xuất lập trình
+{5940675A-B579-460E-94D1-54222C63F5DA}
+Vấn đề
+Bài báo Squid
+Đồ án đề xuất
+Cách đánh giá
+Dự báo nhiệt độ
+Mô hình học từ lựa chọn của từng hộ.
+Dùng BayesianRidge để xấp xỉ quan hệ giá và nhiệt độ.
+So sánh MAE và RMSE trên dữ liệu tương lai.
+Giải thích AI
+Squid hiển thị độ nhạy với giá.
+Hiển thị hệ số hồi quy và khoảng dự đoán.
+Kiểm tra dự báo khi giá thay đổi.
+Nhận biết A3
+Người dùng nhận ra 40% số lần A3 xuất hiện.
+Hiển thị giá lịch sử bên cạnh giá hiện tại.
+Đo Recall của bộ giám sát riêng cho A3 mô phỏng.
+Cảnh báo nhầm
+Năm hộ từng báo nhầm.
+Thêm các thay đổi hợp lệ vào dữ liệu kiểm thử.
+Đo tỷ lệ báo nhầm trong thời gian bình thường.
+Hỗ trợ xử lý
+Người dùng hay đặt lại hồ sơ.
+Giải thích tác dụng của từng lựa chọn.
+Cần thử nghiệm với người dùng để đo hiệu quả.
+=== SLIDE 18 ===
+6. Giới hạn nghiên cứu và 7. Kết luận
+6. Giới hạn nghiên cứu
+Nghiên cứu chỉ gồm 10 hộ sử dụng một hệ thống sưởi. Nhóm tác giả đã hướng dẫn trước bằng tình huống A1, nên kinh nghiệm này có thể ảnh hưởng đến cách người dùng xử lý các tình huống sau.
+Tác giả không có quyền chia sẻ dữ liệu. Bản mô phỏng chỉ có thể kiểm tra thuật toán trên dữ liệu tự tạo. Để đánh giá tác động của giao diện, cần thử nghiệm với người dùng.
+7. Kết luận
+Người dùng nhận ra 95% số lần xảy ra A2 nhưng chỉ chẩn đoán đúng 45%. Với A3, không trường hợp nào có hành động xử lý đúng theo Hình 6.
+Giao diện cần giúp người dùng phân biệt thay đổi trong hồ sơ với biến động giá trước khi chọn cách xử lý.
+=== SLIDE 19 ===
+TÀI LIỆU THAM KHẢO
+[1] Vasalou et al. (2025). Doing cybersecurity at home: A human-centred approach for mitigating attacks in AI-enabled home devices. Computers & Security, 148, 104112.  
+10.1016/j.cose.2024.104112
+[2] Vasalou et al. (2024). In pursuit of thermal comfort: An exploration of smart heating in everyday life. International Journal of Human-Computer Studies.  
+10.1016/j.ijhcs.2024.103245
+[3] Alan et al. (2016). It is too Hot: An In-Situ Study of Three Designs for Heating. ACM CHI 2016, 5262–5273.  
+10.1145/2858036.2858222
+[4] Turner et al. (2022). “You Just Assume It Is In There, I Guess”: UK Families’ Application And Knowledge Of Smart Home Cyber Security. Proceedings of the ACM on Human-Computer Interaction, 6 (CSCW2), 269.  
+10.1145/3555159
+[5] Turner et al. (2021). When Googling It Doesn’t Work: The Challenge of Finding Security Advice for Smart Home Devices. HAISA 2021, 115–126.  
+10.1007/978-3-030-81111-2_10

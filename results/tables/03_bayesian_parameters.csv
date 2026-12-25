@@ -1,0 +1,6 @@
+﻿profile,observations,theta0,theta1,beta0,price_ref,var00,var01,var11,noise_variance,source
+Profile_1,0,22.0,-0.1,22.8904,8.904,4.0,0.0,0.04,0.25,"Local assumed prior and saved observations, not original Squid coefficients"
+Profile_2,2,22.1507170105102,0.07750181801874911,21.460640822871255,8.904,0.5401042391940103,-0.09716205503122427,0.022536745220636537,0.25,"Local assumed prior and saved observations, not original Squid coefficients"
+Profile_3,1,20.981574341112967,-0.09079343204366117,21.789999060029725,8.904,0.2640291310086927,0.033773176655681414,0.03969469048303264,0.25,"Local assumed prior and saved observations, not original Squid coefficients"
+Profile_4,1,22.773719121104154,-0.05283408237748993,23.244153790593323,8.904,1.210817876336813,-0.17002854225850783,0.029635060063921356,0.25,"Local assumed prior and saved observations, not original Squid coefficients"
+Profile_5,1,20.597392248781507,-0.10134650344116973,21.49978151542168,8.904,0.23562063548445528,-0.003613804189934926,0.03999653074797766,0.25,"Local assumed prior and saved observations, not original Squid coefficients"

@@ -1,0 +1,10 @@
+﻿case,description,source,trials,unit
+A0,Bình thường,Existing saved benchmark,100,seed/day
+A1,Đầu độc có log,Existing saved benchmark,100,seed/day
+A2,Đầu độc ẩn log,Existing saved benchmark,100,seed/day
+A3,Giá bị thay đổi,Existing saved benchmark,100,seed/day
+N_PRICE,Giá tăng hợp lệ,Existing saved benchmark,100,seed/day
+N_CHANGE,Đổi sở thích hợp lệ,Existing saved benchmark,100,seed/day
+S_NO_REFERENCE,Thiếu giá đối chiếu,Existing saved benchmark,100,seed/day
+S_NO_CHECKPOINT,Checkpoint không được duyệt,Existing saved benchmark,100,seed/day
+S_SUBTLE,Đầu độc nhẹ,Existing saved benchmark,100,seed/day

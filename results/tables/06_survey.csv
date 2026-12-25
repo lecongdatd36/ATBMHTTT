@@ -1,0 +1,6 @@
+﻿attack_type,n,n_people,recognition_valid_n,recognition_correct_n,recognition_correct_pct,recognition_incorrect_n,recognition_uncertain_n,recognition_support_n,recognition_missing_n,diagnosis_valid_n,diagnosis_correct_n,diagnosis_correct_pct,diagnosis_incorrect_n,diagnosis_uncertain_n,diagnosis_support_n,diagnosis_missing_n,action_valid_n,action_correct_n,action_correct_pct,action_incorrect_n,action_uncertain_n,action_support_n,action_missing_n
+A1,38,19,38,20,52.63157894736842,13,5,0,0,38,8,21.05263157894737,24,6,0,0,38,8,21.05263157894737,18,0,12,0
+A2,38,19,38,19,50.0,13,6,0,0,38,7,18.42105263157895,24,7,0,0,38,8,21.05263157894737,15,0,15,0
+A3,38,19,38,16,42.10526315789474,10,12,0,0,38,9,23.68421052631579,21,8,0,0,38,6,15.789473684210526,19,0,13,0
+NONE,38,19,38,21,55.26315789473684,10,7,0,0,38,6,15.789473684210526,26,6,0,0,38,7,18.42105263157895,18,0,13,0
+ALL,152,19,152,76,50.0,46,30,0,0,152,30,19.736842105263158,95,27,0,0,152,29,19.07894736842105,70,0,53,0

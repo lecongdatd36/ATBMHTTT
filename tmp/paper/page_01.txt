@@ -1,0 +1,74 @@
+Doing cybersecurity at home: A human-centred approach for mitigating 
+attacks in AI-enabled home devices
+Asimina Vasalou a,*, Laura Benton a, Ana Serta a, Andrea Gauthier a, Ceylan Besevli a,  
+Sarah Turner a, Rea Gill b, Rachael Payler b, Etienne Roesch b, Kevin McAreavey c, Kim Bauters c,  
+Weiru Liu c, Hsueh-Ju Chen d, Dennis Ivory d, Manos Panaousis d, Georgios Loukas d
+a UCL Knowledge Lab, UCL Institute of Education, 23-29 Emerald St, London, WC1N 3QS, UK
+b School of Psychology and Clinical Language Sciences, University of Reading, Whiteknights House, Reading, RG6 6UR, UK
+c School of Engineering Mathematics and Technology, University of Bristol, Beacon House, Queens Rd, Bristol, BS8 1QU, UK
+d Centre for Sustainable Cyber Security, University of Greenwich, Old Royal Naval College, Park Row, London, SE10 9LS, UK
+A R T I C L E I N F O
+Keywords:
+AI-enabled devices
+Smart devices
+Smart heating
+Human-centred
+Indicators
+Home
+Assisted remediation
+Cybersecurity
+Cyber-attacks
+field study
+A B S T R A C T
+AI-enabled devices are increasingly introduced in the home context and cyber-attacks targeting their AI 
+component are becoming more frequent. Moving away from seeing the user as the problem to recognising the 
+user as part of the solution, our research reports on a novel cybersecurity intervention (comprising Explainable 
+AI features, assisted remediation) designed to support users to identify, diagnose and mitigate cyber-attacks on 
+the AI component of their smart devices. We carried out a case study of a bespoke smart heating device inclusive 
+of this intervention and conducted fieldwork with ten households who experienced simulated integrity cyber- 
+attacks over a month. Our research contributes an understanding of how to design AI-enabled devices and 
+their ecosystems to support users to perceive integrity cyber-attacks, offering new considerations for intervention 
+design that exploits multimodal indicators and supports users to troubleshoot themselves the causes as well as 
+actions of cyber-attacks. Contributing to the growing area of human-centred cybersecurity, we evidence the 
+distinctive challenges users face when evaluating integrity attacks on the AI component in the home context.
+1. Introduction
+Connected smart devices are becoming a common and important 
+feature of domestic life (Huijts et al., 2023), with promises of increased 
+comfort and efficiency in the management of household tasks 
+(Mennicken et al., 2014). Examples of the convenience offered by smart 
+home devices can include ‘smart thermostats’ that ensure the home is at 
+a desirable temperature when occupants arrive from work, ‘smart voice 
+assistants’ that play one’s favourite music, or ‘smart locks’ that recog­
+nise the face of the dog walker to let them in. The everyday function­
+alities of these and other devices are often powered by artificial 
+intelligence (AI), a trend set to continue as evidenced by the recent boom 
+in AI. However, although widespread, the incorporation of AI in home 
+technology devices confronts users with emerging cybersecurity 
+challenges that remain underexplored. In contrast to their design in­
+tentions to make everyday life more efficient, comfortable, or enjoyable 
+(Jensen et al., 2018b), these AI-enabled devices are also vulnerable to 
+cyber-attacks owing to a combination of their integrated connectivity, 
+multiple attack surfaces, opaque device behaviours, and the lack of 
+standardised security legislation (Kuzlu et al., 2021).
+In this paper, we are concerned with human-centred approaches to 
+cyber-attacks targeting the AI component of smart devices, hereon AI- 
+enabled devices, which exploit “inherent limitations in the underlying 
+AI algorithms” (Comiter, 2019). Such cyber-attacks can affect the 
+integrity of the system through poisoning attacks that corrupt the AI 
+dataset or model during its training, or evasion attacks that provide 
+input that leads to incorrect AI output (Comiter, 2019; Pitropakis et al., 
+2019). Users, however, remain largely unaware of the range of possible 
+* Corresponding author.
+E-mail addresses: a.vasalou@ucl.ac.uk (A. Vasalou), l.benton@ucl.ac.uk (L. Benton), a.serta@ucl.ac.uk (A. Serta), andrea.gauthier@ucl.ac.uk (A. Gauthier), c. 
+besevli@ucl.ac.uk (C. Besevli), sarah.turner.18@ucl.ac.uk (S. Turner), r.k.gill@pgr.reading.ac.uk (R. Gill), r.l.payler@student.reading.ac.uk (R. Payler), e.b. 
+roesch@reading.ac.uk (E. Roesch), kevin.mcareavey@bristol.ac.uk (K. McAreavey), kim.bauters@bristol.ac.uk (K. Bauters), weiru.liu@bristol.ac.uk (W. Liu), 
+Hsueh-Ju.Chen@greenwich.ac.uk (H.-J. Chen), Dennis.Ivory@greenwich.ac.uk (D. Ivory), E.Panaousis@greenwich.ac.uk (M. Panaousis), G.Loukas@greenwich.ac. 
+uk (G. Loukas). 
+Contents lists available at ScienceDirect
+Computers & Security
+journal homepage: www.elsevier.com/locate/cose
+https://doi.org/10.1016/j.cose.2024.104112
+Received 5 April 2024; Received in revised form 4 July 2024; Accepted 8 September 2024  
+Computers & Security 148 (2025) 104112 
+Available online 19 September 2024 
+0167-4048/© 2024 The Author(s). Published by Elsevier Ltd. This is an open access article under the CC BY license ( http://creativecommons.org/licenses/by/4.0/ ). 

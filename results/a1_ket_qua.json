@@ -1,0 +1,16 @@
+{
+  "loai_tan_cong": "A1 - Simple Poisoning",
+  "so_ban_ghi_gia": 40,
+  "nhiet_do_gia_min": 7.6095094144680715,
+  "nhiet_do_gia_max": 9.939055879091889,
+  "tham_so_truoc": [
+    21.476698300952993,
+    0.005382284020623898
+  ],
+  "tham_so_sau": [
+    21.040376601926447,
+    -0.6702502275292388
+  ],
+  "ghi_chu": "MAE theo dong thoi gian, truoc 16:30 khong co tac dong",
+  "sai_lech_trung_binh_tuyet_doi": 1.9166844259116556
+}

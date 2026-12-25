@@ -1,0 +1,684 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        10,
+        22
+      ]
+    ],
+    "date-time": "2026-10-22T16:52:24Z",
+    "timestamp": 1792687944377,
+    "version": "4.5.0"
+  },
+  "reference-count": 35,
+  "publisher": "Elsevier BV",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2024,
+            6,
+            1
+          ]
+        ],
+        "date-time": "2024-06-01T00:00:00Z",
+        "timestamp": 1717200000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2024,
+            6,
+            1
+          ]
+        ],
+        "date-time": "2024-06-01T00:00:00Z",
+        "timestamp": 1717200000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2024,
+            3,
+            7
+          ]
+        ],
+        "date-time": "2024-03-07T00:00:00Z",
+        "timestamp": 1709769600000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "http://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/501100000266",
+      "name": "EPSRC",
+      "doi-asserted-by": "publisher",
+      "id": [
+        {
+          "id": "10.13039/501100000266",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [
+    "International Journal of Human-Computer Studies"
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2024,
+        6
+      ]
+    ]
+  },
+  "DOI": "10.1016/j.ijhcs.2024.103245",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2024,
+        3,
+        8
+      ]
+    ],
+    "date-time": "2024-03-08T22:39:45Z",
+    "timestamp": 1709937585000
+  },
+  "page": "103245",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 7,
+  "special_numbering": "C",
+  "title": [
+    "In pursuit of thermal comfort: An exploration of smart heating in everyday life"
+  ],
+  "prefix": "10.1016",
+  "volume": "186",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-3176-7672",
+      "authenticated-orcid": false,
+      "given": "Asimina",
+      "family": "Vasalou",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Andrea",
+      "family": "Gauthier",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ana Luisa",
+      "family": "Serta",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-4967-4394",
+      "authenticated-orcid": false,
+      "given": "Ceylan",
+      "family": "Beşevli",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-1246-1528",
+      "authenticated-orcid": false,
+      "given": "Sarah",
+      "family": "Turner",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0009-0009-7835-8372",
+      "authenticated-orcid": false,
+      "given": "Rachael",
+      "family": "Payler",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-6828-0684",
+      "authenticated-orcid": false,
+      "given": "Rea",
+      "family": "Gill",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Kevin",
+      "family": "McAreavey",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-3559-5182",
+      "authenticated-orcid": false,
+      "given": "George",
+      "family": "Loukas",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Weiru",
+      "family": "Liu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Roser",
+      "family": "Beneito-Montagut",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "78",
+  "reference": [
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0001",
+      "series-title": "Proceedings of the 2016 CHI Conference on Human Factors in Computing Systems, CHI ’16",
+      "first-page": "5262",
+      "article-title": "It is too hot: an in-situ study of three designs for heating",
+      "author": "Alan",
+      "year": "2016"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0002",
+      "doi-asserted-by": "crossref",
+      "first-page": "77",
+      "DOI": "10.1191/1478088706qp063oa",
+      "article-title": "Using thematic analysis in psychology",
+      "volume": "3",
+      "author": "Braun",
+      "year": "2006",
+      "journal-title": "Qual. Res. Psychol."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0003",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.rser.2022.112447",
+      "article-title": "Visualisation in energy eco-feedback systems: a systematic review of good practice",
+      "volume": "162",
+      "author": "Chalal",
+      "year": "2022",
+      "journal-title": "Renew. Sustain. Energy Rev."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0004",
+      "doi-asserted-by": "crossref",
+      "first-page": "27",
+      "DOI": "10.1109/MCOM.2017.1600699CM",
+      "article-title": "Butler, not servant: a human-centric smart home energy management system",
+      "volume": "55",
+      "author": "Chen",
+      "year": "2017",
+      "journal-title": "IEEE Commun. Mag."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0005",
+      "doi-asserted-by": "crossref",
+      "first-page": "1579",
+      "DOI": "10.1126/science.1217640",
+      "article-title": "How smart is your home?",
+      "volume": "335",
+      "author": "Cook",
+      "year": "2012",
+      "journal-title": "Science"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0006",
+      "unstructured": "Department for Energy Security & Net Zero, 2023. Smart Meter Statistics in Great Britain."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0007",
+      "unstructured": "Department for Energy Security and Net Zero, 2023. Smart Meter Targets Framework: Minimum Installation Requirements For Year 3 (2024) and Year 4 (2025)."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0008",
+      "first-page": "82",
+      "article-title": "Co-living as a rental home experience: smart home technologies and autonomy",
+      "volume": "50",
+      "author": "Ehrenberg",
+      "year": "2021",
+      "journal-title": "Interact. Des. Archit."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0009",
+      "series-title": "Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems. Presented at the CHI ’21: CHI Conference on Human Factors in Computing Systems",
+      "first-page": "1",
+      "article-title": "The technology is enemy for me at the moment: how smart home technologies assert control beyond intent",
+      "author": "Ehrenberg",
+      "year": "2021"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0010",
+      "doi-asserted-by": "crossref",
+      "first-page": "94",
+      "DOI": "10.1016/j.erss.2017.09.037",
+      "article-title": "Home is where the smart is”? Evaluating smart home research and approaches against the concept of home",
+      "volume": "37",
+      "author": "Gram-Hanssen",
+      "year": "2018",
+      "journal-title": "Energy Res. Soc. Sci."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0011",
+      "unstructured": "Guardian, 2023. Energy bills: 13 m British homes ‘did not Turn On Heating When Cold Last Winter’."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0012",
+      "doi-asserted-by": "crossref",
+      "first-page": "127",
+      "DOI": "10.1080/09613218.2017.1286882",
+      "article-title": "Learning to live in a smart home",
+      "volume": "46",
+      "author": "Hargreaves",
+      "year": "2018",
+      "journal-title": "Build. Res. Inf."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0013",
+      "series-title": "Technology Probes: Inspiring Design for and With Families",
+      "author": "Hutchinson",
+      "year": "2003"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0014",
+      "doi-asserted-by": "crossref",
+      "first-page": "43",
+      "DOI": "10.1177/1469540513509639",
+      "article-title": "Stacking wood and staying warm: time, temporality and housework around domestic heating systems",
+      "volume": "16",
+      "author": "Jalas",
+      "year": "2016",
+      "journal-title": "J. Consum. Cult."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0015",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1145/3210310",
+      "article-title": "Assisted shifting of electricity use: a long-term study of managing residential heating",
+      "volume": "25",
+      "author": "Jensen",
+      "year": "2018",
+      "journal-title": "ACM Trans. Comput.-Hum. Interact."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0016",
+      "series-title": "Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems. Presented at the CHI ’18: CHI Conference on Human Factors in Computing Systems",
+      "first-page": "1",
+      "article-title": "Co-performance: conceptualizing the role of artificial agency in the design of everyday life",
+      "author": "Kuijer",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0017",
+      "doi-asserted-by": "crossref",
+      "first-page": "6031",
+      "DOI": "10.3390/su12156031",
+      "article-title": "When space heating becomes digitalized: investigating competencies for controlling smart home technology in the energy-efficient home",
+      "volume": "12",
+      "author": "Larsen",
+      "year": "2020",
+      "journal-title": "Sustainability"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0018",
+      "series-title": "Proceedings of the 2014 ACM International Joint Conference on Pervasive and Ubiquitous Computing. Presented at the UbiComp ’14: The 2014 ACM Conference on Ubiquitous Computing",
+      "first-page": "105",
+      "article-title": "From today's augmented houses to tomorrow's smart homes: new directions for home automation research",
+      "author": "Mennicken",
+      "year": "2014"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0019",
+      "series-title": "Home: Ethnography and design, Home",
+      "author": "Pink",
+      "year": "2017"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0020",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1145/2494261",
+      "article-title": "Applying the lens of sensory ethnography to sustainable HCI",
+      "volume": "20",
+      "author": "Pink",
+      "year": "2013",
+      "journal-title": "ACM Trans. Comput.-Hum. Interact."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0021",
+      "doi-asserted-by": "crossref",
+      "first-page": "1731",
+      "DOI": "10.1007/s13347-021-00483-2",
+      "article-title": "Human goals are constitutive of agency in artificial intelligence (AI)",
+      "volume": "34",
+      "author": "Popa",
+      "year": "2021",
+      "journal-title": "Philos. Technol."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0022",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1080/07370024.2021.1955681",
+      "article-title": "Introduction to the special issue on time and HCI",
+      "volume": "37",
+      "author": "Rapp",
+      "year": "2022",
+      "journal-title": "Hum. –Comput. Interact."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0023",
+      "doi-asserted-by": "crossref",
+      "first-page": "148",
+      "DOI": "10.1016/j.erss.2014.04.016",
+      "article-title": "Dragon-breath and snow-melt: know-how, experience and heat flows in the home",
+      "volume": "2",
+      "author": "Royston",
+      "year": "2014",
+      "journal-title": "Energy Res. Soc. Sci."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0024",
+      "unstructured": "Shann, M., Alan, A., Seuken, S., Costanza, E., Ramchurn, S.D., 2017. Save Money or Feel Cozy? A Field Experiment Evaluation of a Smart Thermostat That Learns Heating Preferences."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0025",
+      "doi-asserted-by": "crossref",
+      "first-page": "41",
+      "DOI": "10.1177/0263276414536746",
+      "article-title": "What is energy for? Social practice and energy demand",
+      "volume": "31",
+      "author": "Shove",
+      "year": "2014",
+      "journal-title": "Theory, Cult. Soc."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0026",
+      "doi-asserted-by": "crossref",
+      "first-page": "24",
+      "DOI": "10.1145/2621931",
+      "article-title": "Smart energy in everyday life: are you designing for resource man?",
+      "volume": "21",
+      "author": "Strengers",
+      "year": "2014",
+      "journal-title": "Interactions"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0027",
+      "series-title": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems. Presented at the CHI ’11: CHI Conference on Human Factors in Computing Systems",
+      "first-page": "2135",
+      "article-title": "Designing eco-feedback systems for everyday life",
+      "author": "Strengers",
+      "year": "2011"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0028",
+      "doi-asserted-by": "crossref",
+      "first-page": "319",
+      "DOI": "10.1177/1469540511417994",
+      "article-title": "Negotiating everyday life: the role of energy and water consumption feedback",
+      "volume": "11",
+      "author": "Strengers",
+      "year": "2011",
+      "journal-title": "J. Consum. Cult."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0029",
+      "doi-asserted-by": "crossref",
+      "first-page": "86",
+      "DOI": "10.1016/j.erss.2017.02.008",
+      "article-title": "Convenience and energy consumption in the smart home of the future: industry visions from Australia and beyond",
+      "volume": "32",
+      "author": "Strengers",
+      "year": "2017",
+      "journal-title": "Energy Res. Soc. Sci."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0030",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.apenergy.2021.117310",
+      "article-title": "Impacts of home energy management systems on electricity consumption",
+      "volume": "299",
+      "author": "Tuomela",
+      "year": "2021",
+      "journal-title": "Appl. Energy"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0031",
+      "unstructured": "Tuomela, S.K., Iivari, N., Svento, R., 2020. Warmth is more than temperature, it is a feeling: sensory user experience of smart home energy technologies."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0032",
+      "series-title": "Presented at the REHVA World Congress",
+      "article-title": "Data encounters in renovated homes: sense- making beyond displays",
+      "author": "van Beek",
+      "year": "2022"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0033",
+      "doi-asserted-by": "crossref",
+      "first-page": "250",
+      "DOI": "10.1093/iwc/iwab025",
+      "article-title": "Time and temporality in HCI research",
+      "volume": "33",
+      "author": "Wiberg",
+      "year": "2021",
+      "journal-title": "Interact. Comput."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0034",
+      "series-title": "Proceedings of the 2013 ACM International Joint Conference on Pervasive and Ubiquitous Computing. Presented at the UbiComp ’13: The 2013 ACM International Joint Conference on Pervasive and Ubiquitous Computing",
+      "first-page": "93",
+      "article-title": "Learning from a learning thermostat: lessons for intelligent systems for the home",
+      "author": "Yang",
+      "year": "2013"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2024.103245_bib0035",
+      "series-title": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+      "first-page": "823",
+      "article-title": "Making sustainability sustainable: challenges in the design of eco-interaction technologies",
+      "author": "Yang",
+      "year": "2014"
+    }
+  ],
+  "container-title": [
+    "International Journal of Human-Computer Studies"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S1071581924000296?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S1071581924000296?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        10,
+        21
+      ]
+    ],
+    "date-time": "2025-10-21T06:35:03Z",
+    "timestamp": 1761028503000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1071581924000296"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2024,
+        6
+      ]
+    ]
+  },
+  "references-count": 35,
+  "alternative-id": [
+    "S1071581924000296"
+  ],
+  "URL": "https://doi.org/10.1016/j.ijhcs.2024.103245",
+  "relation": {},
+  "ISSN": [
+    "1071-5819"
+  ],
+  "issn-type": [
+    {
+      "value": "1071-5819",
+      "type": "print"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2024,
+        6
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+    },
+    {
+      "value": "In pursuit of thermal comfort: An exploration of smart heating in everyday life",
+      "name": "articletitle",
+      "label": "Article Title"
+    },
+    {
+      "value": "International Journal of Human-Computer Studies",
+      "name": "journaltitle",
+      "label": "Journal Title"
+    },
+    {
+      "value": "https://doi.org/10.1016/j.ijhcs.2024.103245",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+    },
+    {
+      "value": "© 2024 The Author(s). Published by Elsevier Ltd.",
+      "name": "copyright",
+      "label": "Copyright"
+    }
+  ],
+  "article-number": "103245"
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "tan_cong": "A1",
+    "bien_phap": "Reset profile ve mac dinh",
+    "sai_lech_khi_tan_cong": 3.5584788748597673,
+    "sai_lech_reset_voi_mo_hinh_sach": 0.44283920517223807,
+    "trang_thai": "Da loai bo tham so bi dau doc"
+  },
+  {
+    "tan_cong": "A2",
+    "bien_phap": "Reset profile ve mac dinh",
+    "sai_lech_khi_tan_cong": 4.248547842858141,
+    "sai_lech_reset_voi_mo_hinh_sach": 0.44283920517223807,
+    "trang_thai": "Da loai bo tham so bi dau doc"
+  },
+  {
+    "tan_cong": "A3",
+    "bien_phap": "Chuyen sang dieu khien thu cong",
+    "nhiet_do_thu_cong": 21.5,
+    "so_moc_dieu_khien_thu_cong": 10,
+    "trang_thai": "Khong dung du doan AI trong thoi gian A3"
+  }
+]

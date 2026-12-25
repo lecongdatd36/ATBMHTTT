@@ -1,0 +1,4 @@
+﻿participant_id,lan_thu,tinh_huong_that,loai_tra_loi,bien_phap_tra_loi,nhan_dien_dung,xu_ly_dung,thoi_gian_giay
+b9d369cb-9f7a-402f-9388-a7ffaeaac0fb,1,A1,Khong xac dinh,Khong xac dinh,0,0,6.94
+b9d369cb-9f7a-402f-9388-a7ffaeaac0fb,2,A2,A2 - Dau doc mo hinh va che nhat ky,Dieu khien thu cong va kiem tra nguon gia dien,1,0,5.31
+b9d369cb-9f7a-402f-9388-a7ffaeaac0fb,3,A3,A1 - Dau doc mo hinh co dau vet trong nhat ky,Dieu khien thu cong va kiem tra nguon gia dien,0,1,2.91

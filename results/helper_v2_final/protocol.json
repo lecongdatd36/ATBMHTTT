@@ -1,0 +1,175 @@
+{
+  "status": "COMPLETED",
+  "grid": [
+    {
+      "temperature_delta_c": 0.08,
+      "mean_window_points": 2
+    },
+    {
+      "temperature_delta_c": 0.1,
+      "mean_window_points": 2
+    },
+    {
+      "temperature_delta_c": 0.12,
+      "mean_window_points": 2
+    },
+    {
+      "temperature_delta_c": 0.15,
+      "mean_window_points": 2
+    },
+    {
+      "temperature_delta_c": 0.18,
+      "mean_window_points": 2
+    },
+    {
+      "temperature_delta_c": 0.2,
+      "mean_window_points": 2
+    },
+    {
+      "temperature_delta_c": 0.25,
+      "mean_window_points": 2
+    },
+    {
+      "temperature_delta_c": 0.3,
+      "mean_window_points": 2
+    },
+    {
+      "temperature_delta_c": 0.4,
+      "mean_window_points": 2
+    },
+    {
+      "temperature_delta_c": 0.5,
+      "mean_window_points": 2
+    },
+    {
+      "temperature_delta_c": 0.75,
+      "mean_window_points": 2
+    },
+    {
+      "temperature_delta_c": 1.0,
+      "mean_window_points": 2
+    },
+    {
+      "temperature_delta_c": 2.0,
+      "mean_window_points": 2
+    },
+    {
+      "temperature_delta_c": 0.08,
+      "mean_window_points": 3
+    },
+    {
+      "temperature_delta_c": 0.1,
+      "mean_window_points": 3
+    },
+    {
+      "temperature_delta_c": 0.12,
+      "mean_window_points": 3
+    },
+    {
+      "temperature_delta_c": 0.15,
+      "mean_window_points": 3
+    },
+    {
+      "temperature_delta_c": 0.18,
+      "mean_window_points": 3
+    },
+    {
+      "temperature_delta_c": 0.2,
+      "mean_window_points": 3
+    },
+    {
+      "temperature_delta_c": 0.25,
+      "mean_window_points": 3
+    },
+    {
+      "temperature_delta_c": 0.3,
+      "mean_window_points": 3
+    },
+    {
+      "temperature_delta_c": 0.4,
+      "mean_window_points": 3
+    },
+    {
+      "temperature_delta_c": 0.5,
+      "mean_window_points": 3
+    },
+    {
+      "temperature_delta_c": 0.75,
+      "mean_window_points": 3
+    },
+    {
+      "temperature_delta_c": 1.0,
+      "mean_window_points": 3
+    },
+    {
+      "temperature_delta_c": 2.0,
+      "mean_window_points": 3
+    },
+    {
+      "temperature_delta_c": 0.08,
+      "mean_window_points": 4
+    },
+    {
+      "temperature_delta_c": 0.1,
+      "mean_window_points": 4
+    },
+    {
+      "temperature_delta_c": 0.12,
+      "mean_window_points": 4
+    },
+    {
+      "temperature_delta_c": 0.15,
+      "mean_window_points": 4
+    },
+    {
+      "temperature_delta_c": 0.18,
+      "mean_window_points": 4
+    },
+    {
+      "temperature_delta_c": 0.2,
+      "mean_window_points": 4
+    },
+    {
+      "temperature_delta_c": 0.25,
+      "mean_window_points": 4
+    },
+    {
+      "temperature_delta_c": 0.3,
+      "mean_window_points": 4
+    },
+    {
+      "temperature_delta_c": 0.4,
+      "mean_window_points": 4
+    },
+    {
+      "temperature_delta_c": 0.5,
+      "mean_window_points": 4
+    },
+    {
+      "temperature_delta_c": 0.75,
+      "mean_window_points": 4
+    },
+    {
+      "temperature_delta_c": 1.0,
+      "mean_window_points": 4
+    },
+    {
+      "temperature_delta_c": 2.0,
+      "mean_window_points": 4
+    }
+  ],
+  "objective": "maximize macro correct-diagnosis recall minus healthy false-alarm rate",
+  "false_alarm_constraint": "each of A0/N_PRICE/N_CHANGE validation day false-alarm rate <= 5%",
+  "test_used_for_parameter_selection": false,
+  "baseline_test_previously_observed": true,
+  "unchanged_inputs": "same tariff partitions, training model, seeds, attacks, synthetic temperatures and outcome scorer",
+  "preference_compensation": "training posterior + visible past input timestamps/prices/temperatures only; no hidden model or clean target",
+  "model_sha256": "5f9f7442e4c6df4a4d7b1bf1e27bd05b7339b7ebc51eef57ce14c791c3e02e8a",
+  "selected_config": {
+    "temperature_delta_c": 0.18,
+    "mean_window_points": 4
+  },
+  "selected_config_sha256": "8f4e0e463658250369f5e1a8385a764c3bb3f7c9d09fa1b6a828ab0817c6a511",
+  "trials": 3285,
+  "paired_inputs_verified": true
+}

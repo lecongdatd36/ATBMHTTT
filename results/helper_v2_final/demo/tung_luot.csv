@@ -1,0 +1,10 @@
+﻿split,date,seed,case,truth,mode,detected,diagnosed,correct_action,recovered,false_alarm,uncertain,latency_minutes,mae_before_c,mae_after_c,post_action_mae_c,first_diagnosis,first_action
+test,2019-11-07,1311,A0,A0,full,0,0,0,0,0,0,,0.0,0.0,,,
+test,2019-11-07,1311,A1,A1,full,1,1,1,1,0,0,25.0,0.3876562356293567,0.0,0.0,A1,restore_profile
+test,2019-11-07,1311,A2,A2,full,1,1,1,1,0,0,55.0,0.6806372928481395,0.09452503967204162,0.0,A2,restore_profile
+test,2019-11-07,1311,A3,A3,full,1,1,1,1,0,0,0.0,0.9015254991900444,0.0,0.0,A3,trusted_price
+test,2019-11-07,1311,N_PRICE,A0,full,0,0,0,0,0,0,,0.0,0.0,,,
+test,2019-11-07,1311,N_CHANGE,A0,full,0,0,0,0,0,0,,0.0,0.0,,,
+test,2019-11-07,1311,S_NO_REFERENCE,A3,full,0,0,0,0,0,1,,0.9015254991900444,0.9015254991900444,,,
+test,2019-11-07,1311,S_NO_CHECKPOINT,A1,full,0,0,0,0,0,1,,0.6806372928481395,0.6806372928481395,,,
+test,2019-11-07,1311,S_SUBTLE,A2,full,0,0,0,0,0,0,,0.05234404758573863,0.05234404758573863,,,

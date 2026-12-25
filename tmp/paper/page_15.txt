@@ -1,0 +1,131 @@
+in A1 and A2, but its effectiveness depended on the persistence of the 
+attack and its ongoing impact on the household environment. Partici­
+pants tended to perceive a colder environment if the attack was long- 
+lasting and/or if someone was present in the affected room or its vi­
+cinities. Therefore, properties of the physical environment and patterns 
+of room occupancy limited the extent of the felt experience for some, 
+leading to households having a varied experience with this indicator in 
+accordance with their routines and living circumstances. The auditory 
+indicator proved to be unreliable in most of the households for having a 
+shorter-term effect and requiring greater proximity to the sound source. 
+Additionally, in some of the households the auditory indicator did not 
+work given the fit of the smart valve with the radiator. Therefore, time, 
+presence and mechanical fit proved to be key factors in the perception or 
+disregard of indicators.
+While visual indicators could be perceived remotely and, in some 
+cases, retrospectively, the others had short-term action and relied on 
+physical presence. Nevertheless, sensory, and auditory indicators were 
+still relevant in combination with visual indicators and are likely to be 
+more prominent in a real-life situation in which a smart heating system 
+would be installed in the entire house instead of a single radiator. 
+Auditory indicators could be a low-cost addition to a set of cybersecurity 
+indicators, but it is relevant to note that device manufacturers would 
+have likely ensured the valve was as quiet as possible so as not to disturb 
+the user, without recognising the value of this modality. This highlights 
+a trade-off that needs to be made with how auditory indicators are 
+designed, i.e., between enabling the device to be seamlessly embedded 
+into the home and alerting the user of what it is doing.
+Additionally, while visual indicators proved to be the most promising 
+in this study, these were effective whilst participants were proactively 
+looking for attacks – a behaviour induced by the design of the study and 
+participants’ expectations of upcoming attacks. Contrasting to this, prior 
+research has shown that users tend to disengage with AI-enabled devices 
+after the initial set up period (Vasalou et al., 2024; Jensen et al., 2017). A 
+reactive approach would be more representative of how people use 
+technology in everyday life and in this case the most reliable indicator 
+would be the sensory one, i.e. feeling the cold, which is a negative 
+consequence of the attack. Owing to the limitations of the auditory and 
+sensory indicators noted above, future work could explore how to make 
+visual indicators more prominent to support reactive responses, such 
+as embedding them into the physical device. For example, the physical 
+smart valve screen could flicker or glow to indicate an anomaly, 
+prompting the user to visit the associated web app for further 
+investigation.
+It is possible that the design and function of an AI-enabled device, as 
+well as its location in the home, may impact on the perception of 
+different indicators, i.e., each device and its context of use may draw 
+attention to different indicators. In recognition of this, our findings 
+highlight the relevance of including a diverse set of indicators in AI- 
+enabled devices (visual, auditory, sensorial) that can make an attack 
+perceivable amidst the noise of everyday life and cater for users’ dif­
+ferential environment, routines, perceptions, and abilities. Given the 
+consistent spotting of attacks, particularly those with a pervasive impact 
+on the environment, our study supports the paradigm of humans as 
+sensors in the detection process (Heartfield and Loukas, 2018b). There is 
+potential for future work to explore how to make the link with device 
+manufacturers after these perceptions have been activated.
+7.2. Normative behaviour of AI is foundational to make sense of cyber- 
+attacks
+Focusing on the visual indicators designed within Squid, several were 
+inspired by Explainable AI and intended to communicate abnormalities 
+in the AI model parameters (i.e., temperature and price) to support 
+users’ diagnoses of cyber-attacks. This section considers the specific 
+challenges participants encountered when engaging with these features, 
+aiming to contribute to the nascent research at the intersection of 
+human-centred cybersecurity and interaction design of Explainable AI.
+Our study raises a first challenge related to the AI’s parameters and 
+their relevance within people’s everyday lives. In our research, this is 
+related to the disclosure of simulated energy prices. Given households’ 
+overall priority to sustain their thermal comfort (reported in Vasalou 
+et al., 2024), and the lack of tangible impact of the prices used by the 
+study’s design, participants engaged with price in a cursory way and 
+discarded this parameter. Consequently, many failed to notice the A3 
+attack on the pricing model, and those who identified the heightened 
+prices lacked the benchmark to appraise this as abnormal. Whilst the 
+weak relevance of price was specific to the controlled nature of this 
+study, our findings highlight the importance of ensuring Explainable AI 
+is based on models that incorporate parameters holding value and 
+meaning to users, an issue that has broader relevance to AI-enabled 
+technology design beyond smart home heating.
+A second challenge users encountered stemmed from their lack of a 
+mental model of what constitutes “normal” AI behaviour in the context 
+of their use of Squid, which is a consideration applicable to any AI- 
+enabled devices that may invite user engagement with their AI. While 
+this applied to both factors of temperature and price alike, we focus our 
+discussion on temperature given participants’ discard for price. When 
+heating their homes prior to Squid’s introduction, participants typically 
+controlled their heating by selecting a specific target temperature 
+aligned with their contextual preferences. In contrast, the AI introduced 
+an understanding of target temperature as a range, as opposed to a precise 
+value. Thus, in order to identify a cyber-attack, it was necessary to ac­
+quire an understanding of what temperature ranges constituted as 
+normal. To achieve this, it was vital not only to inspect the AI, but to also 
+relate it to one’s previous inputs. With many users not engaging in this 
+cycle of input-inspection, our study shows there was a heightened risk of 
+incorrectly concluding there was a cyber-attack. A future implication of 
+triggering a higher frequency of false positives could be that some users 
+unnecessarily experience anxiety, while others could become desensi­
+tized over time and overlook genuine cyber-attacks. Furthermore, our 
+study shows that failing to understand what constitutes normal AI 
+behaviour can contribute to users misinterpreting summative Explain­
+able AI visualisations. In our research this was exemplified by the gauge 
+and its pre-determined price sensitivity ranges that visually alerted users 
+of extreme sensitivities associated with a cyber-attack, which may have 
+been nonetheless within the normal range for the household’s heating 
+practices.
+Thus, despite the study using the simplest case of an AI model 
+(involving a glass box algorithm) users faced interpretive challenges 
+when interacting with Explainable AI, which was shown to lead to both 
+over/underestimations of cyber-attacks. What is clear from our findings 
+is that an ongoing understanding of AI model parameters is foun­
+dational for users to diagnose a cyber-attack. Moreover, the broader 
+finding that false positives can be triggered by different causes, 
+including users’ lack of understanding of the AI models, underscores the 
+importance of design that can enhance smart device transparency and 
+minimise the causes of false positives.
+7.3. Designing to support diagnosis with assisted and transferable learning
+Understanding the potential cause of a cyber-attack and possessing 
+the skill to respond to it have been recognised as key to enabling the user 
+to enact an effective cybersecurity role (Frik et al., 2019). This is 
+particularly pertinent as cyber-attacks might have different causes that 
+require different actions to be resolved (Pitropakis et al., 2019). As such, 
+one of the aims of the cybersecurity intervention reported in this 
+research was to bolster users’ understanding and skill acquisition. This 
+was achieved through guidance from a bespoke helper tool designed to 
+support users to correctly interpret patterns of indicators (inclusive of 
+Explainable AI), exposing different attack causes whilst providing rec­
+ommendations for differentiated action.
+In contrast to the helper tool’s design intentions, participants 
+A. Vasalou et al.                                                                                                                                                                                                                                
+Computers & Security 148 (2025) 104112 
+15 

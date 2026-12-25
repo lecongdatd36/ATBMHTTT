@@ -1,0 +1,12 @@
+{
+  "file": "results/tables/05_experiment_matrix.csv",
+  "title": "05 experiment matrix",
+  "unit": "Xem tiêu đề trục/cột: %, °C, pence/kWh hoặc số lượt",
+  "source": "results/helper_cai_tien/tung_luot.csv",
+  "generator": "src/final_evaluation.py",
+  "n": 1700,
+  "n_note": "n là quy mô nguồn; mẫu số cụ thể ghi trong bảng/chú thích từng hình",
+  "note": "Tính từ dữ liệu lưu, không hardcode tỷ lệ.",
+  "interpretation": "Chỉ mô tả phạm vi dữ liệu này; chưa chứng minh hiệu quả người dùng của Helper cải tiến.",
+  "limitations": "Phản hồi lặp theo người hoặc các cấu hình ghép seed, không xem mọi dòng là độc lập."
+}

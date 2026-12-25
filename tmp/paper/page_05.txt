@@ -1,0 +1,17 @@
+household is very sensitive to price (i.e. the target temperature will 
+decrease sharply as price increases). In contrast, when the gauge points 
+to the left red section, this indicates that the household has negative 
+price sensitivity (i.e. the target temperature will increase as price 
+increases). Underneath the gauge, there is an AI summary visual­
+isation (see Fig. 3b) that summarises the current AI model’s target 
+temperature prediction with respect to price.2
+Within the profiles tab, clicking on “want to know more about this 
+Fig. 2. Squid heating profile schedule and side panel.
+Fig. 3. Squid. (a) AI temperature schedule visualisation; (b) AI summary and gauge visualisation. (c) What to know more about your profiles page. (d) Notifica­
+tions log.
+2 Technically this chart shows the mean predicted by the Bayesian linear 
+regression model, so the model’s uncertainty is not represented, and it appears 
+as is typical for simple linear regression.
+A. Vasalou et al.                                                                                                                                                                                                                                
+Computers & Security 148 (2025) 104112 
+5 

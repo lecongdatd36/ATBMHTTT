@@ -1,0 +1,55 @@
+{
+  "test_command": ".venv/Scripts/python.exe -X utf8 -m unittest discover -s tests -p 'test_*.py' -q",
+  "unit_and_streamlit_tests": {
+    "status": "PASS",
+    "tests_run": 49,
+    "failures": 0,
+    "errors": 0,
+    "new_survey_tests": 24,
+    "coverage": [
+      "CSV schema, duplicate headers, missing columns, 19 complete participants and 152 unique trials",
+      "Explicit C1/C2/C3 normalization, original-answer preservation and independent scoring",
+      "Uncertain versus support versus missing answers and exact valid denominators",
+      "All terminal branches of the existing Fig5 decision tree",
+      "Missing scenario evidence, strict boolean answers and source provenance",
+      "Independent replay states and rejection of survey answers as Helper inputs",
+      "Scenario accuracy versus response agreement denominators; zero denominator remains unavailable",
+      "Reconciliation against the supplied historical scoring and summary CSVs",
+      "Public exports use only pseudonyms and whitelisted columns",
+      "End-to-end export on the actual recorded survey and verification of 300 DPI PNG",
+      "Fig5 form submission, validation and new-trial reset",
+      "Existing homepage and new survey page with S01 and S08 selected"
+    ]
+  },
+  "existing_attack_data_integration": {
+    "command": ".venv/Scripts/python.exe -X utf8 tests/kiem_thu_tich_hop.py",
+    "status": "PASS",
+    "checks_passed": 11
+  },
+  "existing_scoring_reconciliation": {
+    "status": "PASS",
+    "checks_passed": 17,
+    "checks_total": 17
+  },
+  "figure_review": {
+    "status": "PASS",
+    "file": "hinh7_khao_sat_nhom.png",
+    "width_px": 4950,
+    "height_px": 2700,
+    "dpi": 300,
+    "visually_inspected": true
+  },
+  "source_data_and_squid_state_unchanged": true,
+  "helper_research_coverage": {
+    "evaluable_scenarios": 0,
+    "not_evaluable_scenarios": 8,
+    "diagnosis_accuracy": null,
+    "diagnosis_agreement": null,
+    "action_agreement": null,
+    "reason": "No sourced answers to the Fig5 scenario-evidence questions were supplied. Unit-test branch fixtures are not research results."
+  },
+  "notes": [
+    "This report records the observed successful test runs; QA mutations and branch fixtures remained in memory or temporary directories.",
+    "Existing homepage use_container_width deprecation warnings do not cause test failures; unrelated source was not changed."
+  ]
+}

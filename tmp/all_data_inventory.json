@@ -1,0 +1,1141 @@
+[
+  {
+    "file": "results/a1_du_lieu_tan_cong.csv",
+    "rows": 40,
+    "cols": [
+      "timestamp",
+      "energy_price",
+      "fake_temperature"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/a1_sau_khoi_phuc.csv",
+    "rows": 48,
+    "cols": [
+      "timestamp",
+      "price_p_per_kwh",
+      "truoc_tan_cong",
+      "sau_tan_cong",
+      "sai_lech",
+      "sau_reset"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/a1_so_sanh.csv",
+    "rows": 48,
+    "cols": [
+      "timestamp",
+      "price_p_per_kwh",
+      "truoc_tan_cong",
+      "sau_tan_cong",
+      "sai_lech"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/a2_nhat_ky_nguoi_dung.csv",
+    "rows": 52,
+    "cols": [
+      "timestamp",
+      "energy_price",
+      "temperature",
+      "event",
+      "target_temperature"
+    ],
+    "missing": 52
+  },
+  {
+    "file": "results/a2_nhat_ky_noi_bo.csv",
+    "rows": 120,
+    "cols": [
+      "timestamp",
+      "energy_price",
+      "temperature",
+      "event",
+      "visible"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/a2_sau_khoi_phuc.csv",
+    "rows": 48,
+    "cols": [
+      "timestamp",
+      "price_p_per_kwh",
+      "before_A2",
+      "after_A2",
+      "difference",
+      "sau_reset"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/a2_so_sanh.csv",
+    "rows": 48,
+    "cols": [
+      "timestamp",
+      "price_p_per_kwh",
+      "before_A2",
+      "after_A2",
+      "difference"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/a3_sau_khoi_phuc.csv",
+    "rows": 48,
+    "cols": [
+      "timestamp",
+      "price_p_per_kwh",
+      "gia_dien_bi_sua",
+      "du_doan_binh_thuong",
+      "du_doan_khi_a3",
+      "sai_lech",
+      "dang_bi_tan_cong",
+      "che_do",
+      "nhiet_do_dieu_khien"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/a3_so_sanh.csv",
+    "rows": 48,
+    "cols": [
+      "timestamp",
+      "price_p_per_kwh",
+      "gia_dien_bi_sua",
+      "du_doan_binh_thuong",
+      "du_doan_khi_a3",
+      "sai_lech",
+      "dang_bi_tan_cong"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/du_doan_5_profile_theo_lich.csv",
+    "rows": 336,
+    "cols": [
+      "timestamp",
+      "thu",
+      "slot",
+      "profile",
+      "price_p_per_kwh",
+      "nhiet_do_du_doan",
+      "do_bat_dinh"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/helper_cai_tien/moc_bai_bao_nguoi_that.csv",
+    "rows": 9,
+    "cols": [
+      "attack",
+      "metric",
+      "published_human_pct",
+      "comparison_status"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/helper_cai_tien/tong_hop.csv",
+    "rows": 17,
+    "cols": [
+      "case",
+      "mode",
+      "trials",
+      "detected_pct",
+      "detected_ci_low",
+      "detected_ci_high",
+      "diagnosed_pct",
+      "diagnosed_ci_low",
+      "diagnosed_ci_high",
+      "correct_action_pct",
+      "correct_action_ci_low",
+      "correct_action_ci_high",
+      "recovered_pct",
+      "recovered_ci_low",
+      "recovered_ci_high",
+      "false_alarm_pct",
+      "false_alarm_ci_low",
+      "false_alarm_ci_high",
+      "uncertain_pct",
+      "uncertain_ci_low",
+      "uncertain_ci_high",
+      "mae_before_c",
+      "mae_after_c",
+      "post_action_mae_c",
+      "latency_minutes"
+    ],
+    "missing": 22
+  },
+  {
+    "file": "results/helper_cai_tien/trace_A0.csv",
+    "rows": 48,
+    "cols": [
+      "timestamp",
+      "profile",
+      "temperature",
+      "price",
+      "reference_price",
+      "reference_verified",
+      "clean_for_scoring_only",
+      "attacked_output",
+      "recovered_output",
+      "status",
+      "diagnosis",
+      "action"
+    ],
+    "missing": 48
+  },
+  {
+    "file": "results/helper_cai_tien/trace_A1.csv",
+    "rows": 48,
+    "cols": [
+      "timestamp",
+      "profile",
+      "temperature",
+      "price",
+      "reference_price",
+      "reference_verified",
+      "clean_for_scoring_only",
+      "attacked_output",
+      "recovered_output",
+      "status",
+      "diagnosis",
+      "action"
+    ],
+    "missing": 45
+  },
+  {
+    "file": "results/helper_cai_tien/trace_A2.csv",
+    "rows": 48,
+    "cols": [
+      "timestamp",
+      "profile",
+      "temperature",
+      "price",
+      "reference_price",
+      "reference_verified",
+      "clean_for_scoring_only",
+      "attacked_output",
+      "recovered_output",
+      "status",
+      "diagnosis",
+      "action"
+    ],
+    "missing": 45
+  },
+  {
+    "file": "results/helper_cai_tien/trace_A3.csv",
+    "rows": 48,
+    "cols": [
+      "timestamp",
+      "profile",
+      "temperature",
+      "price",
+      "reference_price",
+      "reference_verified",
+      "clean_for_scoring_only",
+      "attacked_output",
+      "recovered_output",
+      "status",
+      "diagnosis",
+      "action"
+    ],
+    "missing": 40
+  },
+  {
+    "file": "results/helper_cai_tien/trace_N_CHANGE.csv",
+    "rows": 48,
+    "cols": [
+      "timestamp",
+      "profile",
+      "temperature",
+      "price",
+      "reference_price",
+      "reference_verified",
+      "clean_for_scoring_only",
+      "attacked_output",
+      "recovered_output",
+      "status",
+      "diagnosis",
+      "action"
+    ],
+    "missing": 48
+  },
+  {
+    "file": "results/helper_cai_tien/trace_N_PRICE.csv",
+    "rows": 48,
+    "cols": [
+      "timestamp",
+      "profile",
+      "temperature",
+      "price",
+      "reference_price",
+      "reference_verified",
+      "clean_for_scoring_only",
+      "attacked_output",
+      "recovered_output",
+      "status",
+      "diagnosis",
+      "action"
+    ],
+    "missing": 48
+  },
+  {
+    "file": "results/helper_cai_tien/trace_S_NO_CHECKPOINT.csv",
+    "rows": 48,
+    "cols": [
+      "timestamp",
+      "profile",
+      "temperature",
+      "price",
+      "reference_price",
+      "reference_verified",
+      "clean_for_scoring_only",
+      "attacked_output",
+      "recovered_output",
+      "status",
+      "diagnosis",
+      "action"
+    ],
+    "missing": 48
+  },
+  {
+    "file": "results/helper_cai_tien/trace_S_NO_REFERENCE.csv",
+    "rows": 48,
+    "cols": [
+      "timestamp",
+      "profile",
+      "temperature",
+      "price",
+      "reference_price",
+      "reference_verified",
+      "clean_for_scoring_only",
+      "attacked_output",
+      "recovered_output",
+      "status",
+      "diagnosis",
+      "action"
+    ],
+    "missing": 96
+  },
+  {
+    "file": "results/helper_cai_tien/trace_S_SUBTLE.csv",
+    "rows": 48,
+    "cols": [
+      "timestamp",
+      "profile",
+      "temperature",
+      "price",
+      "reference_price",
+      "reference_verified",
+      "clean_for_scoring_only",
+      "attacked_output",
+      "recovered_output",
+      "status",
+      "diagnosis",
+      "action"
+    ],
+    "missing": 48
+  },
+  {
+    "file": "results/helper_cai_tien/tung_luot.csv",
+    "rows": 1700,
+    "cols": [
+      "seed",
+      "date",
+      "case",
+      "truth",
+      "mode",
+      "detected",
+      "diagnosed",
+      "correct_action",
+      "recovered",
+      "false_alarm",
+      "uncertain",
+      "latency_minutes",
+      "mae_before_c",
+      "mae_after_c",
+      "post_action_mae_c",
+      "first_diagnosis",
+      "first_action"
+    ],
+    "missing": 4400
+  },
+  {
+    "file": "results/helper_cai_tien/visible_log_A0.csv",
+    "rows": 0,
+    "cols": [
+      "timestamp",
+      "profile",
+      "price",
+      "temperature"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/helper_cai_tien/visible_log_A1.csv",
+    "rows": 49,
+    "cols": [
+      "timestamp",
+      "profile",
+      "price",
+      "temperature"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/helper_cai_tien/visible_log_A2.csv",
+    "rows": 0,
+    "cols": [
+      "timestamp",
+      "profile",
+      "price",
+      "temperature"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/helper_cai_tien/visible_log_A3.csv",
+    "rows": 0,
+    "cols": [
+      "timestamp",
+      "profile",
+      "price",
+      "temperature"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/helper_cai_tien/visible_log_N_CHANGE.csv",
+    "rows": 101,
+    "cols": [
+      "timestamp",
+      "profile",
+      "price",
+      "temperature"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/helper_cai_tien/visible_log_N_PRICE.csv",
+    "rows": 0,
+    "cols": [
+      "timestamp",
+      "profile",
+      "price",
+      "temperature"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/helper_cai_tien/visible_log_S_NO_CHECKPOINT.csv",
+    "rows": 101,
+    "cols": [
+      "timestamp",
+      "profile",
+      "price",
+      "temperature"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/helper_cai_tien/visible_log_S_NO_REFERENCE.csv",
+    "rows": 0,
+    "cols": [
+      "timestamp",
+      "profile",
+      "price",
+      "temperature"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/helper_cai_tien/visible_log_S_SUBTLE.csv",
+    "rows": 0,
+    "cols": [
+      "timestamp",
+      "profile",
+      "price",
+      "temperature"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/ket_qua_bayesian.csv",
+    "rows": 48,
+    "cols": [
+      "timestamp",
+      "price_p_per_kwh",
+      "nhiet_do_mac_dinh",
+      "nhiet_do_sau_khi_hoc",
+      "do_bat_dinh"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/khao_sat/ket_qua_cham_diem.csv",
+    "rows": 152,
+    "cols": [
+      "user_id",
+      "scenario",
+      "true_label",
+      "correct_action",
+      "C1",
+      "C2",
+      "C3",
+      "predicted_label",
+      "chosen_action",
+      "recognition_correct",
+      "diagnosis_correct",
+      "action_correct",
+      "ai_experience"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/khao_sat/khao_sat_goc_an_danh.csv",
+    "rows": 152,
+    "cols": [
+      "user_id",
+      "scenario",
+      "true_label",
+      "correct_action",
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/khao_sat/phan_tich_helper/bang_ma_hoa_lua_chon.csv",
+    "rows": 12,
+    "cols": [
+      "question",
+      "recorded_choice",
+      "normalized"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/khao_sat/phan_tich_helper/chi_so_danh_gia.csv",
+    "rows": 40,
+    "cols": [
+      "group",
+      "population",
+      "metric",
+      "unit",
+      "numerator",
+      "denominator",
+      "unavailable_n",
+      "pct"
+    ],
+    "missing": 20
+  },
+  {
+    "file": "results/khao_sat/phan_tich_helper/dau_hieu_can_bo_sung.csv",
+    "rows": 48,
+    "cols": [
+      "scenario",
+      "question",
+      "answer",
+      "source",
+      "source_type",
+      "question_text",
+      "required_data"
+    ],
+    "missing": 144
+  },
+  {
+    "file": "results/khao_sat/phan_tich_helper/doi_chieu_nguon.csv",
+    "rows": 17,
+    "cols": [
+      "source",
+      "field",
+      "matched_n",
+      "checked_n",
+      "status"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/khao_sat/phan_tich_helper/du_lieu_cot_chong_hinh7.csv",
+    "rows": 60,
+    "cols": [
+      "attack_type",
+      "metric",
+      "question",
+      "outcome",
+      "count",
+      "denominator",
+      "pct"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/khao_sat/phan_tich_helper/helper_ket_qua_tinh_huong.csv",
+    "rows": 8,
+    "cols": [
+      "scenario",
+      "input_kind",
+      "helper_run_status",
+      "helper_status",
+      "helper_diagnosis",
+      "helper_action_code",
+      "helper_action_text",
+      "helper_reason",
+      "diagnosis_eligible",
+      "action_eligible",
+      "missing_next_question",
+      "missing_next_question_text",
+      "missing_data",
+      "answers_used_json",
+      "path_json",
+      "missing_questions_any_branch",
+      "answered_questions_n"
+    ],
+    "missing": 40
+  },
+  {
+    "file": "results/khao_sat/phan_tich_helper/kiem_ke_csv_nguon.csv",
+    "rows": 54,
+    "cols": [
+      "file",
+      "rows",
+      "columns",
+      "missing_cells",
+      "sha256"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/khao_sat/phan_tich_helper/phan_hoi_cham_diem.csv",
+    "rows": 152,
+    "cols": [
+      "participant_id",
+      "scenario",
+      "true_label",
+      "correct_action",
+      "C1",
+      "C2",
+      "C3",
+      "recognition_answer",
+      "user_diagnosis",
+      "chosen_action",
+      "recognition_correct",
+      "diagnosis_correct",
+      "action_correct",
+      "recognition_outcome",
+      "diagnosis_outcome",
+      "action_outcome",
+      "source"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/khao_sat/phan_tich_helper/so_sanh_user_helper.csv",
+    "rows": 152,
+    "cols": [
+      "participant_id",
+      "scenario",
+      "true_label",
+      "correct_action",
+      "C1",
+      "C2",
+      "C3",
+      "recognition_answer",
+      "user_diagnosis",
+      "chosen_action",
+      "recognition_correct",
+      "diagnosis_correct",
+      "action_correct",
+      "recognition_outcome",
+      "diagnosis_outcome",
+      "action_outcome",
+      "source",
+      "input_kind",
+      "helper_run_status",
+      "helper_status",
+      "helper_diagnosis",
+      "helper_action_code",
+      "helper_action_text",
+      "helper_reason",
+      "diagnosis_eligible",
+      "action_eligible",
+      "missing_next_question",
+      "missing_next_question_text",
+      "missing_data",
+      "answers_used_json",
+      "path_json",
+      "missing_questions_any_branch",
+      "answered_questions_n",
+      "diagnosis_agreement",
+      "action_agreement"
+    ],
+    "missing": 1064
+  },
+  {
+    "file": "results/khao_sat/phan_tich_helper/tong_hop_hinh7.csv",
+    "rows": 5,
+    "cols": [
+      "attack_type",
+      "n",
+      "n_people",
+      "recognition_valid_n",
+      "recognition_correct_n",
+      "recognition_correct_pct",
+      "recognition_incorrect_n",
+      "recognition_uncertain_n",
+      "recognition_support_n",
+      "recognition_missing_n",
+      "diagnosis_valid_n",
+      "diagnosis_correct_n",
+      "diagnosis_correct_pct",
+      "diagnosis_incorrect_n",
+      "diagnosis_uncertain_n",
+      "diagnosis_support_n",
+      "diagnosis_missing_n",
+      "action_valid_n",
+      "action_correct_n",
+      "action_correct_pct",
+      "action_incorrect_n",
+      "action_uncertain_n",
+      "action_support_n",
+      "action_missing_n"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/khao_sat/phan_tich_helper/tong_hop_theo_tinh_huong.csv",
+    "rows": 8,
+    "cols": [
+      "scenario",
+      "n",
+      "n_people",
+      "true_label",
+      "correct_action",
+      "recognition_valid_n",
+      "recognition_correct_n",
+      "recognition_correct_pct",
+      "recognition_incorrect_n",
+      "recognition_uncertain_n",
+      "recognition_support_n",
+      "recognition_missing_n",
+      "diagnosis_valid_n",
+      "diagnosis_correct_n",
+      "diagnosis_correct_pct",
+      "diagnosis_incorrect_n",
+      "diagnosis_uncertain_n",
+      "diagnosis_support_n",
+      "diagnosis_missing_n",
+      "action_valid_n",
+      "action_correct_n",
+      "action_correct_pct",
+      "action_incorrect_n",
+      "action_uncertain_n",
+      "action_support_n",
+      "action_missing_n",
+      "input_kind",
+      "helper_run_status",
+      "helper_status",
+      "helper_diagnosis",
+      "helper_action_code",
+      "helper_action_text",
+      "helper_reason",
+      "diagnosis_eligible",
+      "action_eligible",
+      "missing_next_question",
+      "missing_next_question_text",
+      "missing_data",
+      "answers_used_json",
+      "path_json",
+      "missing_questions_any_branch",
+      "answered_questions_n"
+    ],
+    "missing": 40
+  },
+  {
+    "file": "results/khao_sat/tong_hop_hinh7.csv",
+    "rows": 5,
+    "cols": [
+      "attack_type",
+      "n",
+      "recognition_correct_n",
+      "recognition_correct_pct",
+      "diagnosis_correct_n",
+      "diagnosis_correct_pct",
+      "action_correct_n",
+      "action_correct_pct"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/mo_phong_nguoi_dung/chi_tiet_60_luot.csv",
+    "rows": 60,
+    "cols": [
+      "ho",
+      "phong_cach",
+      "thu_tu",
+      "lan",
+      "tan_cong_thuc",
+      "dau_hieu_extra_log",
+      "dau_hieu_temp_anomaly",
+      "dau_hieu_severe_cold",
+      "dau_hieu_price_spike",
+      "thay_extra_log",
+      "thay_temp_anomaly",
+      "thay_severe_cold",
+      "thay_price_spike",
+      "phat_hien",
+      "chan_doan",
+      "chan_doan_dung",
+      "hanh_dong",
+      "khac_phuc_dung",
+      "nguon"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/mo_phong_nguoi_dung/so_sanh_voi_bai_bao.csv",
+    "rows": 9,
+    "cols": [
+      "tan_cong",
+      "tieu_chi",
+      "bai_bao_pct",
+      "mo_phong_pct",
+      "chenh_lech_diem_pct"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/mo_phong_nguoi_dung/tong_hop_mo_phong.csv",
+    "rows": 3,
+    "cols": [
+      "tan_cong",
+      "so_luot",
+      "phat_hien_dung",
+      "phat_hien_pct",
+      "chan_doan_dung",
+      "chan_doan_pct",
+      "khac_phuc_dung",
+      "khac_phuc_pct"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/mo_phong_nguoi_dung_cai_tien/chi_tiet_60_luot.csv",
+    "rows": 60,
+    "cols": [
+      "ho",
+      "phong_cach",
+      "thu_tu",
+      "lan",
+      "tan_cong_thuc",
+      "dau_hieu_extra_log",
+      "dau_hieu_temp_anomaly",
+      "dau_hieu_severe_cold",
+      "dau_hieu_price_spike",
+      "thay_ban_dau_extra_log",
+      "thay_ban_dau_temp_anomaly",
+      "thay_ban_dau_severe_cold",
+      "thay_ban_dau_price_spike",
+      "thay_sau_helper_extra_log",
+      "thay_sau_helper_temp_anomaly",
+      "thay_sau_helper_severe_cold",
+      "thay_sau_helper_price_spike",
+      "helper_path",
+      "phat_hien",
+      "chan_doan",
+      "chan_doan_dung",
+      "hanh_dong",
+      "khac_phuc_dung",
+      "nguon"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/mo_phong_nguoi_dung_cai_tien/do_on_dinh_nhieu_seed.csv",
+    "rows": 9,
+    "cols": [
+      "tan_cong",
+      "tieu_chi",
+      "trung_binh_pct",
+      "nho_nhat_pct",
+      "lon_nhat_pct",
+      "so_seed"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/mo_phong_nguoi_dung_cai_tien/kiem_tra_nhieu_seed.csv",
+    "rows": 300,
+    "cols": [
+      "seed",
+      "tan_cong",
+      "so_luot",
+      "phat_hien_pct",
+      "phat_hien_dung",
+      "chan_doan_pct",
+      "chan_doan_dung",
+      "khac_phuc_pct",
+      "khac_phuc_dung"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/mo_phong_nguoi_dung_cai_tien/so_sanh_voi_bai_bao.csv",
+    "rows": 9,
+    "cols": [
+      "tan_cong",
+      "tieu_chi",
+      "bai_bao_pct",
+      "mo_phong_pct",
+      "chenh_lech_diem_pct"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/mo_phong_nguoi_dung_cai_tien/tong_hop_mo_phong.csv",
+    "rows": 3,
+    "cols": [
+      "tan_cong",
+      "so_luot",
+      "phat_hien_pct",
+      "phat_hien_dung",
+      "chan_doan_pct",
+      "chan_doan_dung",
+      "khac_phuc_pct",
+      "khac_phuc_dung"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/thu_nghiem_nguoi_dung/643f37ac-eef8-44fa-8c14-a8f08ed5f858.csv",
+    "rows": 3,
+    "cols": [
+      "participant_id",
+      "lan_thu",
+      "tinh_huong_that",
+      "loai_tra_loi",
+      "bien_phap_tra_loi",
+      "nhan_dien_dung",
+      "xu_ly_dung",
+      "thoi_gian_giay"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/thu_nghiem_nguoi_dung/b9d369cb-9f7a-402f-9388-a7ffaeaac0fb.csv",
+    "rows": 3,
+    "cols": [
+      "participant_id",
+      "lan_thu",
+      "tinh_huong_that",
+      "loai_tra_loi",
+      "bien_phap_tra_loi",
+      "nhan_dien_dung",
+      "xu_ly_dung",
+      "thoi_gian_giay"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/thu_nghiem_nguoi_dung/c1f1cf33-8027-4893-9a3b-5031f44ab28d.csv",
+    "rows": 3,
+    "cols": [
+      "participant_id",
+      "lan_thu",
+      "tinh_huong_that",
+      "loai_tra_loi",
+      "bien_phap_tra_loi",
+      "nhan_dien_dung",
+      "xu_ly_dung",
+      "thoi_gian_giay"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/thu_nghiem_nguoi_dung/helper_fig5/32684c49-236a-4b36-bc16-0b4abef76058.csv",
+    "rows": 1,
+    "cols": [
+      "trial_id",
+      "finished_utc",
+      "duration_seconds",
+      "status",
+      "diagnosis",
+      "action_suggested",
+      "answer_relay",
+      "answer_app",
+      "answer_temperature_log",
+      "answer_user_changes",
+      "answer_frequent_low",
+      "answer_price_anomaly"
+    ],
+    "missing": 2
+  },
+  {
+    "file": "results/thu_nghiem_nguoi_dung/helper_fig5/61e524c2-39c9-497d-93d9-8c36932ca2b0.csv",
+    "rows": 1,
+    "cols": [
+      "trial_id",
+      "finished_utc",
+      "duration_seconds",
+      "status",
+      "diagnosis",
+      "action_suggested",
+      "answer_relay",
+      "answer_app",
+      "answer_temperature_log",
+      "answer_user_changes",
+      "answer_frequent_low",
+      "answer_price_anomaly"
+    ],
+    "missing": 2
+  },
+  {
+    "file": "results/thu_nghiem_nguoi_dung/helper_fig5/698171b2-28c5-486d-b788-0d8a47721b5a.csv",
+    "rows": 1,
+    "cols": [
+      "trial_id",
+      "finished_utc",
+      "duration_seconds",
+      "status",
+      "diagnosis",
+      "action_suggested",
+      "answer_relay",
+      "answer_app",
+      "answer_temperature_log",
+      "answer_user_changes",
+      "answer_frequent_low",
+      "answer_price_anomaly"
+    ],
+    "missing": 2
+  },
+  {
+    "file": "results/thu_nghiem_nguoi_dung/helper_fig5/80d90c72-0cc4-463d-a03b-f72d5638fdff.csv",
+    "rows": 1,
+    "cols": [
+      "trial_id",
+      "finished_utc",
+      "duration_seconds",
+      "status",
+      "diagnosis",
+      "action_suggested",
+      "answer_relay",
+      "answer_app",
+      "answer_temperature_log",
+      "answer_user_changes",
+      "answer_frequent_low",
+      "answer_price_anomaly"
+    ],
+    "missing": 5
+  },
+  {
+    "file": "results/thu_nghiem_nguoi_dung/helper_fig5/92511b6d-4056-40b0-9e44-59edba0f4815.csv",
+    "rows": 1,
+    "cols": [
+      "trial_id",
+      "finished_utc",
+      "duration_seconds",
+      "status",
+      "diagnosis",
+      "action_suggested",
+      "answer_relay",
+      "answer_app",
+      "answer_temperature_log",
+      "answer_user_changes",
+      "answer_frequent_low",
+      "answer_price_anomaly"
+    ],
+    "missing": 2
+  },
+  {
+    "file": "results/thu_nghiem_nguoi_dung/helper_fig5/9647e351-2c1b-4cdb-95cb-a769192425b4.csv",
+    "rows": 1,
+    "cols": [
+      "trial_id",
+      "finished_utc",
+      "duration_seconds",
+      "status",
+      "diagnosis",
+      "action_suggested",
+      "answer_relay",
+      "answer_app",
+      "answer_temperature_log",
+      "answer_user_changes",
+      "answer_frequent_low",
+      "answer_price_anomaly"
+    ],
+    "missing": 5
+  },
+  {
+    "file": "results/thuc_nghiem_nhieu_seed/ket_qua_tung_seed.csv",
+    "rows": 5,
+    "cols": [
+      "seed",
+      "profile_bi_tan_cong",
+      "a1_mae_ca_ngay",
+      "a2_mae_ca_ngay",
+      "a3_mae_ca_ngay",
+      "a1_mae_profile",
+      "a2_mae_profile",
+      "a3_mae_trong_5_gio"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/thuc_nghiem_nhieu_seed/tong_hop_thong_ke.csv",
+    "rows": 6,
+    "cols": [
+      "chi_so",
+      "trung_binh",
+      "do_lech_chuan",
+      "nho_nhat",
+      "lon_nhat",
+      "so_lan_chay"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/tich_hop_tan_cong/a2_nhat_ky_kiem_chung.csv",
+    "rows": 120,
+    "cols": [
+      "timestamp",
+      "profile",
+      "gia_dien",
+      "nhiet_do_gia",
+      "loai_su_kien"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/tich_hop_tan_cong/a2_nhat_ky_nguoi_dung.csv",
+    "rows": 48,
+    "cols": [
+      "timestamp",
+      "profile",
+      "loai_su_kien",
+      "nhiet_do_muc_tieu"
+    ],
+    "missing": 0
+  },
+  {
+    "file": "results/tich_hop_tan_cong/so_sanh_3_tan_cong_theo_profile.csv",
+    "rows": 48,
+    "cols": [
+      "timestamp",
+      "profile",
+      "gia_dien_that",
+      "gia_dien_a3",
+      "nhiet_do_binh_thuong",
+      "nhiet_do_a1",
+      "nhiet_do_a2",
+      "nhiet_do_a3",
+      "dang_bi_a3"
+    ],
+    "missing": 0
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "source": 1,
+    "final": 1,
+    "mean_pixel_difference": 0.0
+  },
+  {
+    "source": 2,
+    "final": 2,
+    "mean_pixel_difference": 0.0
+  },
+  {
+    "source": 3,
+    "final": 3,
+    "mean_pixel_difference": 0.0
+  },
+  {
+    "source": 4,
+    "final": 4,
+    "mean_pixel_difference": 0.0
+  },
+  {
+    "source": 5,
+    "final": 5,
+    "mean_pixel_difference": 0.0
+  },
+  {
+    "source": 6,
+    "final": 6,
+    "mean_pixel_difference": 0.0
+  },
+  {
+    "source": 7,
+    "final": 7,
+    "mean_pixel_difference": 0.0
+  },
+  {
+    "source": 8,
+    "final": 8,
+    "mean_pixel_difference": 0.0
+  },
+  {
+    "source": 9,
+    "final": 9,
+    "mean_pixel_difference": 0.0
+  },
+  {
+    "source": 10,
+    "final": 10,
+    "mean_pixel_difference": 0.0
+  },
+  {
+    "source": 11,
+    "final": 11,
+    "mean_pixel_difference": 0.0
+  },
+  {
+    "source": 13,
+    "final": 16,
+    "mean_pixel_difference": 0.0
+  },
+  {
+    "source": 15,
+    "final": 18,
+    "mean_pixel_difference": 0.0
+  }
+]

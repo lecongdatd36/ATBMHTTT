@@ -1,0 +1,557 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        11,
+        14
+      ]
+    ],
+    "date-time": "2026-11-14T17:59:19Z",
+    "timestamp": 1794679159502,
+    "version": "4.9.1"
+  },
+  "publisher-location": "Cham",
+  "reference-count": 25,
+  "publisher": "Springer International Publishing",
+  "isbn-type": [
+    {
+      "value": "9783030811105",
+      "type": "print"
+    },
+    {
+      "value": "9783030811112",
+      "type": "electronic"
+    }
+  ],
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2021,
+            1,
+            1
+          ]
+        ],
+        "date-time": "2021-01-01T00:00:00Z",
+        "timestamp": 1609459200000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2021,
+            1,
+            1
+          ]
+        ],
+        "date-time": "2021-01-01T00:00:00Z",
+        "timestamp": 1609459200000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "link.springer.com"
+    ],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+    "date-parts": [
+      [
+        2021
+      ]
+    ]
+  },
+  "DOI": "10.1007/978-3-030-81111-2_10",
+  "type": "book-chapter",
+  "created": {
+    "date-parts": [
+      [
+        2021,
+        7,
+        7
+      ]
+    ],
+    "date-time": "2021-07-07T02:02:42Z",
+    "timestamp": 1625623362000
+  },
+  "page": "115-126",
+  "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 8,
+  "title": [
+    "When Googling It Doesn’t Work: The Challenge of Finding Security Advice for Smart Home Devices"
+  ],
+  "prefix": "10.1007",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0003-1246-1528",
+      "authenticated-orcid": false,
+      "given": "Sarah",
+      "family": "Turner",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-4118-1680",
+      "authenticated-orcid": false,
+      "given": "Jason",
+      "family": "Nurse",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Shujun",
+      "family": "Li",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "297",
+  "published-online": {
+    "date-parts": [
+      [
+        2021,
+        7,
+        8
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "issue": "1",
+      "key": "10_CR1",
+      "doi-asserted-by": "publisher",
+      "first-page": "1",
+      "DOI": "10.1186/s40163-019-0110-3",
+      "volume": "9",
+      "author": "JM Blythe",
+      "year": "2020",
+      "unstructured": "Blythe, J.M., Johnson, S.D., Manning, M.: What is security worth to consumers? investigating willingness to pay for secure Internet of Things devices. Crime Sci. 9(1), 1–9 (2020). https://doi.org/10.1186/s40163-019-0110-3",
+      "journal-title": "Crime Sci."
+    },
+    {
+      "key": "10_CR2",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Blythe, J.M., Sombatruang, N., Johnson, S.D.: What security features and crime prevention advice is communicated in consumer IoT device manuals and support pages? J. Cybersecur. 5(1), tyz005:1-tyz005:10 (2019). https://doi.org/10.1093/cybsec/tyz005",
+      "DOI": "10.1093/cybsec/tyz005"
+    },
+    {
+      "key": "10_CR3",
+      "volume-title": "Culture, Media and Sport: Code of practice for consumer IoT security",
+      "author": "Department for Digital",
+      "year": "2018",
+      "unstructured": "Department for Digital: Culture, Media and Sport: Code of practice for consumer IoT security. Tech. rep, Department for Digital, Culture, Media and Sport (2018)"
+    },
+    {
+      "key": "10_CR4",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Dupuis, M., Geiger, T., Slayton, M., Dewing, F.: The use and non-use of cybersecurity tools among consumers: Do they want help? In: Proceedings of the 20th Annual SIG Conference on Information Technology Education, pp. 81–86. ACM (2019). https://doi.org/10.1145/3349266.3351419",
+      "DOI": "10.1145/3349266.3351419"
+    },
+    {
+      "key": "10_CR5",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Ehrenberg, N., Keinonen, T.: The technology is enemy for me at the moment: How smart home technologies assert control beyond intent. In: Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems. No. 401. ACM, New York (2021). https://doi.org/10.1145/3411764.3445058",
+      "DOI": "10.1145/3411764.3445058"
+    },
+    {
+      "key": "10_CR6",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Emami-Naeini, P., Agarwal, Y., Faith Cranor, L., Hibshi, H.: Ask the Experts: What Should Be on an IoT Privacy and Security Label? In: 2020 IEEE Symposium on Security and Privacy (SP), pp. 447–464 (2020). https://doi.org/10.1109/SP40000.2020.00043",
+      "DOI": "10.1109/SP40000.2020.00043"
+    },
+    {
+      "key": "10_CR7",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Emami-Naeini, P., Dixon, H., Agarwal, Y., Cranor, L.F.: Exploring how privacy and security factor into IoT device purchase behavior. In: Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems, pp. 534:1–534:12. ACM (2019). https://doi.org/10.1145/3290605.3300764",
+      "DOI": "10.1145/3290605.3300764"
+    },
+    {
+      "key": "10_CR8",
+      "unstructured": "Gcaza, N.: Cybersecurity awareness and education: a necessary parameter for smart communities. In: Proceedings of the Twelfth International Symposium on Human Aspects of Information Security & Assurance (HAISA 2018), pp. 80–90. University of Plymouth (2018)"
+    },
+    {
+      "key": "10_CR9",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Geeng, C., Roesner, F.: Who’s in control? interactions in multi-user smart homes. In: Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems. p. 268:1–268:13. ACM (2019). https://doi.org/10.1145/3290605.3300498",
+      "DOI": "10.1145/3290605.3300498"
+    },
+    {
+      "key": "10_CR10",
+      "unstructured": "Johnson, J.: Market share held by the leading search engines in the United Kingdom (UK) as of June 2020. Market research report, Statista (2020). https://www.statista.com/statistics/280269/market-share-held-by-search-engines-in-the-united-kingdom/"
+    },
+    {
+      "key": "10_CR11",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Kulyk, O., Milanovic, K., Pitt, J.: Does my smart device provider care about my privacy? investigating trust factors and user attitudes in IoT systems. In: Proceedings of the 11th Nordic Conference on Human-Computer Interaction: Shaping Experiences, Shaping Society. ACM (2020)",
+      "DOI": "10.1145/3419249.3420108"
+    },
+    {
+      "key": "10_CR12",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Luger, E., Sellen, A.: “Like having a really bad PA\": The gulf between user expectation and experience of conversational agents. In: Proceedings of the 2016 CHI Conference on Human Factors in Computing Systems, pp. 5286–5297. ACM (2016). https://doi.org/10.1145/2858036.2858288",
+      "DOI": "10.1145/2858036.2858288"
+    },
+    {
+      "key": "10_CR13",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Oygür, I., Epstein, D.A., Chen, Y.: Raising the responsible child: Collaborative work in the use of activity trackers for children. Proc. ACM Hum.-Comput. Interact. 4(CSCW2) (Oct 2020). DOI: 10.1145/3415228",
+      "DOI": "10.1145/3415228"
+    },
+    {
+      "key": "10_CR14",
+      "unstructured": "Ray, L.: We surveyed 1,400 searchers about Google - here’s what we learned. Blog article (2019). https://moz.com/blog/new-google-survey-results"
+    },
+    {
+      "key": "10_CR15",
+      "unstructured": "Redmiles, E., et al.: A comprehensive quality evaluation of security and privacy advice on the Web. In: Proceedings of 29th USENIX Security Symposium, pp. 89–108. USENIX Association (2020). https://www.usenix.org/conference/usenixsecurity20/presentation/redmiles"
+    },
+    {
+      "key": "10_CR16",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Renaud, K., Shepherd, L.A.: How to make privacy policies both GDPR-compliant and usable. In: Proceedings of 2018 International Conference On Cyber Situational Awareness, Data Analytics And Assessment, pp. 1–8 (2018)",
+      "DOI": "10.1109/CyberSA.2018.8551442"
+    },
+    {
+      "key": "10_CR17",
+      "doi-asserted-by": "publisher",
+      "first-page": "198",
+      "DOI": "10.1016/j.cose.2018.06.006",
+      "volume": "78",
+      "author": "K Renaud",
+      "year": "2018",
+      "unstructured": "Renaud, K., Flowerday, S., Warkentin, M., Cockshott, P., Orgeron, C.: Is the responsibilization of the cyber security risk reasonable and judicious? Comput. Secur. 78, 198–211 (2018). https://doi.org/10.1016/j.cose.2018.06.006",
+      "journal-title": "Comput. Secur."
+    },
+    {
+      "key": "10_CR18",
+      "doi-asserted-by": "crossref",
+      "unstructured": "van Steen, T., Norris, E., Atha, K., Joinson, A.: What (if any) behaviour change techniques do government-led cybersecurity awareness campaigns use? J. Cybersecur. 6(1) (2020)",
+      "DOI": "10.1093/cybsec/tyaa019"
+    },
+    {
+      "key": "10_CR19",
+      "unstructured": "Tabassum, M., Kosinski, T., Lipford, H.R.: “I don’t own the data\": End user perceptions of smart home device data practices and risks. In: Fifteenth Symposium on Usable Privacy and Security (SOUPS 2019), pp. 435–450. USENIX Association, Santa Clara, CA, August 2019. https://www.usenix.org/conference/soups2019/presentation/tabassum"
+    },
+    {
+      "key": "10_CR20",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Tanczer, L.M., Steenmans, I., Elsden, M., Blackstock, J., Carr, M.: Emerging risks in the IoT ecosystem: Who’s afraid of the big bad smart fridge? In: Living in the Internet of Things: Cybersecurity of the IoT - 2018, pp. 1–9. IET (2018)",
+      "DOI": "10.1049/cp.2018.0033"
+    },
+    {
+      "key": "10_CR21",
+      "unstructured": "techUK and GfK: The state of the connected home 2020. Industry report, techUK (2020). https://www.techuk.org/resource/the-state-of-the-connected-home-2020-report-edition-4.html"
+    },
+    {
+      "key": "10_CR22",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Turner, S., Quintero, J.G., Turner, S., Lis, J., Tanczer, L.M.: The exercisability of the right to data portability in the emerging Internet of Things (IoT) environment. New Media & Society 0(0) (0). https://doi.org/10.1177/1461444820934033",
+      "DOI": "10.1177/1461444820934033"
+    },
+    {
+      "key": "10_CR23",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Voit, A., Niess, J., Eckerth, C., Ernst, M., Weingärtner, H., Woundefinedniak, P.W.: ‘It’s not a romantic relationship’: stories of adoption and abandonment of smart speakers at home. In: Proceedings of the 19th International Conference on Mobile and Ubiquitous Multimedia, pp. 71–82. ACM (2020). https://doi.org/10.1145/3428361.3428469",
+      "DOI": "10.1145/3428361.3428469"
+    },
+    {
+      "key": "10_CR24",
+      "unstructured": "Zeng, E., Mare, S., Roesner, F.: End user security and privacy concerns with smart homes. In: Thirteenth Symposium on Usable Privacy and Security (SOUPS 2017), pp. 65–80. USENIX Association, Santa Clara, CA, July 2017. https://www.usenix.org/conference/soups2017/technical-sessions/presentation/zeng"
+    },
+    {
+      "key": "10_CR25",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Zou, Y., Danino, S., Sun, K., Schaub, F.: You ‘might’ be affected: An empirical analysis of readability and usability issues in data breach notifications. In: Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems, pp. 194:1–194:14. ACM (2019). https://doi.org/10.1145/3290605.3300424",
+      "DOI": "10.1145/3290605.3300424"
+    }
+  ],
+  "container-title": [
+    "IFIP Advances in Information and Communication Technology",
+    "Human Aspects of Information Security and Assurance"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://link.springer.com/content/pdf/10.1007/978-3-030-81111-2_10",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        7,
+        6
+      ]
+    ],
+    "date-time": "2025-07-06T18:02:58Z",
+    "timestamp": 1751824978000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://link.springer.com/10.1007/978-3-030-81111-2_10"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2021
+      ]
+    ]
+  },
+  "ISBN": [
+    "9783030811105",
+    "9783030811112"
+  ],
+  "references-count": 25,
+  "URL": "https://doi.org/10.1007/978-3-030-81111-2_10",
+  "relation": {
+    "is-part-of": [
+      {
+        "id-type": "doi",
+        "id": "https://doi.org/10.1007/978-3-030-81111-2",
+        "asserted-by": "object"
+      }
+    ]
+  },
+  "ISSN": [
+    "1868-4238",
+    "1868-422X"
+  ],
+  "issn-type": [
+    {
+      "value": "1868-4238",
+      "type": "print"
+    },
+    {
+      "value": "1868-422X",
+      "type": "electronic"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2021
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "8 July 2021",
+      "order": 1,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+        "name": "ChapterHistory",
+        "label": "Chapter History"
+      }
+    },
+    {
+      "value": "HAISA",
+      "order": 1,
+      "name": "conference_acronym",
+      "label": "Conference Acronym",
+      "group": {
+        "name": "ConferenceInfo",
+        "label": "Conference Information"
+      }
+    },
+    {
+      "value": "International Symposium on Human Aspects of Information Security and Assurance",
+      "order": 2,
+      "name": "conference_name",
+      "label": "Conference Name",
+      "group": {
+        "name": "ConferenceInfo",
+        "label": "Conference Information"
+      }
+    },
+    {
+      "value": "2021",
+      "order": 5,
+      "name": "conference_year",
+      "label": "Conference Year",
+      "group": {
+        "name": "ConferenceInfo",
+        "label": "Conference Information"
+      }
+    },
+    {
+      "value": "7 July 2021",
+      "order": 7,
+      "name": "conference_start_date",
+      "label": "Conference Start Date",
+      "group": {
+        "name": "ConferenceInfo",
+        "label": "Conference Information"
+      }
+    },
+    {
+      "value": "9 July 2021",
+      "order": 8,
+      "name": "conference_end_date",
+      "label": "Conference End Date",
+      "group": {
+        "name": "ConferenceInfo",
+        "label": "Conference Information"
+      }
+    },
+    {
+      "value": "15",
+      "order": 9,
+      "name": "conference_number",
+      "label": "Conference Number",
+      "group": {
+        "name": "ConferenceInfo",
+        "label": "Conference Information"
+      }
+    },
+    {
+      "value": "haisa2021",
+      "order": 10,
+      "name": "conference_id",
+      "label": "Conference ID",
+      "group": {
+        "name": "ConferenceInfo",
+        "label": "Conference Information"
+      }
+    },
+    {
+      "value": "https://www.haisa.org/?page=home",
+      "order": 11,
+      "name": "conference_url",
+      "label": "Conference URL",
+      "group": {
+        "name": "ConferenceInfo",
+        "label": "Conference Information"
+      }
+    },
+    {
+      "value": "Double-blind",
+      "order": 1,
+      "name": "type",
+      "label": "Type",
+      "group": {
+        "name": "ConfEventPeerReviewInformation",
+        "label": "Peer Review Information (provided by the conference organizers)"
+      }
+    },
+    {
+      "value": "EasyChair",
+      "order": 2,
+      "name": "conference_management_system",
+      "label": "Conference Management System",
+      "group": {
+        "name": "ConfEventPeerReviewInformation",
+        "label": "Peer Review Information (provided by the conference organizers)"
+      }
+    },
+    {
+      "value": "30",
+      "order": 3,
+      "name": "number_of_submissions_sent_for_review",
+      "label": "Number of Submissions Sent for Review",
+      "group": {
+        "name": "ConfEventPeerReviewInformation",
+        "label": "Peer Review Information (provided by the conference organizers)"
+      }
+    },
+    {
+      "value": "18",
+      "order": 4,
+      "name": "number_of_full_papers_accepted",
+      "label": "Number of Full Papers Accepted",
+      "group": {
+        "name": "ConfEventPeerReviewInformation",
+        "label": "Peer Review Information (provided by the conference organizers)"
+      }
+    },
+    {
+      "value": "0",
+      "order": 5,
+      "name": "number_of_short_papers_accepted",
+      "label": "Number of Short Papers Accepted",
+      "group": {
+        "name": "ConfEventPeerReviewInformation",
+        "label": "Peer Review Information (provided by the conference organizers)"
+      }
+    },
+    {
+      "value": "60% - The value is computed by the equation \"Number of Full Papers Accepted / Number of Submissions Sent for Review * 100\" and then rounded to a whole number.",
+      "order": 6,
+      "name": "acceptance_rate_of_full_papers",
+      "label": "Acceptance Rate of Full Papers",
+      "group": {
+        "name": "ConfEventPeerReviewInformation",
+        "label": "Peer Review Information (provided by the conference organizers)"
+      }
+    },
+    {
+      "value": "2.43",
+      "order": 7,
+      "name": "average_number_of_reviews_per_paper",
+      "label": "Average Number of Reviews per Paper",
+      "group": {
+        "name": "ConfEventPeerReviewInformation",
+        "label": "Peer Review Information (provided by the conference organizers)"
+      }
+    },
+    {
+      "value": "2",
+      "order": 8,
+      "name": "average_number_of_papers_per_reviewer",
+      "label": "Average Number of Papers per Reviewer",
+      "group": {
+        "name": "ConfEventPeerReviewInformation",
+        "label": "Peer Review Information (provided by the conference organizers)"
+      }
+    },
+    {
+      "value": "No",
+      "order": 9,
+      "name": "external_reviewers_involved",
+      "label": "External Reviewers Involved",
+      "group": {
+        "name": "ConfEventPeerReviewInformation",
+        "label": "Peer Review Information (provided by the conference organizers)"
+      }
+    }
+  ]
+}

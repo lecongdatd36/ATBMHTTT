@@ -1,0 +1,102 @@
+• The physical smart valve is installed on a radiator. It is fitted to the 
+pipework at the bottom of the radiator replacing any existing ther­
+mostatic radiator valve (TRV). The valve includes an embedded 
+thermostat that regulates the flow of hot water into the radiator by 
+opening or closing the valve. It contains a physical display that shows 
+the current temperature as measured by the valve, as well as the 
+target temperature set by Squid’s web app for that time.
+• The relay is plugged to an electrical socket, and connects both to the 
+internet and the cube, which is the Netatmo physical interface with 
+users. Both include a reading of the temperature at the valve and the 
+ability to change the thermostat. The functions of the cube were 
+hidden to our participants by a sticker, and they were only told that it 
+manages connectivity and should be placed in the same room at the 
+valve. A QR code placed in both the cube and the relay lead users to 
+the helper tool from their mobile phones.
+• The Squid web application was developed to allow AI control of the 
+smart valve, which the user trains using the app.
+3.1. AI model
+Squid uses a dynamic pricing model in which energy prices fluctuate 
+every 30 min, proposing an economic way of reasoning about energy. 
+With the automation, a household acting economically rationally could 
+save money by lowering the target temperature when the price is high 
+and increase it when the price is low to sustain their thermal comfort. 
+Our participants were initially required to make deliberate choices on 
+how to balance the energy price at a given time with the temperature 
+that matches their thermal comfort preference. Based on their temper­
+ature inputs at given price points, Squid’s algorithm extracts each user’s 
+sensitivity to price and calculates their preferred temperature for each of 
+five time slots in a day (see 3.2 for more details). We note here that as 
+energy prices are not publicly available for more than a day in advance, 
+historical prices were used, reflected in the 2019 dataset published by 
+Octopus Energy, which was one of the first energy providers to introduce 
+dynamic pricing to households.
+Bayesian linear regression was used with one input feature (price) 
+and one target feature (target temperature). This choice was made for 
+two reasons. Firstly, Bayesian linear regression is an example of inter­
+pretable (or glass box) machine learning, meaning that its model pa­
+rameters can be inspected. Restricting the model to two features makes 
+it a simple and comprehensible instance of a glass box machine learning 
+model.1 Secondly, Bayesian regression models can start being used with 
+a predefined default model that can be updated immediately after each 
+input, which makes it usable from day one, as well as after any AI model 
+reset that the user may request. These choices allow us to explore our 
+new approach to cybersecurity in a simple scenario providing oppor­
+tunities to expose the AI models to users through visualisations and 
+other Explainable AI methods. We note here that the price sensitivity 
+parameter was also presented to users according to one of six categories 
+(negative, very low, low, moderate, high, very high) determined 
+through our own normalisation procedure. By default, Squid was pre­
+defined to exhibit a preferred temperature of 22 ◦C and moderate price 
+sensitivity, which adapts gradually as the users begin to change their 
+target temperature. This is the default the state the model returns to 
+when the user resets the profile.
+3.2. Squid’s features
+Squid incorporates a schedule page that presents five pre-populated 
+heating profiles and their time slots, which can be adjusted for any day 
+of the week (see Fig. 2). Through its side panel, which is always visible, 
+it displays the current temperature, as measured by the smart valve’s 
+thermostat, and the target temperature determined by the AI. Using the 
+temperature dial on the side panel, the user updates the temperature 
+allowing the algorithm to learn. The side panel also presents current 
+dynamic tariff, i.e., the energy prices for the 30-minute slot at that time, 
+alongside statistics for daily/weekly/monthly prices. The prices are 
+presented in the sector’s standard format of pricing in pence per kilowatt 
+hour (p/kWh), which is the same used in regular energy bills. In addition 
+to this key information, the side panel displays when the smart valve is 
+open, which heating profile is active and offers a button to switch Squid 
+to manual mode, disabling the AI.
+Squid’s features were designed to offer customisation and visual­
+isation of how the algorithm works to inform and automate heating. 
+Drawing from recent research in Explainable AI (Abdul et al., 2018), the 
+same visualisations were used to provide indicators in the event of a 
+cyber-attack (see 4.2). Development of Squid followed the XAI principle 
+of interpretability-by-design where the AI feature was implemented 
+using a simple glass-box machine learning model with the model sub­
+sequently exposed to users via the web interface, including text, image 
+and interactive visualisations. We follow the widely accepted definition 
+of interpretable AI as provided by Murdoch et al. (2019) to be “the 
+extraction of relevant knowledge from a machine-learning model con­
+cerning relationships either contained in data or learned by the model”, 
+where it is clarified by the same authors that “we view knowledge as 
+being relevant if it provides insight for a particular audience into a 
+chosen problem”.
+Under the schedule tab, users can click on any heating profile. This 
+triggers the AI temperature schedule visualisation (see Fig. 3a) that 
+displays how the AI is expected to change the smart valve’s target 
+temperature, whilst the price changes during the selected time slot. 
+According to the default model, when the price (in orange) goes up, the 
+target temperature (in teal) decreases.
+Under the profiles tab, users can find a summary of the AI model for 
+each heating profile. When the gauge visualisation (see Fig. 3b) on the 
+top part of the page points to the right red section, it indicates that the 
+Fig. 1. Squid ecosystem.
+1 A Bayesian linear regression model forms a multivariate normal distribu­
+tion parameterised by a mean vector and covariance matrix, which can be 
+assigned intuitive meaning. Specifically, by using only these two parameters, 
+the model becomes a bivariate normal distribution with the slope being exposed 
+to the users as the “price sensitivity” and the y-intercept as their “preferred 
+temperature if energy were free”.
+A. Vasalou et al.                                                                                                                                                                                                                                
+Computers & Security 148 (2025) 104112 
+4 

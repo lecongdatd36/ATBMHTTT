@@ -1,0 +1,439 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        19
+      ]
+    ],
+    "date-time": "2026-09-19T19:47:38Z",
+    "timestamp": 1789847258397,
+    "version": "4.0.1"
+  },
+  "publisher-location": "New York, NY, USA",
+  "reference-count": 30,
+  "publisher": "ACM",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2016,
+            5,
+            7
+          ]
+        ],
+        "date-time": "2016-05-07T00:00:00Z",
+        "timestamp": 1462579200000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://www.acm.org/publications/policies/copyright_policy#Background"
+    }
+  ],
+  "funder": [
+    {
+      "name": "EPSRC",
+      "award": [
+        "EP/I011587/1"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "EP/I011587/1"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SNSF",
+      "award": [
+        "147211"
+      ],
+      "award-info": [
+        {
+          "award-number": [
+            "147211"
+          ]
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "dl.acm.org"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [],
+  "published-print": {
+    "date-parts": [
+      [
+        2016,
+        5,
+        7
+      ]
+    ]
+  },
+  "DOI": "10.1145/2858036.2858222",
+  "type": "proceedings-article",
+  "created": {
+    "date-parts": [
+      [
+        2016,
+        5,
+        5
+      ]
+    ],
+    "date-time": "2016-05-05T14:08:22Z",
+    "timestamp": 1462457302000
+  },
+  "page": "5262-5273",
+  "update-policy": "https://doi.org/10.1145/crossmark-policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 38,
+  "title": [
+    "It is too Hot"
+  ],
+  "prefix": "10.1145",
+  "author": [
+    {
+      "given": "Alper T.",
+      "family": "Alan",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "University of Southampton, Southampton, United Kingdom"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Mike",
+      "family": "Shann",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "University of Zurich, Zurich, Switzerland"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Enrico",
+      "family": "Costanza",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "University of Southampton, Southampton, United Kingdom"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Sarvapali D.",
+      "family": "Ramchurn",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "University of Southampton, Southampton, United Kingdom"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Sven",
+      "family": "Seuken",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "University of Zurich, Zurich, Switzerland"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "320",
+  "published-online": {
+    "date-parts": [
+      [
+        2016,
+        5,
+        7
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "e_1_3_2_1_1_1",
+      "first-page": "965",
+      "volume-title": "Proceedings of the 2014 International Conference on Autonomous Agents and Multi-agent Systems (AAMAS '14)",
+      "author": "Alan Alper T.",
+      "unstructured": "Alper T. Alan , Enrico Costanza , Joel Fischer , Sarvapali D. Ramchurn , Tom Rodden , and Nicholas R. Jennings . 2014. A Field Study of Human-agent Interaction for Electricity Tariff Switching . In Proceedings of the 2014 International Conference on Autonomous Agents and Multi-agent Systems (AAMAS '14) . International Foundation for Autonomous Agents and Multiagent Systems, Richland, SC , 965 - 972 . http: //dl.acm.org/citation.cfm?id=2615731.2617400 Alper T. Alan, Enrico Costanza, Joel Fischer, Sarvapali D. Ramchurn, Tom Rodden, and Nicholas R. Jennings. 2014. A Field Study of Human-agent Interaction for Electricity Tariff Switching. In Proceedings of the 2014 International Conference on Autonomous Agents and Multi-agent Systems (AAMAS '14). International Foundation for Autonomous Agents and Multiagent Systems, Richland, SC, 965-972. http: //dl.acm.org/citation.cfm?id=2615731.2617400"
+    },
+    {
+      "key": "e_1_3_2_1_2_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2800835.2801626"
+    },
+    {
+      "key": "e_1_3_2_1_3_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.2172/836966"
+    },
+    {
+      "key": "e_1_3_2_1_4_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2632048.2632106"
+    },
+    {
+      "key": "e_1_3_2_1_5_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1191/1478088706qp063oa"
+    },
+    {
+      "key": "e_1_3_2_1_6_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2598510.2598529"
+    },
+    {
+      "key": "e_1_3_2_1_7_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2493432.2493451"
+    },
+    {
+      "key": "e_1_3_2_1_8_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2556288.2557167"
+    },
+    {
+      "key": "e_1_3_2_1_9_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2629559"
+    },
+    {
+      "key": "e_1_3_2_1_10_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2602044.2602067"
+    },
+    {
+      "key": "e_1_3_2_1_11_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1869983.1870005"
+    },
+    {
+      "key": "e_1_3_2_1_12_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2632048.2636076"
+    },
+    {
+      "key": "e_1_3_2_1_13_1",
+      "first-page": "95",
+      "volume-title": "Proceedings of the Seventh International Conference on Human-Computer Interaction, (HCI International '97)",
+      "volume": "2",
+      "author": "Moustakis Vassilis",
+      "year": "1997",
+      "unstructured": "Vassilis Moustakis . 1997 . Do People in HCI Use Machine Learning?. In Design of Computing Systems: Social and Ergonomic Considerations , Proceedings of the Seventh International Conference on Human-Computer Interaction, (HCI International '97) , San Francisco, California, USA, August 24--29 , 1997, Volume 2 . 95 - 98 . Vassilis Moustakis. 1997. Do People in HCI Use Machine Learning?. In Design of Computing Systems: Social and Ergonomic Considerations, Proceedings of the Seventh International Conference on Human-Computer Interaction, (HCI International '97), San Francisco, California, USA, August 24--29, 1997, Volume 2. 95-98."
+    },
+    {
+      "key": "e_1_3_2_1_14_1",
+      "volume-title": "American Control Conference",
+      "author": "Oldewurtel F.",
+      "unstructured": "F. Oldewurtel , A. Parisio , C. N. Jones , M. Morari , D. Gyalistras , M. Gwerder , V. Stauch , B. Lehmann , and K. Wirth . 2010. Energy Efficient Building Climate Control using Stochastic Model Predictive Control and Weather Predictions . In American Control Conference . Baltimore, USA. http://control.ee.ethz.ch/index.cgi?page=publications;action=details;id=3551 F. Oldewurtel, A. Parisio, C. N. Jones, M. Morari, D. Gyalistras, M. Gwerder, V. Stauch, B. Lehmann, and K. Wirth. 2010. Energy Efficient Building Climate Control using Stochastic Model Predictive Control and Weather Predictions. In American Control Conference. Baltimore, USA. http://control.ee.ethz.ch/index.cgi?page=publications;action=details;id=3551"
+    },
+    {
+      "key": "e_1_3_2_1_15_1",
+      "first-page": "1295",
+      "volume-title": "Proceedings of the 2015 International Conference on Autonomous Agents and Multiagent Systems (AAMAS '15)",
+      "author": "Panagopoulos Athanasios Aris",
+      "unstructured": "Athanasios Aris Panagopoulos , Muddasser Alam , Alex Rogers , and Nicholas R. Jennings . 2015. AdaHeat: A General Adaptive Intelligent Agent for Domestic Heating Control . In Proceedings of the 2015 International Conference on Autonomous Agents and Multiagent Systems (AAMAS '15) . International Foundation for Autonomous Agents and Multiagent Systems, Richland, SC , 1295 - 1303 . http: //dl.acm.org/citation.cfm?id=2772879.2773317 Athanasios Aris Panagopoulos, Muddasser Alam, Alex Rogers, and Nicholas R. Jennings. 2015. AdaHeat: A General Adaptive Intelligent Agent for Domestic Heating Control. In Proceedings of the 2015 International Conference on Autonomous Agents and Multiagent Systems (AAMAS '15). International Foundation for Autonomous Agents and Multiagent Systems, Richland, SC, 1295-1303. http: //dl.acm.org/citation.cfm?id=2772879.2773317"
+    },
+    {
+      "key": "e_1_3_2_1_16_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.buildenv.2011.06.002"
+    },
+    {
+      "key": "e_1_3_2_1_17_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2207676.2208278"
+    },
+    {
+      "key": "e_1_3_2_1_18_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.apergo.2013.05.001"
+    },
+    {
+      "key": "e_1_3_2_1_19_1",
+      "volume-title": "Interaction design: beyond human-computer interaction",
+      "author": "Rogers Yvonne",
+      "unstructured": "Yvonne Rogers , Helen Sharp , and Jenny Preece . 2011. Interaction design: beyond human-computer interaction . Wiley . Yvonne Rogers, Helen Sharp, and Jenny Preece. 2011. Interaction design: beyond human-computer interaction. Wiley."
+    },
+    {
+      "key": "e_1_3_2_1_20_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2702123.2702181"
+    },
+    {
+      "key": "e_1_3_2_1_21_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2030112.2030151"
+    },
+    {
+      "key": "e_1_3_2_1_22_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/2540128.2540545"
+    },
+    {
+      "key": "e_1_3_2_1_23_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2702123.2702285"
+    },
+    {
+      "key": "e_1_3_2_1_24_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1901/jaba.1981.14-357"
+    },
+    {
+      "key": "e_1_3_2_1_25_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ijhcs.2009.03.004"
+    },
+    {
+      "key": "e_1_3_2_1_26_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1518701.1518895"
+    },
+    {
+      "key": "e_1_3_2_1_27_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1240624.1240630"
+    },
+    {
+      "key": "e_1_3_2_1_28_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2493432.2493489"
+    },
+    {
+      "key": "e_1_3_2_1_29_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2556288.2557380"
+    },
+    {
+      "key": "e_1_3_2_1_30_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSG.2013.2279171"
+    }
+  ],
+  "event": {
+    "name": "CHI'16: CHI Conference on Human Factors in Computing Systems",
+    "location": "San Jose California USA",
+    "acronym": "CHI'16",
+    "sponsor": [
+      "SIGCHI ACM Special Interest Group on Computer-Human Interaction"
+    ]
+  },
+  "container-title": [
+    "Proceedings of the 2016 CHI Conference on Human Factors in Computing Systems"
+  ],
+  "original-title": [],
+  "link": [
+    {
+      "URL": "https://dl.acm.org/doi/10.1145/2858036.2858222",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://dl.acm.org/doi/pdf/10.1145/2858036.2858222",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        6,
+        18
+      ]
+    ],
+    "date-time": "2025-06-18T04:54:20Z",
+    "timestamp": 1750222460000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://dl.acm.org/doi/10.1145/2858036.2858222"
+    }
+  },
+  "subtitle": [
+    "An In-Situ Study of Three Designs for Heating"
+  ],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2016,
+        5,
+        7
+      ]
+    ]
+  },
+  "references-count": 30,
+  "alternative-id": [
+    "10.1145/2858036.2858222",
+    "10.1145/2858036"
+  ],
+  "URL": "https://doi.org/10.1145/2858036.2858222",
+  "relation": {},
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2016,
+        5,
+        7
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "2016-05-07",
+      "order": 2,
+      "name": "published",
+      "label": "Published",
+      "group": {
+        "name": "publication_history",
+        "label": "Publication History"
+      }
+    }
+  ]
+}

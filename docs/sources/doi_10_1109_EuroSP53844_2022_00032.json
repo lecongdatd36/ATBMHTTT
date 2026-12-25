@@ -1,0 +1,635 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        7,
+        7
+      ]
+    ],
+    "date-time": "2026-07-07T16:59:17Z",
+    "timestamp": 1783443557339,
+    "version": "3.54.6"
+  },
+  "reference-count": 65,
+  "publisher": "IEEE",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2022,
+            6,
+            1
+          ]
+        ],
+        "date-time": "2022-06-01T00:00:00Z",
+        "timestamp": 1654041600000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-009"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2022,
+            6,
+            1
+          ]
+        ],
+        "date-time": "2022-06-01T00:00:00Z",
+        "timestamp": 1654041600000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-001"
+    }
+  ],
+  "content-domain": {
+    "domain": [],
+    "crossmark-restriction": false
+  },
+  "short-container-title": [],
+  "published-print": {
+    "date-parts": [
+      [
+        2022,
+        6
+      ]
+    ]
+  },
+  "DOI": "10.1109/eurosp53844.2022.00032",
+  "type": "proceedings-article",
+  "created": {
+    "date-parts": [
+      [
+        2022,
+        6,
+        23
+      ]
+    ],
+    "date-time": "2022-06-23T15:37:33Z",
+    "timestamp": 1655998653000
+  },
+  "page": "392-409",
+  "source": "Crossref",
+  "is-referenced-by-count": 5,
+  "title": [
+    "Difficult for Thee, But Not for Me: Measuring the Difficulty and User Experience of Remediating Persistent IoT Malware"
+  ],
+  "prefix": "10.1109",
+  "author": [
+    {
+      "given": "Elsa",
+      "family": "Rodríguez",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Delft University of Technology"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Max",
+      "family": "Fukkink",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Delft University of Technology"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Simon",
+      "family": "Parkin",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Delft University of Technology"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Michel",
+      "family": "van Eeten",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Delft University of Technology"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Carlos",
+      "family": "Gañán",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Delft University of Technology"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "263",
+  "reference": [
+    {
+      "key": "ref13",
+      "author": "cimpanu",
+      "year": "2020",
+      "journal-title": "CISA says 62 000 QNAP NAS devices have been infected with the QSnatch malware"
+    },
+    {
+      "key": "ref57",
+      "first-page": "97",
+      "article-title": "Do or do not, there is no try: user engagement may not improve security outcomes",
+      "author": "forget",
+      "year": "0",
+      "journal-title": "Twelfth Symposium on Usable Privacy and Security (SOUPS 2016)"
+    },
+    {
+      "key": "ref12",
+      "year": "2020",
+      "journal-title": "Potential Legacy Risk from Malware Targeting QNAP NAS Devices &#x2014; CISA"
+    },
+    {
+      "key": "ref56",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1357054.1357219"
+    },
+    {
+      "key": "ref15",
+      "first-page": "3505",
+      "article-title": "The circle of life: A Large-Scale study of the IoT malware lifecycle",
+      "author": "alrawi",
+      "year": "0",
+      "journal-title": "30th USENIX Security Symposium (USENIX Security 21)"
+    },
+    {
+      "key": "ref59",
+      "first-page": "143",
+      "article-title": "The effect of social influence on security sensitivity",
+      "author": "das",
+      "year": "0",
+      "journal-title": "Symposium on usable Privacy and Security (SOUPS) 2014"
+    },
+    {
+      "key": "ref14",
+      "year": "2021",
+      "journal-title": "Index of Iot Exposed Infected Device Stats"
+    },
+    {
+      "key": "ref58",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2858036.2858303"
+    },
+    {
+      "key": "ref53",
+      "article-title": "Do Malware Reports Expedite Cleanup? An Experimental Study",
+      "author": "vasek",
+      "year": "0"
+    },
+    {
+      "key": "ref52",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2663716.2663755"
+    },
+    {
+      "key": "ref11",
+      "article-title": "New threat: Matryosh botnet is spreading",
+      "author": "turing",
+      "year": "2021",
+      "journal-title": "Netlab 360"
+    },
+    {
+      "key": "ref55",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/CRISIS.2012.6378951"
+    },
+    {
+      "key": "ref10",
+      "article-title": "Fbot, a Satori related botnet using block-chain DNS system",
+      "author": "wang",
+      "year": "2018",
+      "journal-title": "Netlab 360"
+    },
+    {
+      "key": "ref54",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3243734.3243740"
+    },
+    {
+      "key": "ref17",
+      "year": "2018",
+      "journal-title": "Cybersecurity culture guidelines Behavioural aspects of cybersecurity"
+    },
+    {
+      "key": "ref16",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1186/1748-5908-6-42"
+    },
+    {
+      "key": "ref19",
+      "year": "2020",
+      "journal-title": "How to prevent attacks by QSnatch &#x2014; QNAP"
+    },
+    {
+      "key": "ref18",
+      "first-page": "85",
+      "article-title": "Innovators and early adopters in the diffusion of innovations: A literature review",
+      "author": "dedehayir",
+      "year": "2020",
+      "journal-title": "Digital Disruptive Innovation"
+    },
+    {
+      "key": "ref51",
+      "article-title": "You've Got Vulnerability: Exploring Effective Vulnerability Notifications",
+      "author": "li",
+      "year": "0",
+      "journal-title": "USENIX Security Symposium"
+    },
+    {
+      "key": "ref50",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2872427.2883039"
+    },
+    {
+      "key": "ref46",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/SP.2018.00054"
+    },
+    {
+      "key": "ref45",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.14722/ndss.2018.23171"
+    },
+    {
+      "key": "ref48",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MC.2017.201"
+    },
+    {
+      "key": "ref47",
+      "first-page": "1",
+      "article-title": "Post-mortem of a zombie: Conficker cleanup after six years",
+      "author": "asghari",
+      "year": "0",
+      "journal-title": "24th USENIX Security Symposium (USENIX Security 15)"
+    },
+    {
+      "key": "ref42",
+      "first-page": "309",
+      "article-title": "Too much knowledge? security beliefs and protective behaviors among united states internet users",
+      "author": "wash",
+      "year": "0",
+      "journal-title": "Eleventh Symposium On Usable Privacy and Security (SOUPS 2015)"
+    },
+    {
+      "key": "ref41",
+      "first-page": "59",
+      "article-title": "Why Do They Do What They Do?: A Study of What Motivates Users to (Not) Follow Computer Security Advice",
+      "author": "fagan",
+      "year": "2016",
+      "journal-title": "Twelfth Symposium on Usable Privacy and Security (SOUPS 2016)"
+    },
+    {
+      "key": "ref44",
+      "article-title": "It's the Company, the Government, You and I&#x201D;: User Perceptions of Responsibility for Smart Home Privacy and Security",
+      "author": "haney",
+      "year": "0",
+      "journal-title": "30th USENIX Security Symposium (USENIX Security 21)"
+    },
+    {
+      "key": "ref43",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s00779-004-0308-5"
+    },
+    {
+      "key": "ref49",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3494322.3494340"
+    },
+    {
+      "key": "ref8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/eCrime47957.2019.9037600"
+    },
+    {
+      "key": "ref7",
+      "first-page": "493",
+      "article-title": "The Thing Doesn't Have a name&#x201D;: Learning from Emergent Real-World Interventions in Smart Home Security",
+      "author": "bouwmeester",
+      "year": "0",
+      "journal-title": "Seventeenth Symposium on Usable Privacy and Security (SOUPS 2021)"
+    },
+    {
+      "key": "ref9",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-3-030-70852-8_1"
+    },
+    {
+      "key": "ref4",
+      "year": "2019",
+      "journal-title": "Smart devices using them safely in your home"
+    },
+    {
+      "key": "ref3",
+      "first-page": "1169",
+      "article-title": "All Things Considered: An Analysis of IoT Devices on Home Networks",
+      "author": "kumar",
+      "year": "2019",
+      "journal-title": "28th USENIX Security Symposium (USENIX Security 19)"
+    },
+    {
+      "key": "ref6",
+      "article-title": "Cleaning Up the Internet of Evil Things: Real-World Evidence on ISP and Consumer Efforts to Remove Mirai",
+      "author": "çetin",
+      "year": "0",
+      "journal-title": "NDSS"
+    },
+    {
+      "key": "ref5",
+      "year": "2019",
+      "journal-title": "DHS NCSAM 2019 - 5 Steps Protecting Your Digital Home"
+    },
+    {
+      "key": "ref40",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1837110.1837125"
+    },
+    {
+      "key": "ref35",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3359174"
+    },
+    {
+      "key": "ref34",
+      "first-page": "1",
+      "article-title": "One size fits all? what counts as quality practice in (reflexive) thematic analysis?",
+      "author": "braun",
+      "year": "2020",
+      "journal-title": "Qualitative Research in Psychology"
+    },
+    {
+      "key": "ref37",
+      "article-title": "Let Me Out ! Evaluating the Effectiveness of Quarantining Compromised Users in Walled Gardens",
+      "author": "çetin",
+      "year": "0",
+      "journal-title": "Fourteenth Symposium on Usable Privacy and Security"
+    },
+    {
+      "key": "ref36",
+      "author": "dittrich",
+      "year": "2012",
+      "journal-title": "The Menlo Report Ethical Principles Guiding Information and Communication Technology Research"
+    },
+    {
+      "key": "ref31",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/b97377"
+    },
+    {
+      "key": "ref30",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.otohns.2010.05.007"
+    },
+    {
+      "key": "ref33",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1136/bmj.328.7447.1073"
+    },
+    {
+      "key": "ref32",
+      "author": "davidson-pilon",
+      "year": "2022",
+      "journal-title": "Estimating univariate models &#x2014; lifelines 0 26 4 documentation"
+    },
+    {
+      "key": "ref2",
+      "article-title": "Super-spreaders: Quantifying the Role of IoT Manufacturers in Device Infections",
+      "author": "rodríguez",
+      "year": "0",
+      "journal-title": "Workshop on the Economics of Information Security (WEIS)"
+    },
+    {
+      "key": "ref1",
+      "first-page": "1093",
+      "article-title": "Understanding the Mirai Botnet",
+      "author": "antonakakis",
+      "year": "0",
+      "journal-title": "Proceedings of the 26th USENIX Security Symposium"
+    },
+    {
+      "key": "ref39",
+      "first-page": "2489",
+      "article-title": "Effective notification campaigns on the web: A matter of trust, framing, and support",
+      "author": "maass",
+      "year": "0",
+      "journal-title": "30th USENIX Security Symposium (USENIX Security 21)"
+    },
+    {
+      "key": "ref38",
+      "first-page": "326",
+      "article-title": "Tell me you fixed it: Evaluating vulnerability notifications via quarantine networks",
+      "author": "çetin",
+      "year": "0",
+      "journal-title": "2019 IEEE European Symposium on Security and Privacy (EuroS&P)"
+    },
+    {
+      "key": "ref24",
+      "article-title": "User compliance and remediation success after IoT malware notifications",
+      "volume": "7",
+      "author": "rodríguez",
+      "year": "2021",
+      "journal-title": "Cybersecurity"
+    },
+    {
+      "key": "ref23",
+      "year": "2020",
+      "journal-title": "Security Advisory for Malware QSnatch - Security Advisory &#x2014; QNAP"
+    },
+    {
+      "key": "ref26",
+      "year": "2021",
+      "journal-title": "Drone/Botnet-Drone Report"
+    },
+    {
+      "key": "ref25",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1111/1464-0597.00021"
+    },
+    {
+      "key": "ref20",
+      "author": "davis",
+      "year": "0",
+      "journal-title": "QNAP Tells How To Deal With QSnatch &#x2014; How To Fix Guide"
+    },
+    {
+      "key": "ref64",
+      "first-page": "89",
+      "article-title": "A comprehensive quality evaluation of security and privacy advice on the web",
+      "author": "redmiles",
+      "year": "0",
+      "journal-title": "29th USENIX Security Symposium (USENIX Security 20)"
+    },
+    {
+      "key": "ref63",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/B978-0-12-802690-8.00004-9"
+    },
+    {
+      "key": "ref22",
+      "year": "2020",
+      "journal-title": "How to Get Rid of the Qsnatch Malware - Software Tested"
+    },
+    {
+      "key": "ref21",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.jnca.2021.103135"
+    },
+    {
+      "key": "ref65",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.17487/rfc6561"
+    },
+    {
+      "key": "ref28",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1080/13645579.2018.1488449"
+    },
+    {
+      "key": "ref27",
+      "year": "2021",
+      "journal-title": "ShadowServer Foundation"
+    },
+    {
+      "key": "ref29",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.2307/2281868"
+    },
+    {
+      "key": "ref60",
+      "first-page": "97",
+      "article-title": "A typology of perceived triggers for end-user security and privacy behaviors",
+      "author": "das",
+      "year": "0",
+      "journal-title": "Fifteenth Symposium on Usable Privacy and Security (SOUPS 2019)"
+    },
+    {
+      "key": "ref62",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3290605.3300834"
+    },
+    {
+      "key": "ref61",
+      "article-title": "Make notifications great again: learning how to notify in the age of large-scale vulnerability scanning",
+      "author": "çetin",
+      "year": "0",
+      "journal-title": "Workshop on the Economics of Information Security (WEIS)"
+    }
+  ],
+  "event": {
+    "name": "2022 IEEE 7th European Symposium on Security and Privacy (EuroS&P)",
+    "location": "Genoa, Italy",
+    "start": {
+      "date-parts": [
+        [
+          2022,
+          6,
+          6
+        ]
+      ]
+    },
+    "end": {
+      "date-parts": [
+        [
+          2022,
+          6,
+          10
+        ]
+      ]
+    }
+  },
+  "container-title": [
+    "2022 IEEE 7th European Symposium on Security and Privacy (EuroS&amp;P)"
+  ],
+  "original-title": [],
+  "link": [
+    {
+      "URL": "http://xplorestaging.ieee.org/ielx7/9797336/9797337/09797341.pdf?arnumber=9797341",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2023,
+        11,
+        8
+      ]
+    ],
+    "date-time": "2023-11-08T18:05:39Z",
+    "timestamp": 1699466739000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://ieeexplore.ieee.org/document/9797341/"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2022,
+        6
+      ]
+    ]
+  },
+  "references-count": 65,
+  "URL": "https://doi.org/10.1109/eurosp53844.2022.00032",
+  "relation": {},
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2022,
+        6
+      ]
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+﻿attack_type,n,recognition_correct_n,recognition_correct_pct,diagnosis_correct_n,diagnosis_correct_pct,action_correct_n,action_correct_pct
+A1,38,20,52.63,8,21.05,8,21.05
+A2,38,19,50.0,7,18.42,8,21.05
+A3,38,16,42.11,9,23.68,6,15.79
+NONE,38,21,55.26,6,15.79,7,18.42
+ALL,152,76,50.0,30,19.74,29,19.08

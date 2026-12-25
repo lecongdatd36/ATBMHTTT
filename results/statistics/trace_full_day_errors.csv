@@ -1,0 +1,19 @@
+﻿case,trajectory,window,n,mae,rmse
+A0,attacked_output,"full day, seed 1000 only",48,0.0,0.0
+A0,recovered_output,"full day, seed 1000 only",48,0.0,0.0
+A1,attacked_output,"full day, seed 1000 only",48,0.7680110304057051,2.669513709516843
+A1,recovered_output,"full day, seed 1000 only",48,0.19388753905905573,1.343292274419119
+A2,attacked_output,"full day, seed 1000 only",48,0.8153448918043856,2.8354478747714356
+A2,recovered_output,"full day, seed 1000 only",48,0.1943822841353315,1.3467199688547355
+A3,attacked_output,"full day, seed 1000 only",48,0.14524596059790595,0.38036909055249885
+A3,recovered_output,"full day, seed 1000 only",48,0.0,0.0
+N_CHANGE,attacked_output,"full day, seed 1000 only",48,0.0,0.0
+N_CHANGE,recovered_output,"full day, seed 1000 only",48,0.0,0.0
+N_PRICE,attacked_output,"full day, seed 1000 only",48,0.0,0.0
+N_PRICE,recovered_output,"full day, seed 1000 only",48,0.0,0.0
+S_NO_CHECKPOINT,attacked_output,"full day, seed 1000 only",48,0.8153448918043856,2.8354478747714356
+S_NO_CHECKPOINT,recovered_output,"full day, seed 1000 only",48,0.8153448918043856,2.8354478747714356
+S_NO_REFERENCE,attacked_output,"full day, seed 1000 only",48,0.14524596059790595,0.38036909055249885
+S_NO_REFERENCE,recovered_output,"full day, seed 1000 only",48,0.14524596059790595,0.38036909055249885
+S_SUBTLE,attacked_output,"full day, seed 1000 only",48,0.06494235142557543,0.22583090123918176
+S_SUBTLE,recovered_output,"full day, seed 1000 only",48,0.06494235142557543,0.22583090123918176

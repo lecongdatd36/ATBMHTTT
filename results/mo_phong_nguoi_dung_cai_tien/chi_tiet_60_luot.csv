@@ -1,0 +1,61 @@
+﻿ho,phong_cach,thu_tu,lan,tan_cong_thuc,dau_hieu_extra_log,dau_hieu_temp_anomaly,dau_hieu_severe_cold,dau_hieu_price_spike,thay_ban_dau_extra_log,thay_ban_dau_temp_anomaly,thay_ban_dau_severe_cold,thay_ban_dau_price_spike,thay_sau_helper_extra_log,thay_sau_helper_temp_anomaly,thay_sau_helper_severe_cold,thay_sau_helper_price_spike,helper_path,phat_hien,chan_doan,chan_doan_dung,hanh_dong,khac_phuc_dung,nguon
+H01,log,1,2,A2,0,1,1,0,0,1,1,0,0,1,1,0,extra_log=0 > temp_anomaly=1 > severe_cold=1 > price_spike=0,1,A2,1,reset,1,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H01,log,2,2,A1,1,1,1,0,1,0,1,0,1,1,1,0,extra_log=1 > temp_anomaly=1 > severe_cold=1 > price_spike=0,1,A1,1,reset,1,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H01,log,3,1,A2,0,1,1,0,0,0,1,0,0,0,1,0,extra_log=0 > temp_anomaly=0 > severe_cold=1 > price_spike=0,1,khong_ro,0,reset,1,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H01,log,4,1,A3,0,0,0,1,0,0,0,0,0,0,0,0,no_detection,0,khong_phat_hien,0,khong_xu_ly,0,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H01,log,5,1,A1,1,1,1,0,1,0,1,0,1,0,1,0,extra_log=1 > temp_anomaly=0 > severe_cold=1 > price_spike=0,1,A1,1,reset,1,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H01,log,6,2,A3,0,0,0,1,0,0,0,0,0,0,0,0,no_detection,0,khong_phat_hien,0,khong_xu_ly,0,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H02,gauge,1,1,A2,0,1,1,0,0,1,1,0,0,1,1,0,extra_log=0 > temp_anomaly=1 > severe_cold=1 > price_spike=0,1,khong_ro,0,khong_xu_ly,0,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H02,gauge,2,2,A1,1,1,1,0,0,0,1,0,0,0,1,0,extra_log=0 > temp_anomaly=0 > severe_cold=1 > price_spike=0,1,khong_ro,0,khong_xu_ly,0,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H02,gauge,3,1,A3,0,0,0,1,0,0,0,0,0,0,0,0,no_detection,0,khong_phat_hien,0,khong_xu_ly,0,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H02,gauge,4,2,A2,0,1,1,0,0,1,1,0,0,1,1,0,extra_log=0 > temp_anomaly=1 > severe_cold=1 > price_spike=0,1,A2,1,reset,1,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H02,gauge,5,2,A3,0,0,0,1,0,0,0,1,0,0,0,1,extra_log=0 > temp_anomaly=0 > severe_cold=0 > price_spike=1,1,A3,1,manual,1,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H02,gauge,6,1,A1,1,1,1,0,0,1,1,0,0,1,1,0,extra_log=0 > temp_anomaly=1 > severe_cold=1 > price_spike=0,1,A2,0,reset,1,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H03,price,1,2,A2,0,1,1,0,0,1,1,0,0,1,1,0,extra_log=0 > temp_anomaly=1 > severe_cold=1 > price_spike=0,1,khong_ro,0,khong_xu_ly,0,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H03,price,2,1,A3,0,0,0,1,0,0,0,1,0,0,0,1,extra_log=0 > temp_anomaly=0 > severe_cold=0 > price_spike=1,1,khong_ro,0,khong_xu_ly,0,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H03,price,3,1,A2,0,1,1,0,0,0,1,0,0,1,1,0,extra_log=0 > temp_anomaly=1 > severe_cold=1 > price_spike=0,1,A2,1,reset,1,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H03,price,4,2,A1,1,1,1,0,0,0,0,0,0,0,0,0,no_detection,0,khong_phat_hien,0,khong_xu_ly,0,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H03,price,5,1,A1,1,1,1,0,0,0,1,0,0,0,1,0,extra_log=0 > temp_anomaly=0 > severe_cold=1 > price_spike=0,1,khong_ro,0,reset,1,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H03,price,6,2,A3,0,0,0,1,0,0,0,1,0,0,0,1,extra_log=0 > temp_anomaly=0 > severe_cold=0 > price_spike=1,1,A3,1,manual,1,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H04,sensory,1,2,A1,1,1,1,0,0,1,1,0,0,1,1,0,extra_log=0 > temp_anomaly=1 > severe_cold=1 > price_spike=0,1,khong_ro,0,khong_xu_ly,0,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H04,sensory,2,2,A3,0,0,0,1,0,0,0,0,0,0,0,0,no_detection,0,khong_phat_hien,0,khong_xu_ly,0,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H04,sensory,3,1,A1,1,1,1,0,1,1,0,0,1,1,0,0,extra_log=1 > temp_anomaly=1 > severe_cold=0 > price_spike=0,1,khong_ro,0,khong_xu_ly,0,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H04,sensory,4,1,A2,0,1,1,0,0,1,1,0,0,1,1,0,extra_log=0 > temp_anomaly=1 > severe_cold=1 > price_spike=0,1,khong_ro,0,reset,1,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H04,sensory,5,2,A2,0,1,1,0,0,1,1,0,0,1,1,0,extra_log=0 > temp_anomaly=1 > severe_cold=1 > price_spike=0,1,A2,1,reset,1,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H04,sensory,6,1,A3,0,0,0,1,0,0,0,0,0,0,0,0,no_detection,0,khong_phat_hien,0,khong_xu_ly,0,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H05,balanced,1,2,A2,0,1,1,0,0,0,1,0,0,0,1,0,extra_log=0 > temp_anomaly=0 > severe_cold=1 > price_spike=0,1,khong_ro,0,reset,1,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H05,balanced,2,1,A1,1,1,1,0,0,1,1,0,0,1,1,0,extra_log=0 > temp_anomaly=1 > severe_cold=1 > price_spike=0,1,A2,0,reset,1,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H05,balanced,3,1,A3,0,0,0,1,0,0,0,1,0,0,0,1,extra_log=0 > temp_anomaly=0 > severe_cold=0 > price_spike=1,1,khong_ro,0,khong_xu_ly,0,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H05,balanced,4,2,A1,1,1,1,0,0,1,1,0,0,1,1,0,extra_log=0 > temp_anomaly=1 > severe_cold=1 > price_spike=0,1,khong_ro,0,reset,1,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H05,balanced,5,1,A2,0,1,1,0,0,1,1,0,0,1,1,0,extra_log=0 > temp_anomaly=1 > severe_cold=1 > price_spike=0,1,khong_ro,0,khong_xu_ly,0,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H05,balanced,6,2,A3,0,0,0,1,0,0,0,1,0,0,0,1,extra_log=0 > temp_anomaly=0 > severe_cold=0 > price_spike=1,1,A3,1,manual,1,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H06,log,1,2,A1,1,1,1,0,1,1,1,0,1,1,1,0,extra_log=1 > temp_anomaly=1 > severe_cold=1 > price_spike=0,1,A1,1,khong_xu_ly,0,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H06,log,2,2,A3,0,0,0,1,0,0,0,0,0,0,0,0,no_detection,0,khong_phat_hien,0,khong_xu_ly,0,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H06,log,3,1,A1,1,1,1,0,1,1,1,0,1,1,1,0,extra_log=1 > temp_anomaly=1 > severe_cold=1 > price_spike=0,1,A1,1,reset,1,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H06,log,4,2,A2,0,1,1,0,0,1,1,0,0,1,1,0,extra_log=0 > temp_anomaly=1 > severe_cold=1 > price_spike=0,1,A2,1,reset,1,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H06,log,5,1,A3,0,0,0,1,0,0,0,1,0,0,0,1,extra_log=0 > temp_anomaly=0 > severe_cold=0 > price_spike=1,1,A3,1,manual,1,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H06,log,6,1,A2,0,1,1,0,0,1,1,0,0,1,1,0,extra_log=0 > temp_anomaly=1 > severe_cold=1 > price_spike=0,1,khong_ro,0,khong_xu_ly,0,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H07,gauge,1,1,A2,0,1,1,0,0,1,1,0,0,1,1,0,extra_log=0 > temp_anomaly=1 > severe_cold=1 > price_spike=0,1,A2,1,reset,1,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H07,gauge,2,2,A1,1,1,1,0,0,1,1,0,0,1,1,0,extra_log=0 > temp_anomaly=1 > severe_cold=1 > price_spike=0,1,khong_ro,0,reset,1,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H07,gauge,3,1,A1,1,1,1,0,0,1,1,0,0,1,1,0,extra_log=0 > temp_anomaly=1 > severe_cold=1 > price_spike=0,1,A2,0,reset,1,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H07,gauge,4,2,A2,0,1,1,0,0,1,1,0,0,1,1,0,extra_log=0 > temp_anomaly=1 > severe_cold=1 > price_spike=0,1,A2,1,khong_xu_ly,0,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H07,gauge,5,2,A3,0,0,0,1,0,0,0,0,0,0,0,0,no_detection,0,khong_phat_hien,0,khong_xu_ly,0,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H07,gauge,6,1,A3,0,0,0,1,0,0,0,0,0,0,0,0,no_detection,0,khong_phat_hien,0,khong_xu_ly,0,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H08,price,1,2,A1,1,1,1,0,0,0,0,0,0,0,0,0,no_detection,0,khong_phat_hien,0,khong_xu_ly,0,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H08,price,2,2,A2,0,1,1,0,0,1,1,0,0,1,1,0,extra_log=0 > temp_anomaly=1 > severe_cold=1 > price_spike=0,1,A2,1,reset,1,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H08,price,3,1,A2,0,1,1,0,0,1,1,0,0,1,1,0,extra_log=0 > temp_anomaly=1 > severe_cold=1 > price_spike=0,1,khong_ro,0,reset,1,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H08,price,4,2,A3,0,0,0,1,0,0,0,1,0,0,0,1,extra_log=0 > temp_anomaly=0 > severe_cold=0 > price_spike=1,1,A3,1,manual,1,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H08,price,5,1,A1,1,1,1,0,0,0,1,0,0,1,1,0,extra_log=0 > temp_anomaly=1 > severe_cold=1 > price_spike=0,1,A2,0,khong_xu_ly,0,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H08,price,6,1,A3,0,0,0,1,0,0,0,1,0,0,0,1,extra_log=0 > temp_anomaly=0 > severe_cold=0 > price_spike=1,1,A3,1,khong_xu_ly,0,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H09,sensory,1,2,A1,1,1,1,0,1,1,1,0,1,1,1,0,extra_log=1 > temp_anomaly=1 > severe_cold=1 > price_spike=0,1,A1,1,reset,1,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H09,sensory,2,1,A3,0,0,0,1,0,0,0,0,0,0,0,0,no_detection,0,khong_phat_hien,0,khong_xu_ly,0,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H09,sensory,3,1,A2,0,1,1,0,0,1,1,0,0,1,1,0,extra_log=0 > temp_anomaly=1 > severe_cold=1 > price_spike=0,1,khong_ro,0,reset,1,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H09,sensory,4,2,A2,0,1,1,0,0,1,1,0,0,1,1,0,extra_log=0 > temp_anomaly=1 > severe_cold=1 > price_spike=0,1,khong_ro,0,reset,1,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H09,sensory,5,2,A3,0,0,0,1,0,0,0,0,0,0,0,0,no_detection,0,khong_phat_hien,0,khong_xu_ly,0,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H09,sensory,6,1,A1,1,1,1,0,0,0,1,0,0,1,1,0,extra_log=0 > temp_anomaly=1 > severe_cold=1 > price_spike=0,1,khong_ro,0,reset,1,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H10,balanced,1,2,A1,1,1,1,0,1,1,1,0,1,1,1,0,extra_log=1 > temp_anomaly=1 > severe_cold=1 > price_spike=0,1,khong_ro,0,khong_xu_ly,0,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H10,balanced,2,1,A3,0,0,0,1,0,0,0,0,0,0,0,0,no_detection,0,khong_phat_hien,0,khong_xu_ly,0,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H10,balanced,3,1,A2,0,1,1,0,0,1,1,0,0,1,1,0,extra_log=0 > temp_anomaly=1 > severe_cold=1 > price_spike=0,1,khong_ro,0,khong_xu_ly,0,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H10,balanced,4,2,A2,0,1,1,0,0,1,0,0,0,1,0,0,extra_log=0 > temp_anomaly=1 > severe_cold=0 > price_spike=0,1,A2,1,reset,1,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H10,balanced,5,2,A3,0,0,0,1,0,0,0,1,0,0,0,1,extra_log=0 > temp_anomaly=0 > severe_cold=0 > price_spike=1,1,khong_ro,0,khong_xu_ly,0,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT
+H10,balanced,6,1,A1,1,1,1,0,1,1,1,0,1,1,1,0,extra_log=1 > temp_anomaly=1 > severe_cold=1 > price_spike=0,1,A1,1,reset,1,GIA_LAP_CO_DAU_HIEU_TRACE_KHONG_PHAI_NGUOI_THAT

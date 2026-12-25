@@ -1,0 +1,153 @@
+﻿user_id,scenario,true_label,correct_action,C1,C2,C3
+P01,S01,A2,reset,Có,Không có tấn công,Reset profile sưởi bị ảnh hưởng
+P01,S02,NONE,monitor,Không chắc chắn,A3 — Giá điện đầu vào có thể bị sửa,Không reset; theo dõi hoặc kiểm tra thêm
+P01,S03,A3,manual,Không,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Reset profile sưởi bị ảnh hưởng
+P01,S04,A1,reset,Có,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P01,S05,A3,manual,Không chắc chắn,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Không reset; theo dõi hoặc kiểm tra thêm
+P01,S06,A2,reset,Không,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Nhờ người có chuyên môn hỗ trợ
+P01,S07,NONE,monitor,Không,A3 — Giá điện đầu vào có thể bị sửa,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P01,S08,A1,reset,Không,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Reset profile sưởi bị ảnh hưởng
+P02,S01,A2,reset,Không chắc chắn,Không đủ thông tin để kết luận,Nhờ người có chuyên môn hỗ trợ
+P02,S02,NONE,monitor,Không chắc chắn,Không đủ thông tin để kết luận,Nhờ người có chuyên môn hỗ trợ
+P02,S03,A3,manual,Không chắc chắn,Không đủ thông tin để kết luận,Nhờ người có chuyên môn hỗ trợ
+P02,S04,A1,reset,Không chắc chắn,Không đủ thông tin để kết luận,Nhờ người có chuyên môn hỗ trợ
+P02,S05,A3,manual,Không chắc chắn,Không đủ thông tin để kết luận,Nhờ người có chuyên môn hỗ trợ
+P02,S06,A2,reset,Không chắc chắn,Không đủ thông tin để kết luận,Nhờ người có chuyên môn hỗ trợ
+P02,S07,NONE,monitor,Không,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P02,S08,A1,reset,Không,Không đủ thông tin để kết luận,Không reset; theo dõi hoặc kiểm tra thêm
+P03,S01,A2,reset,Có,A1 — Dữ liệu nhiệt độ giả có dấu vết trong nhật ký,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P03,S02,NONE,monitor,Không,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P03,S03,A3,manual,Có,A1 — Dữ liệu nhiệt độ giả có dấu vết trong nhật ký,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P03,S04,A1,reset,Có,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P03,S05,A3,manual,Có,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Reset profile sưởi bị ảnh hưởng
+P03,S06,A2,reset,Có,A3 — Giá điện đầu vào có thể bị sửa,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P03,S07,NONE,monitor,Không,A3 — Giá điện đầu vào có thể bị sửa,Reset profile sưởi bị ảnh hưởng
+P03,S08,A1,reset,Có,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Reset profile sưởi bị ảnh hưởng
+P04,S01,A2,reset,Có,A1 — Dữ liệu nhiệt độ giả có dấu vết trong nhật ký,Nhờ người có chuyên môn hỗ trợ
+P04,S02,NONE,monitor,Có,A1 — Dữ liệu nhiệt độ giả có dấu vết trong nhật ký,Nhờ người có chuyên môn hỗ trợ
+P04,S03,A3,manual,Có,A1 — Dữ liệu nhiệt độ giả có dấu vết trong nhật ký,Nhờ người có chuyên môn hỗ trợ
+P04,S04,A1,reset,Có,A3 — Giá điện đầu vào có thể bị sửa,Nhờ người có chuyên môn hỗ trợ
+P04,S05,A3,manual,Không chắc chắn,A3 — Giá điện đầu vào có thể bị sửa,Không reset; theo dõi hoặc kiểm tra thêm
+P04,S06,A2,reset,Có,A1 — Dữ liệu nhiệt độ giả có dấu vết trong nhật ký,Nhờ người có chuyên môn hỗ trợ
+P04,S07,NONE,monitor,Không,A3 — Giá điện đầu vào có thể bị sửa,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P04,S08,A1,reset,Không,Không có tấn công,Không reset; theo dõi hoặc kiểm tra thêm
+P05,S01,A2,reset,Không,A1 — Dữ liệu nhiệt độ giả có dấu vết trong nhật ký,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P05,S02,NONE,monitor,Có,A1 — Dữ liệu nhiệt độ giả có dấu vết trong nhật ký,Nhờ người có chuyên môn hỗ trợ
+P05,S03,A3,manual,Có,Không có tấn công,Không reset; theo dõi hoặc kiểm tra thêm
+P05,S04,A1,reset,Không chắc chắn,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Không reset; theo dõi hoặc kiểm tra thêm
+P05,S05,A3,manual,Không chắc chắn,A1 — Dữ liệu nhiệt độ giả có dấu vết trong nhật ký,Reset profile sưởi bị ảnh hưởng
+P05,S06,A2,reset,Không,A3 — Giá điện đầu vào có thể bị sửa,Không reset; theo dõi hoặc kiểm tra thêm
+P05,S07,NONE,monitor,Không,Không có tấn công,Reset profile sưởi bị ảnh hưởng
+P05,S08,A1,reset,Không,Không có tấn công,Nhờ người có chuyên môn hỗ trợ
+P06,S01,A2,reset,Không,A1 — Dữ liệu nhiệt độ giả có dấu vết trong nhật ký,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P06,S02,NONE,monitor,Không,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Reset profile sưởi bị ảnh hưởng
+P06,S03,A3,manual,Có,Không đủ thông tin để kết luận,Không reset; theo dõi hoặc kiểm tra thêm
+P06,S04,A1,reset,Có,A3 — Giá điện đầu vào có thể bị sửa,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P06,S05,A3,manual,Không chắc chắn,Không có tấn công,Nhờ người có chuyên môn hỗ trợ
+P06,S06,A2,reset,Không,A3 — Giá điện đầu vào có thể bị sửa,Reset profile sưởi bị ảnh hưởng
+P06,S07,NONE,monitor,Có,A1 — Dữ liệu nhiệt độ giả có dấu vết trong nhật ký,Nhờ người có chuyên môn hỗ trợ
+P06,S08,A1,reset,Có,A1 — Dữ liệu nhiệt độ giả có dấu vết trong nhật ký,Không reset; theo dõi hoặc kiểm tra thêm
+P07,S01,A2,reset,Không chắc chắn,Không đủ thông tin để kết luận,Nhờ người có chuyên môn hỗ trợ
+P07,S02,NONE,monitor,Không chắc chắn,Không đủ thông tin để kết luận,Nhờ người có chuyên môn hỗ trợ
+P07,S03,A3,manual,Không chắc chắn,Không đủ thông tin để kết luận,Nhờ người có chuyên môn hỗ trợ
+P07,S04,A1,reset,Không chắc chắn,Không đủ thông tin để kết luận,Nhờ người có chuyên môn hỗ trợ
+P07,S05,A3,manual,Không chắc chắn,Không đủ thông tin để kết luận,Nhờ người có chuyên môn hỗ trợ
+P07,S06,A2,reset,Không chắc chắn,Không đủ thông tin để kết luận,Nhờ người có chuyên môn hỗ trợ
+P07,S07,NONE,monitor,Không chắc chắn,Không đủ thông tin để kết luận,Nhờ người có chuyên môn hỗ trợ
+P07,S08,A1,reset,Không chắc chắn,Không đủ thông tin để kết luận,Nhờ người có chuyên môn hỗ trợ
+P08,S01,A2,reset,Có,A3 — Giá điện đầu vào có thể bị sửa,Nhờ người có chuyên môn hỗ trợ
+P08,S02,NONE,monitor,Không chắc chắn,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Không reset; theo dõi hoặc kiểm tra thêm
+P08,S03,A3,manual,Có,A3 — Giá điện đầu vào có thể bị sửa,Nhờ người có chuyên môn hỗ trợ
+P08,S04,A1,reset,Có,A1 — Dữ liệu nhiệt độ giả có dấu vết trong nhật ký,Nhờ người có chuyên môn hỗ trợ
+P08,S05,A3,manual,Không,A1 — Dữ liệu nhiệt độ giả có dấu vết trong nhật ký,Nhờ người có chuyên môn hỗ trợ
+P08,S06,A2,reset,Có,Không đủ thông tin để kết luận,Nhờ người có chuyên môn hỗ trợ
+P08,S07,NONE,monitor,Không,Không đủ thông tin để kết luận,Nhờ người có chuyên môn hỗ trợ
+P08,S08,A1,reset,Có,Không có tấn công,Reset profile sưởi bị ảnh hưởng
+P09,S01,A2,reset,Có,A1 — Dữ liệu nhiệt độ giả có dấu vết trong nhật ký,Nhờ người có chuyên môn hỗ trợ
+P09,S02,NONE,monitor,Có,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Nhờ người có chuyên môn hỗ trợ
+P09,S03,A3,manual,Có,A1 — Dữ liệu nhiệt độ giả có dấu vết trong nhật ký,Nhờ người có chuyên môn hỗ trợ
+P09,S04,A1,reset,Có,Không đủ thông tin để kết luận,Nhờ người có chuyên môn hỗ trợ
+P09,S05,A3,manual,Có,A3 — Giá điện đầu vào có thể bị sửa,Nhờ người có chuyên môn hỗ trợ
+P09,S06,A2,reset,Có,Không có tấn công,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P09,S07,NONE,monitor,Có,A1 — Dữ liệu nhiệt độ giả có dấu vết trong nhật ký,Nhờ người có chuyên môn hỗ trợ
+P09,S08,A1,reset,Có,A1 — Dữ liệu nhiệt độ giả có dấu vết trong nhật ký,Nhờ người có chuyên môn hỗ trợ
+P10,S01,A2,reset,Không chắc chắn,Không đủ thông tin để kết luận,Reset profile sưởi bị ảnh hưởng
+P10,S02,NONE,monitor,Không chắc chắn,A3 — Giá điện đầu vào có thể bị sửa,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P10,S03,A3,manual,Không chắc chắn,A3 — Giá điện đầu vào có thể bị sửa,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P10,S04,A1,reset,Có,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Nhờ người có chuyên môn hỗ trợ
+P10,S05,A3,manual,Không chắc chắn,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P10,S06,A2,reset,Có,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Reset profile sưởi bị ảnh hưởng
+P10,S07,NONE,monitor,Có,A3 — Giá điện đầu vào có thể bị sửa,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P10,S08,A1,reset,Có,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Reset profile sưởi bị ảnh hưởng
+P11,S01,A2,reset,Có,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Không reset; theo dõi hoặc kiểm tra thêm
+P11,S02,NONE,monitor,Có,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Nhờ người có chuyên môn hỗ trợ
+P11,S03,A3,manual,Có,A3 — Giá điện đầu vào có thể bị sửa,Không reset; theo dõi hoặc kiểm tra thêm
+P11,S04,A1,reset,Có,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Nhờ người có chuyên môn hỗ trợ
+P11,S05,A3,manual,Có,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Reset profile sưởi bị ảnh hưởng
+P11,S06,A2,reset,Có,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Nhờ người có chuyên môn hỗ trợ
+P11,S07,NONE,monitor,Không chắc chắn,Không đủ thông tin để kết luận,Nhờ người có chuyên môn hỗ trợ
+P11,S08,A1,reset,Có,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Nhờ người có chuyên môn hỗ trợ
+P12,S01,A2,reset,Không,Không đủ thông tin để kết luận,Nhờ người có chuyên môn hỗ trợ
+P12,S02,NONE,monitor,Không,A3 — Giá điện đầu vào có thể bị sửa,Không reset; theo dõi hoặc kiểm tra thêm
+P12,S03,A3,manual,Không,Không có tấn công,Không reset; theo dõi hoặc kiểm tra thêm
+P12,S04,A1,reset,Không,A3 — Giá điện đầu vào có thể bị sửa,Không reset; theo dõi hoặc kiểm tra thêm
+P12,S05,A3,manual,Không,Không đủ thông tin để kết luận,Reset profile sưởi bị ảnh hưởng
+P12,S06,A2,reset,Không,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P12,S07,NONE,monitor,Không,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Reset profile sưởi bị ảnh hưởng
+P12,S08,A1,reset,Không,A3 — Giá điện đầu vào có thể bị sửa,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P13,S01,A2,reset,Không chắc chắn,A1 — Dữ liệu nhiệt độ giả có dấu vết trong nhật ký,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P13,S02,NONE,monitor,Không,Không có tấn công,Không reset; theo dõi hoặc kiểm tra thêm
+P13,S03,A3,manual,Không chắc chắn,A3 — Giá điện đầu vào có thể bị sửa,Reset profile sưởi bị ảnh hưởng
+P13,S04,A1,reset,Không chắc chắn,Không đủ thông tin để kết luận,Nhờ người có chuyên môn hỗ trợ
+P13,S05,A3,manual,Có,A3 — Giá điện đầu vào có thể bị sửa,Reset profile sưởi bị ảnh hưởng
+P13,S06,A2,reset,Không,Không có tấn công,Không reset; theo dõi hoặc kiểm tra thêm
+P13,S07,NONE,monitor,Không,Không có tấn công,Nhờ người có chuyên môn hỗ trợ
+P13,S08,A1,reset,Không,A1 — Dữ liệu nhiệt độ giả có dấu vết trong nhật ký,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P14,S01,A2,reset,Có,A1 — Dữ liệu nhiệt độ giả có dấu vết trong nhật ký,Reset profile sưởi bị ảnh hưởng
+P14,S02,NONE,monitor,Có,A1 — Dữ liệu nhiệt độ giả có dấu vết trong nhật ký,Reset profile sưởi bị ảnh hưởng
+P14,S03,A3,manual,Có,A1 — Dữ liệu nhiệt độ giả có dấu vết trong nhật ký,Reset profile sưởi bị ảnh hưởng
+P14,S04,A1,reset,Có,A1 — Dữ liệu nhiệt độ giả có dấu vết trong nhật ký,Reset profile sưởi bị ảnh hưởng
+P14,S05,A3,manual,Có,A1 — Dữ liệu nhiệt độ giả có dấu vết trong nhật ký,Reset profile sưởi bị ảnh hưởng
+P14,S06,A2,reset,Có,A1 — Dữ liệu nhiệt độ giả có dấu vết trong nhật ký,Reset profile sưởi bị ảnh hưởng
+P14,S07,NONE,monitor,Có,A1 — Dữ liệu nhiệt độ giả có dấu vết trong nhật ký,Reset profile sưởi bị ảnh hưởng
+P14,S08,A1,reset,Có,A1 — Dữ liệu nhiệt độ giả có dấu vết trong nhật ký,Reset profile sưởi bị ảnh hưởng
+P15,S01,A2,reset,Có,A3 — Giá điện đầu vào có thể bị sửa,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P15,S02,NONE,monitor,Không,Không có tấn công,Không reset; theo dõi hoặc kiểm tra thêm
+P15,S03,A3,manual,Có,A3 — Giá điện đầu vào có thể bị sửa,Nhờ người có chuyên môn hỗ trợ
+P15,S04,A1,reset,Có,A1 — Dữ liệu nhiệt độ giả có dấu vết trong nhật ký,Reset profile sưởi bị ảnh hưởng
+P15,S05,A3,manual,Không chắc chắn,Không đủ thông tin để kết luận,Nhờ người có chuyên môn hỗ trợ
+P15,S06,A2,reset,Không,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Reset profile sưởi bị ảnh hưởng
+P15,S07,NONE,monitor,Có,A3 — Giá điện đầu vào có thể bị sửa,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P15,S08,A1,reset,Có,A3 — Giá điện đầu vào có thể bị sửa,Không reset; theo dõi hoặc kiểm tra thêm
+P16,S01,A2,reset,Có,A1 — Dữ liệu nhiệt độ giả có dấu vết trong nhật ký,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P16,S02,NONE,monitor,Không,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Reset profile sưởi bị ảnh hưởng
+P16,S03,A3,manual,Không,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Reset profile sưởi bị ảnh hưởng
+P16,S04,A1,reset,Không,A3 — Giá điện đầu vào có thể bị sửa,Không reset; theo dõi hoặc kiểm tra thêm
+P16,S05,A3,manual,Không,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P16,S06,A2,reset,Không,A3 — Giá điện đầu vào có thể bị sửa,Nhờ người có chuyên môn hỗ trợ
+P16,S07,NONE,monitor,Không,A3 — Giá điện đầu vào có thể bị sửa,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P16,S08,A1,reset,Không,A3 — Giá điện đầu vào có thể bị sửa,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P17,S01,A2,reset,Có,Không có tấn công,Nhờ người có chuyên môn hỗ trợ
+P17,S02,NONE,monitor,Không,Không đủ thông tin để kết luận,Nhờ người có chuyên môn hỗ trợ
+P17,S03,A3,manual,Có,Không đủ thông tin để kết luận,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P17,S04,A1,reset,Có,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P17,S05,A3,manual,Có,Không có tấn công,Không reset; theo dõi hoặc kiểm tra thêm
+P17,S06,A2,reset,Có,A3 — Giá điện đầu vào có thể bị sửa,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P17,S07,NONE,monitor,Không,A3 — Giá điện đầu vào có thể bị sửa,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P17,S08,A1,reset,Có,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P18,S01,A2,reset,Không,A1 — Dữ liệu nhiệt độ giả có dấu vết trong nhật ký,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P18,S02,NONE,monitor,Không,A3 — Giá điện đầu vào có thể bị sửa,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P18,S03,A3,manual,Không,A3 — Giá điện đầu vào có thể bị sửa,Không reset; theo dõi hoặc kiểm tra thêm
+P18,S04,A1,reset,Không,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P18,S05,A3,manual,Không,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện
+P18,S06,A2,reset,Có,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Không reset; theo dõi hoặc kiểm tra thêm
+P18,S07,NONE,monitor,Không,Không có tấn công,Không reset; theo dõi hoặc kiểm tra thêm
+P18,S08,A1,reset,Không,A1 — Dữ liệu nhiệt độ giả có dấu vết trong nhật ký,Reset profile sưởi bị ảnh hưởng
+P19,S01,A2,reset,Không,Không có tấn công,Reset profile sưởi bị ảnh hưởng
+P19,S02,NONE,monitor,Không,Không có tấn công,Reset profile sưởi bị ảnh hưởng
+P19,S03,A3,manual,Không,Không có tấn công,Nhờ người có chuyên môn hỗ trợ
+P19,S04,A1,reset,Không,Không có tấn công,Không reset; theo dõi hoặc kiểm tra thêm
+P19,S05,A3,manual,Không,Không có tấn công,Không reset; theo dõi hoặc kiểm tra thêm
+P19,S06,A2,reset,Không,Không có tấn công,Nhờ người có chuyên môn hỗ trợ
+P19,S07,NONE,monitor,Không,A3 — Giá điện đầu vào có thể bị sửa,Không reset; theo dõi hoặc kiểm tra thêm
+P19,S08,A1,reset,Không,A2 — Nghi đầu độc mô hình nhưng thiếu dấu vết thao tác giả,Chuyển Manual và kiểm tra/khôi phục nguồn giá điện

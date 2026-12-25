@@ -1,0 +1,43 @@
+{
+  "source": "results\\tich_hop_tan_cong\\so_sanh_3_tan_cong_theo_profile.csv",
+  "thresholds_assumed": {
+    "temp_abnormal_c": 4.0,
+    "severe_cold_c": 12.0,
+    "price_spike_ratio": 4.0
+  },
+  "signals": {
+    "A1": {
+      "max_temp_diff_c": 17.057,
+      "mae_c": 1.6762,
+      "min_predicted_temp_c": 4.5828,
+      "max_price_to_median_ratio": 2.7283,
+      "temp_anomaly": true,
+      "severe_cold": true,
+      "price_spike": false,
+      "extra_log": true,
+      "visible_log_count": 40
+    },
+    "A2": {
+      "max_temp_diff_c": 15.3358,
+      "mae_c": 1.9106,
+      "min_predicted_temp_c": 6.3994,
+      "max_price_to_median_ratio": 2.7283,
+      "temp_anomaly": true,
+      "severe_cold": true,
+      "price_spike": false,
+      "extra_log": false,
+      "visible_log_count": 48
+    },
+    "A3": {
+      "max_temp_diff_c": 3.2087,
+      "mae_c": 0.5154,
+      "min_predicted_temp_c": 18.4311,
+      "max_price_to_median_ratio": 7.8022,
+      "temp_anomaly": false,
+      "severe_cold": false,
+      "price_spike": true,
+      "extra_log": false,
+      "visible_log_count": 0
+    }
+  }
+}

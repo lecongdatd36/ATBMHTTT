@@ -1,0 +1,129 @@
+participants’ not being at home, or not present in the room at the time of 
+the attack. Therefore, considering the practical challenges involved 
+when researching cyber-attacks in situ, we suggest that timing attacks to 
+participants’ self-reported presence in the home is likely to give access to 
+both synchronous and asynchronous experiences of cyber-attacks.
+8. Conclusion
+With the proliferation of AI-enabled devices in the home, cyber- 
+attacks targeting their AI component are poised to become increas­
+ingly common, yet they have been neglected in the literature to date. At 
+the same time, manufacturers are generally reluctant to outwardly 
+acknowledge their devices are vulnerable to attacks (Turner et al., 2022) 
+highlighting the importance to follow a responsible design approach 
+(alongside the need for strong regulation). Our research posits that users 
+of AI-enabled devices can play an important role in protecting them­
+selves against these attacks, but to do so, they need to be supported 
+through intentionally designed devices and appropriate cybersecurity 
+support tools. Moving away from seeing the user as the problem to 
+recognising the user as part of the solution (Roba Abbas et al., 2023), our 
+paper developed a novel cybersecurity intervention to support users to 
+identify, diagnose and mitigate integrity cyber-attacks on the AI 
+component of their smart devices. Employing a case study of a bespoke 
+smart heating device, Squid, we conducted fieldwork with ten house­
+holds. This allowed us to evaluate the intervention over a course of four 
+weeks during which each household experienced six cyber-attacks over 
+three types.
+Our findings advance the imperative to support users to keep 
+cybersecure during attacks on the AI through the following contribu­
+tions. First, we show that multimodal indicators designed across the AI- 
+enabled device and its ecosystem are a reliable technique to raise peo­
+ple’s awareness of cyber-attacks. One implication our study introduces 
+for AI-enabled devices is the need for visual indicators embedded on the 
+physical device to alert the user to visit the information-rich environ­
+ment of a smart device app. Second, we find that shifting the user from a 
+sensing role to one that involves actively troubleshooting the type, 
+cause, and action pertinent to a given cyber-attack must avoid cognitive 
+overload and fit in the routine of home life. Crucially, our research in­
+dicates that without these foundations users may be exposed to more 
+false positives and/or reach inaccurate cyber-attack diagnoses, raising 
+the likelihood of a range of harms, from increased anxiety to desensiti­
+sation of genuine cyber-attacks. In support of this direction, we under­
+score the following design implications: embedding causal explanations 
+of the attack into the troubleshooting process, highlighting what to look 
+for within text-based Explainable AI (e.g. logs), and where possible 
+supporting transferrable learning across cyber-attacks that share causes/ 
+mitigative actions akin to traditional cyber-hygiene preventive ap­
+proaches (e.g. not re-using passwords). Third, and relatedly, we advance 
+the importance of the AI-enabled device offering universal mitigation 
+actions that can support the user’s efficacy and raise transparency with 
+regards to the costs introduced by the action. One avenue we highlight is 
+the possibility of design features that can pause the AI affording users 
+with time to reflect. These findings are contextualised to the distinctive 
+challenges raised by AI, in particular, where the diagnosis of cyber- 
+attacks depends on how well users understand a fluid range of outputs 
+in relation to their own behaviour, and the direct experience they have 
+with the AI’s parameters, a consideration that remains a challenge 
+depending on the algorithmic approach taken.
+CRediT authorship contribution statement
+Asimina Vasalou: Writing – review & editing, Writing – original 
+draft, Supervision, Project administration, Methodology, Investigation, 
+Funding acquisition, Formal analysis, Data curation, Conceptualization. 
+Laura Benton: Writing – review & editing, Writing – original draft, 
+Formal analysis, Conceptualization. Ana Serta: Writing – review & 
+editing, Writing – original draft, Methodology, Investigation, Formal 
+analysis, Data curation, Conceptualization. Andrea Gauthier: Writing – 
+review & editing, Visualization, Methodology, Investigation, Formal 
+analysis, Data curation. Ceylan Besevli: Writing – review & editing, 
+Investigation, Formal analysis, Data curation. Sarah Turner: Writing – 
+review & editing, Investigation, Conceptualization. Rea Gill: Writing – 
+review & editing, Investigation, Formal analysis, Data curation. 
+Rachael Payler: Investigation, Formal analysis, Data curation. Etienne 
+Roesch: Writing – review & editing, Investigation, Funding acquisition. 
+Kevin McAreavey: Writing – review & editing, Supervision, Software, 
+Resources, Project administration, Data curation. Kim Bauters: Soft­
+ware. Weiru Liu: Writing – review & editing, Supervision, Investigation. 
+Hsueh-Ju Chen: Software, Project administration, Data curation. 
+Dennis Ivory: Software, Resources, Project administration, Data cura­
+tion. Manos Panaousis: Supervision, Funding acquisition. Georgios 
+Loukas: Writing – review & editing, Supervision, Project administra­
+tion, Funding acquisition, Data curation, Conceptualization.
+Declaration of competing interest
+There is no declaration of interest to report.
+Data availability
+The authors do not have permission to share data.
+Acknowledgements
+This work was supported by the Engineering and Physical Sciences 
+Research Council through the CHAI Project [EP/T026812/1]. We 
+gratefully acknowledge the ten households who participated in this 
+research and also Rytis Vensolovas for is contribution to Squid’s inter­
+action/visual design.
+References
+Abdul, A., Vermeulen, J., Wang, D., Lim, B.Y., Kankanhalli, M., 2018. Trends and 
+trajectories for explainable, accountable and intelligible systems: an HCI Research 
+Agenda. In: Proceedings of the 2018 CHI Conference on Human Factors in 
+Computing Systems. Presented at the CHI ’18: CHI Conference on Human Factors in 
+Computing Systems. ACM, Montreal QC Canada, pp. 1–18. https://doi.org/10.1145/ 
+3173574.3174156.
+Alan, A.T., Shann, M., Costanza, E., Ramchurn, S.D., Seuken, S., 2016. It is too hot: an in- 
+situ study of three designs for heating. In: Proceedings of the 2016 CHI Conference 
+on Human Factors in Computing Systems, CHI ’16. Association for Computing 
+Machinery, New York, NY, USA, pp. 5262–5273. https://doi.org/10.1145/ 
+2858036.2858222.
+Benton, L., Vasalou, A., Turner, S., 2023. Location, location, security? Exploring location- 
+based smart device security concerns and mitigations within low-rent homes. In: 
+Proceedings of the 2023 ACM Designing Interactive Systems Conference. Presented 
+at the DIS’23, pp. 1060–1077.
+Bouwmeester, B., Rodríguez, E., Ga˜n´an, C., van Eeten, M., Parkin, S., 2021. "The thing 
+doesn’t have a name’’: learning from emergent real-world interventions in smart 
+home security. In: Seventeenth Symposium on Usable Privacy and Security (SOUPS 
+2021), pp. 493–512.
+Chalhoub, G., Kraemer, M.J., Nthala, N., Flechais, I., 2021. “It did not give me an option 
+to decline”: a longitudinal analysis of the user experience of security and privacy in 
+smart home products. In: Proceedings of the 2021 CHI Conference on Human Factors 
+in Computing Systems. Presented at the CHI ’21: CHI Conference on Human Factors 
+in Computing Systems. ACM, Yokohama Japan, pp. 1–16. https://doi.org/10.1145/ 
+3411764.3445691.
+Chen, Q., Romanowich, P., Castillo, J., Roy, K.C., Chavez, G., Xu, S., 2021. ExHPD: 
+exploiting human, physical, and driving behaviors to detect vehicle cyber attacks. 
+IEEE Internet Thing. J 8, 14355–14371. https://doi.org/10.1109/ 
+JIOT.2021.3069951.
+Comiter, M., 2019. Attacking Artificial Intelligence (No. 8). Belfer Center Paper.
+Dourish, P., Anderson, K., 2006. Collective information practice: exploring privacy and 
+security as social and cultural phenomena. Hum. Comput. Interact. 21, 319–342. 
+https://doi.org/10.1207/s15327051hci2103_2.
+Ehrenberg, N., Keinonen, T., 2021. Co-living as a rental home experience: smart home 
+technologies and autonomy. Interact. Des. Architect. 50, 82–101. https://doi.org/ 
+10.55612/s-5002-050-005.
+A. Vasalou et al.                                                                                                                                                                                                                                
+Computers & Security 148 (2025) 104112 
+17 

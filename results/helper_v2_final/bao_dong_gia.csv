@@ -1,0 +1,10 @@
+﻿split,case,trials,false_alarm_n,false_alarm_pct
+train,A0,255,1,0.39215686274509803
+train,N_PRICE,255,1,0.39215686274509803
+train,N_CHANGE,255,0,0.0
+validation,A0,55,0,0.0
+validation,N_PRICE,55,0,0.0
+validation,N_CHANGE,55,0,0.0
+test,A0,55,0,0.0
+test,N_PRICE,55,0,0.0
+test,N_CHANGE,55,0,0.0

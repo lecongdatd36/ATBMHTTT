@@ -1,0 +1,130 @@
+reported false positives (left column). It also showed how successful they 
+were in reaching the correct resolution within the helper tool (middle 
+column) and whether they followed the correct action to resolve each 
+type of attack (right column). The second figure (Fig. 7) was a temporal 
+visualisation of households’ interactions with Squid and with the helper 
+tool over the course of the study, mapped to the time stamps of the 
+cybersecurity attacks. Profile resets are presented with black bars and 
+temperature changes with grey bars, interactions with the helper tool 
+are indicated with coloured bars and cybersecurity attacks are presented 
+with coloured triangles.
+6. Findings
+6.1. RQ1: which types of AI integrity attacks are easiest to spot and what 
+indicators contribute to this?
+In the exit interview, participants reported A1 to be the easiest to 
+identify, followed by A2. A3 was found to be the most challenging to 
+spot. This trend is also supported by the log data presented in the left- 
+hand column of Fig. 6, which demonstrates that A1 was detected by 
+all participants and A2 was also detected except for one instance, 
+whereas A3 was identified by half the households with only three 
+detecting both occurrences of the attack. In addition to this, half the 
+households identified one, or two, false positive attacks. We now reflect 
+on the salience of the indicators that participants perceived and relied on 
+to infer there was an attack.
+Participants offered several reasons to explain why A1 was the 
+easiest to spot. The high number of available indicators (four) expressed 
+in this attack increased the possibility of noticing it, which Debora 
+explained “… the more things that you can notice, the easier because you 
+don’t always notice them all. You notice one thing and then you go and 
+investigate further.” The notification log was an important source of 
+insight as it allowed participants to detect irregular fluctuations in the 
+target temperatures and made unexpected user entries immediately 
+visible. Testifying to this, Sam explained “Yes, because you see […] the big 
+fluctuations, and a lot of it happening. So, you know something is wrong, 
+something is going on, because you’re not the one who is changing it all the 
+time.” In addition to this, seven participants relied on their senses when 
+the room was cold, which was also reported for A2. This sensory focus is 
+not surprising given the long-term impact of both attack types on a 
+heating profile.
+Despite having received training to use the helper tool only on A1, in 
+all but one case, participants spotted A2 and therefore, successfully 
+transferred much of their learning and experience to remediate an attack 
+with less cues. Nonetheless, most participants were not able to neces­
+sarily (or immediately) distinguish between the two attack types when 
+prompted. Moreover, when presented with the different indicators be­
+tween attacks in the exit interview, participants reflected on the added 
+challenges involved in detecting A2 in relation to A1. Whereas A2 was 
+immediately visible through a single visual indicator, the gauge, the 
+absence of excess logs in A2 added to the requirement to scrutinise the 
+log content. Some participants who had detected both A2 attacks, 
+speculated on future challenges they could face due to the relative 
+subtlety of the indicators associated with this attack, such as being ab­
+sent from home resulting in the attack being missed.
+A similar pattern of findings was evidenced in A3, where the five 
+participants who had noticed the attack and even reacted to it, struggled 
+to point to indicators that would distinguish between attacks and still 
+lacked an understanding of what had caused it. This was the case with 
+Carrie who explained “The fact that there could be a system attack on my 
+user profile or on the system, I hadn’t really thought about that big scale 
+attack implication.” Moreover, as we will elaborate under RQ3, due to the 
+unexpected nature of this attack, two further participants had noticed 
+the attack unfolding, but dismissed the low temperatures triggered by 
+A3 as normal behaviour of the AI algorithm explaining them away due to 
+the high prices they observed. Besides the gauge not being triggered in 
+this attack, we note that the relatively low rates of identifying A3 could 
+have been due to its time-limited influence on the heating profile, thus 
+highlighting the importance of householders’ physical presence in the 
+home at the time of the attack.
+It is also noteworthy that half the households identified between one 
+and two false positive attacks, which we describe under RQ3. In these 
+instances, participants used the helper tool to disambiguate the event 
+and confirm an attack had not occurred.
+6.2. RQ2: how did users interact with Squid and its assisted remediation 
+tool to mitigate an integrity attack?
+6.2.1. Using Squid as a diagnostic tool
+Before using the helper tool, all participants initially discerned by 
+themselves whether there was an attack through the Squid web app to 
+confirm its occurrence. Using the indicators reported under 6.1, their 
+checks involved identifying if the current temperature or price was 
+unusually high or low, examining the regularity of the current price 
+sensitivity, or looking for temperature inputs they had not made. This 
+was achieved in different ways using Squid’s features, as we illustrate 
+with the following examples. Barıs¸ primarily relied on the colour indi­
+cator of the gauge, subsequently spot-checking the notification logs to 
+corroborate the presence of an attack. Simone checked the gauge and the 
+shape of the slope under it to establish the presence of an attack, which 
+she then verified by carefully reviewing the target temperatures set in 
+the notification logs. Theo and Sam found the gauge challenging to 
+interpret. Consequently, both participants relied on inspections of the 
+notifications and Theo also used the side navigation to detect irregu­
+larities in the target temperature. Wiola looked at both gauge and 
+notification logs, recognising that an attack may be visible in only one of 
+these features. Across all testimonials the notifications-log emerged as 
+the most significant visual indicator of an attack, albeit for some par­
+ticipants the logs being challenging to read.
+Fifteen participants proactively searched for attacks by regularly 
+(often daily) checking Squid’s app. While the expectation of attacks was 
+(unsurprisingly) a driving force for many, the living situation, tem­
+porality, and environment of the home required some to take a 
+proactive approach to truly engage with the attacks. For instance, Carrie 
+attributed her searching to being generally vigilant due to living alone. 
+Sam’s and Simone’s proactive checks were motivated by not being in the 
+focal room very often, with three other participants, including Barıs¸, 
+taking a similar strategy due to not spending a lot of time at home: 
+“Because we are not regularly staying at home, we’re generally outside, so we 
+were checking the tablet once we come”. Ender observed that the heat 
+retention in his home was generally poor, meaning that it was not 
+possible to always rely on his senses and therefore it was necessary to 
+proactively look out for the attacks. To cope with the time demands of a 
+proactive approach, participants created routines to identify quiet 
+moments when they could interact with Squid daily, e.g., after dinner 
+time, when children were asleep, before work, or at designated times of 
+the day.
+Conversely, some were able to apply a reactive approach where 
+interactions with Squid were sensorially triggered either by unusual 
+patterns of the valve buzzing or the room’s low temperature, both of 
+which imply a more frequent presence in the focal room. Examples 
+included Wiola whose attention was drawn to the buzzing sound while 
+eating dinner: “I think it was most, we were most likely to spot it when we sat 
+here and ate and heard the clicks”, or Aris who noticed the difference in 
+temperature between rooms: “I noticed two (attacks) myself because there 
+was a difference in the temperature. This room was cold and the other was 
+hot. I figured too just by the temperature, not by checking actively what’s 
+going on”. Nonetheless, due to the variable ways in which the valve 
+operated, or other competing noises in the house, the buzzing was not 
+always evident, and when it was, as Klara noted, there was an effort 
+involved to tune into its sound. Due to these reasons, compared to the 
+low room temperature, the auditory indicator was not informative in 
+A. Vasalou et al.                                                                                                                                                                                                                                
+Computers & Security 148 (2025) 104112 
+11 

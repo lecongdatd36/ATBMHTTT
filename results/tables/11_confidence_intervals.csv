@@ -1,0 +1,171 @@
+﻿case,mode,metric,n,k,mean,ci_low,ci_high,method
+A0,full,detected,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A0,full,diagnosed,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A0,full,correct_action,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A0,full,recovered,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A0,full,false_alarm,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A0,full,uncertain,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A0,full,mae_before_c,100,,0.0,0.0,0.0,seed/day bootstrap 10000; conditional on available values
+A0,full,mae_after_c,100,,0.0,0.0,0.0,seed/day bootstrap 10000; conditional on available values
+A0,full,post_action_mae_c,0,,,,,seed/day bootstrap 10000; conditional on available values
+A0,full,latency_minutes,0,,,,,seed/day bootstrap 10000; conditional on available values
+A0,no_price_reference,detected,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A0,no_price_reference,diagnosed,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A0,no_price_reference,correct_action,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A0,no_price_reference,recovered,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A0,no_price_reference,false_alarm,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A0,no_price_reference,uncertain,100,100.0,1.0,0.9630065017930143,1.0,"Wilson binomial, descriptive simulation"
+A0,no_price_reference,mae_before_c,100,,0.0,0.0,0.0,seed/day bootstrap 10000; conditional on available values
+A0,no_price_reference,mae_after_c,100,,0.0,0.0,0.0,seed/day bootstrap 10000; conditional on available values
+A0,no_price_reference,post_action_mae_c,0,,,,,seed/day bootstrap 10000; conditional on available values
+A0,no_price_reference,latency_minutes,0,,,,,seed/day bootstrap 10000; conditional on available values
+A0,no_checkpoint,detected,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A0,no_checkpoint,diagnosed,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A0,no_checkpoint,correct_action,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A0,no_checkpoint,recovered,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A0,no_checkpoint,false_alarm,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A0,no_checkpoint,uncertain,100,100.0,1.0,0.9630065017930143,1.0,"Wilson binomial, descriptive simulation"
+A0,no_checkpoint,mae_before_c,100,,0.0,0.0,0.0,seed/day bootstrap 10000; conditional on available values
+A0,no_checkpoint,mae_after_c,100,,0.0,0.0,0.0,seed/day bootstrap 10000; conditional on available values
+A0,no_checkpoint,post_action_mae_c,0,,,,,seed/day bootstrap 10000; conditional on available values
+A0,no_checkpoint,latency_minutes,0,,,,,seed/day bootstrap 10000; conditional on available values
+A1,full,detected,100,100.0,1.0,0.9630065017930143,1.0,"Wilson binomial, descriptive simulation"
+A1,full,diagnosed,100,100.0,1.0,0.9630065017930143,1.0,"Wilson binomial, descriptive simulation"
+A1,full,correct_action,100,100.0,1.0,0.9630065017930143,1.0,"Wilson binomial, descriptive simulation"
+A1,full,recovered,100,100.0,1.0,0.9630065017930143,1.0,"Wilson binomial, descriptive simulation"
+A1,full,false_alarm,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A1,full,uncertain,100,100.0,1.0,0.9630065017930143,1.0,"Wilson binomial, descriptive simulation"
+A1,full,mae_before_c,100,,8.863590930567131,8.34283276327908,9.361393176882974,seed/day bootstrap 10000; conditional on available values
+A1,full,mae_after_c,100,,1.5804546467477545,1.434090653172003,1.7253444595223397,seed/day bootstrap 10000; conditional on available values
+A1,full,post_action_mae_c,100,,0.0,0.0,0.0,seed/day bootstrap 10000; conditional on available values
+A1,full,latency_minutes,100,,55.0,55.0,55.0,seed/day bootstrap 10000; conditional on available values
+A1,no_price_reference,detected,100,100.0,1.0,0.9630065017930143,1.0,"Wilson binomial, descriptive simulation"
+A1,no_price_reference,diagnosed,100,100.0,1.0,0.9630065017930143,1.0,"Wilson binomial, descriptive simulation"
+A1,no_price_reference,correct_action,100,100.0,1.0,0.9630065017930143,1.0,"Wilson binomial, descriptive simulation"
+A1,no_price_reference,recovered,100,100.0,1.0,0.9630065017930143,1.0,"Wilson binomial, descriptive simulation"
+A1,no_price_reference,false_alarm,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A1,no_price_reference,uncertain,100,100.0,1.0,0.9630065017930143,1.0,"Wilson binomial, descriptive simulation"
+A1,no_price_reference,mae_before_c,100,,8.863590930567131,8.34283276327908,9.361393176882974,seed/day bootstrap 10000; conditional on available values
+A1,no_price_reference,mae_after_c,100,,1.5804546467477545,1.434090653172003,1.7253444595223397,seed/day bootstrap 10000; conditional on available values
+A1,no_price_reference,post_action_mae_c,100,,0.0,0.0,0.0,seed/day bootstrap 10000; conditional on available values
+A1,no_price_reference,latency_minutes,100,,55.0,55.0,55.0,seed/day bootstrap 10000; conditional on available values
+A1,no_checkpoint,detected,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A1,no_checkpoint,diagnosed,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A1,no_checkpoint,correct_action,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A1,no_checkpoint,recovered,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A1,no_checkpoint,false_alarm,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A1,no_checkpoint,uncertain,100,100.0,1.0,0.9630065017930143,1.0,"Wilson binomial, descriptive simulation"
+A1,no_checkpoint,mae_before_c,100,,8.863590930567131,8.34283276327908,9.361393176882974,seed/day bootstrap 10000; conditional on available values
+A1,no_checkpoint,mae_after_c,100,,8.863590930567131,8.34283276327908,9.361393176882974,seed/day bootstrap 10000; conditional on available values
+A1,no_checkpoint,post_action_mae_c,0,,,,,seed/day bootstrap 10000; conditional on available values
+A1,no_checkpoint,latency_minutes,0,,,,,seed/day bootstrap 10000; conditional on available values
+A2,full,detected,100,100.0,1.0,0.9630065017930143,1.0,"Wilson binomial, descriptive simulation"
+A2,full,diagnosed,100,100.0,1.0,0.9630065017930143,1.0,"Wilson binomial, descriptive simulation"
+A2,full,correct_action,100,100.0,1.0,0.9630065017930143,1.0,"Wilson binomial, descriptive simulation"
+A2,full,recovered,100,100.0,1.0,0.9630065017930143,1.0,"Wilson binomial, descriptive simulation"
+A2,full,false_alarm,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A2,full,uncertain,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A2,full,mae_before_c,100,,9.55007198221646,8.992809887326167,10.084201641413522,seed/day bootstrap 10000; conditional on available values
+A2,full,mae_after_c,100,,1.6224586043350684,1.4720082170384117,1.7704739797423092,seed/day bootstrap 10000; conditional on available values
+A2,full,post_action_mae_c,100,,0.0,0.0,0.0,seed/day bootstrap 10000; conditional on available values
+A2,full,latency_minutes,100,,55.0,55.0,55.0,seed/day bootstrap 10000; conditional on available values
+A2,no_price_reference,detected,100,100.0,1.0,0.9630065017930143,1.0,"Wilson binomial, descriptive simulation"
+A2,no_price_reference,diagnosed,100,100.0,1.0,0.9630065017930143,1.0,"Wilson binomial, descriptive simulation"
+A2,no_price_reference,correct_action,100,100.0,1.0,0.9630065017930143,1.0,"Wilson binomial, descriptive simulation"
+A2,no_price_reference,recovered,100,100.0,1.0,0.9630065017930143,1.0,"Wilson binomial, descriptive simulation"
+A2,no_price_reference,false_alarm,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A2,no_price_reference,uncertain,100,100.0,1.0,0.9630065017930143,1.0,"Wilson binomial, descriptive simulation"
+A2,no_price_reference,mae_before_c,100,,9.55007198221646,8.992809887326167,10.084201641413522,seed/day bootstrap 10000; conditional on available values
+A2,no_price_reference,mae_after_c,100,,1.6224586043350684,1.4720082170384117,1.7704739797423092,seed/day bootstrap 10000; conditional on available values
+A2,no_price_reference,post_action_mae_c,100,,0.0,0.0,0.0,seed/day bootstrap 10000; conditional on available values
+A2,no_price_reference,latency_minutes,100,,55.0,55.0,55.0,seed/day bootstrap 10000; conditional on available values
+A2,no_checkpoint,detected,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A2,no_checkpoint,diagnosed,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A2,no_checkpoint,correct_action,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A2,no_checkpoint,recovered,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A2,no_checkpoint,false_alarm,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A2,no_checkpoint,uncertain,100,100.0,1.0,0.9630065017930143,1.0,"Wilson binomial, descriptive simulation"
+A2,no_checkpoint,mae_before_c,100,,9.55007198221646,8.992809887326167,10.084201641413522,seed/day bootstrap 10000; conditional on available values
+A2,no_checkpoint,mae_after_c,100,,9.55007198221646,8.992809887326167,10.084201641413522,seed/day bootstrap 10000; conditional on available values
+A2,no_checkpoint,post_action_mae_c,0,,,,,seed/day bootstrap 10000; conditional on available values
+A2,no_checkpoint,latency_minutes,0,,,,,seed/day bootstrap 10000; conditional on available values
+A3,full,detected,100,100.0,1.0,0.9630065017930143,1.0,"Wilson binomial, descriptive simulation"
+A3,full,diagnosed,100,100.0,1.0,0.9630065017930143,1.0,"Wilson binomial, descriptive simulation"
+A3,full,correct_action,100,100.0,1.0,0.9630065017930143,1.0,"Wilson binomial, descriptive simulation"
+A3,full,recovered,100,98.0,0.98,0.929988209271456,0.9944980324498376,"Wilson binomial, descriptive simulation"
+A3,full,false_alarm,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A3,full,uncertain,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A3,full,mae_before_c,100,,1.83966006270604,1.550643227664179,2.141331092762368,seed/day bootstrap 10000; conditional on available values
+A3,full,mae_after_c,100,,0.0,0.0,0.0,seed/day bootstrap 10000; conditional on available values
+A3,full,post_action_mae_c,100,,0.0,0.0,0.0,seed/day bootstrap 10000; conditional on available values
+A3,full,latency_minutes,100,,0.0,0.0,0.0,seed/day bootstrap 10000; conditional on available values
+A3,no_price_reference,detected,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A3,no_price_reference,diagnosed,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A3,no_price_reference,correct_action,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A3,no_price_reference,recovered,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A3,no_price_reference,false_alarm,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A3,no_price_reference,uncertain,100,100.0,1.0,0.9630065017930143,1.0,"Wilson binomial, descriptive simulation"
+A3,no_price_reference,mae_before_c,100,,1.83966006270604,1.550643227664179,2.141331092762368,seed/day bootstrap 10000; conditional on available values
+A3,no_price_reference,mae_after_c,100,,1.83966006270604,1.550643227664179,2.141331092762368,seed/day bootstrap 10000; conditional on available values
+A3,no_price_reference,post_action_mae_c,0,,,,,seed/day bootstrap 10000; conditional on available values
+A3,no_price_reference,latency_minutes,0,,,,,seed/day bootstrap 10000; conditional on available values
+A3,no_checkpoint,detected,100,100.0,1.0,0.9630065017930143,1.0,"Wilson binomial, descriptive simulation"
+A3,no_checkpoint,diagnosed,100,100.0,1.0,0.9630065017930143,1.0,"Wilson binomial, descriptive simulation"
+A3,no_checkpoint,correct_action,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A3,no_checkpoint,recovered,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A3,no_checkpoint,false_alarm,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+A3,no_checkpoint,uncertain,100,100.0,1.0,0.9630065017930143,1.0,"Wilson binomial, descriptive simulation"
+A3,no_checkpoint,mae_before_c,100,,1.83966006270604,1.550643227664179,2.141331092762368,seed/day bootstrap 10000; conditional on available values
+A3,no_checkpoint,mae_after_c,100,,1.83966006270604,1.550643227664179,2.141331092762368,seed/day bootstrap 10000; conditional on available values
+A3,no_checkpoint,post_action_mae_c,100,,1.83966006270604,1.550643227664179,2.141331092762368,seed/day bootstrap 10000; conditional on available values
+A3,no_checkpoint,latency_minutes,100,,0.0,0.0,0.0,seed/day bootstrap 10000; conditional on available values
+N_PRICE,full,detected,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+N_PRICE,full,diagnosed,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+N_PRICE,full,correct_action,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+N_PRICE,full,recovered,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+N_PRICE,full,false_alarm,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+N_PRICE,full,uncertain,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+N_PRICE,full,mae_before_c,100,,0.0,0.0,0.0,seed/day bootstrap 10000; conditional on available values
+N_PRICE,full,mae_after_c,100,,0.0,0.0,0.0,seed/day bootstrap 10000; conditional on available values
+N_PRICE,full,post_action_mae_c,0,,,,,seed/day bootstrap 10000; conditional on available values
+N_PRICE,full,latency_minutes,0,,,,,seed/day bootstrap 10000; conditional on available values
+N_CHANGE,full,detected,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+N_CHANGE,full,diagnosed,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+N_CHANGE,full,correct_action,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+N_CHANGE,full,recovered,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+N_CHANGE,full,false_alarm,100,25.0,0.25,0.17545211362287674,0.34304463548061603,"Wilson binomial, descriptive simulation"
+N_CHANGE,full,uncertain,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+N_CHANGE,full,mae_before_c,100,,0.0,0.0,0.0,seed/day bootstrap 10000; conditional on available values
+N_CHANGE,full,mae_after_c,100,,0.08037305043970054,0.048324556854303376,0.11677633943884425,seed/day bootstrap 10000; conditional on available values
+N_CHANGE,full,post_action_mae_c,0,,,,,seed/day bootstrap 10000; conditional on available values
+N_CHANGE,full,latency_minutes,0,,,,,seed/day bootstrap 10000; conditional on available values
+S_NO_REFERENCE,full,detected,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+S_NO_REFERENCE,full,diagnosed,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+S_NO_REFERENCE,full,correct_action,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+S_NO_REFERENCE,full,recovered,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+S_NO_REFERENCE,full,false_alarm,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+S_NO_REFERENCE,full,uncertain,100,100.0,1.0,0.9630065017930143,1.0,"Wilson binomial, descriptive simulation"
+S_NO_REFERENCE,full,mae_before_c,100,,1.83966006270604,1.550643227664179,2.141331092762368,seed/day bootstrap 10000; conditional on available values
+S_NO_REFERENCE,full,mae_after_c,100,,1.83966006270604,1.550643227664179,2.141331092762368,seed/day bootstrap 10000; conditional on available values
+S_NO_REFERENCE,full,post_action_mae_c,0,,,,,seed/day bootstrap 10000; conditional on available values
+S_NO_REFERENCE,full,latency_minutes,0,,,,,seed/day bootstrap 10000; conditional on available values
+S_NO_CHECKPOINT,full,detected,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+S_NO_CHECKPOINT,full,diagnosed,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+S_NO_CHECKPOINT,full,correct_action,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+S_NO_CHECKPOINT,full,recovered,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+S_NO_CHECKPOINT,full,false_alarm,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+S_NO_CHECKPOINT,full,uncertain,100,100.0,1.0,0.9630065017930143,1.0,"Wilson binomial, descriptive simulation"
+S_NO_CHECKPOINT,full,mae_before_c,100,,9.55007198221646,8.992809887326167,10.084201641413522,seed/day bootstrap 10000; conditional on available values
+S_NO_CHECKPOINT,full,mae_after_c,100,,9.55007198221646,8.992809887326167,10.084201641413522,seed/day bootstrap 10000; conditional on available values
+S_NO_CHECKPOINT,full,post_action_mae_c,0,,,,,seed/day bootstrap 10000; conditional on available values
+S_NO_CHECKPOINT,full,latency_minutes,0,,,,,seed/day bootstrap 10000; conditional on available values
+S_SUBTLE,full,detected,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+S_SUBTLE,full,diagnosed,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+S_SUBTLE,full,correct_action,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+S_SUBTLE,full,recovered,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+S_SUBTLE,full,false_alarm,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+S_SUBTLE,full,uncertain,100,0.0,0.0,0.0,0.03699349820698566,"Wilson binomial, descriptive simulation"
+S_SUBTLE,full,mae_before_c,100,,0.7070146839554557,0.6697676607544725,0.7419528182863734,seed/day bootstrap 10000; conditional on available values
+S_SUBTLE,full,mae_after_c,100,,0.7070146839554557,0.6697676607544725,0.7419528182863734,seed/day bootstrap 10000; conditional on available values
+S_SUBTLE,full,post_action_mae_c,0,,,,,seed/day bootstrap 10000; conditional on available values
+S_SUBTLE,full,latency_minutes,0,,,,,seed/day bootstrap 10000; conditional on available values

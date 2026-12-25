@@ -1,0 +1,12 @@
+{
+  "file": "results/figures/07_xai.png",
+  "title": "07 xai",
+  "unit": "Xem tiêu đề trục/cột: %, °C, pence/kWh hoặc số lượt",
+  "source": "data/processed/octopus_london_2019.csv; results/trang_thai_5_profile.json",
+  "generator": "src/final_reporting.py",
+  "n": 17520,
+  "n_note": "n là quy mô nguồn; mẫu số cụ thể ghi trong bảng/chú thích từng hình",
+  "note": "Tính từ dữ liệu lưu, không hardcode tỷ lệ.",
+  "interpretation": "Chỉ mô tả phạm vi dữ liệu này; chưa chứng minh hiệu quả người dùng của Helper cải tiến.",
+  "limitations": "Phản hồi lặp theo người hoặc các cấu hình ghép seed, không xem mọi dòng là độc lập."
+}

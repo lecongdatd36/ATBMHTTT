@@ -1,0 +1,49 @@
+﻿scenario,question,answer,source,source_type,question_text,required_data
+S01,relay,,,,Relay có đang được cắm điện và bật nguồn không?,Trạng thái cắm điện và bật nguồn Relay trong chính tình huống khảo sát.
+S01,app,,,,Ứng dụng Squid có mở và hoạt động bình thường không?,Trạng thái mở và hoạt động của ứng dụng Squid trong tình huống.
+S01,temperature_log,,,,"Trong 2 ngày gần đây, nhật ký có thông báo nhiệt độ mục tiêu thay đổi bất thường hơn khoảng 2°C không?","Nhật ký/mô tả trong 2 ngày, cho biết nhiệt độ mục tiêu có biến động bất thường hơn khoảng 2°C hay không."
+S01,user_changes,,,,Trong 2 ngày gần đây có ghi nhận các thay đổi nhiệt độ mục tiêu do người dùng thực hiện không?,Nhật ký 2 ngày cho biết có ghi nhận thay đổi nhiệt độ mục tiêu do người dùng thực hiện hay không.
+S01,frequent_low,,,,"Trong mô tả nhật ký, có các lần hệ thống đặt nhiệt độ mục tiêu xuống rất thấp nhiều hơn vài lần không?","Nhật ký/mô tả tần suất hệ thống đặt nhiệt độ mục tiêu rất thấp, đủ trả lời nhiều hơn vài lần hay không."
+S01,price_anomaly,,,,So sánh biểu đồ giá hôm nay với ngày khác: có sự chênh lệch/đỉnh giá bất thường không?,"Biểu đồ/mô tả giá hôm nay và ngày đối chiếu, đủ xác nhận có chênh lệch/đỉnh giá bất thường hay không."
+S02,relay,,,,Relay có đang được cắm điện và bật nguồn không?,Trạng thái cắm điện và bật nguồn Relay trong chính tình huống khảo sát.
+S02,app,,,,Ứng dụng Squid có mở và hoạt động bình thường không?,Trạng thái mở và hoạt động của ứng dụng Squid trong tình huống.
+S02,temperature_log,,,,"Trong 2 ngày gần đây, nhật ký có thông báo nhiệt độ mục tiêu thay đổi bất thường hơn khoảng 2°C không?","Nhật ký/mô tả trong 2 ngày, cho biết nhiệt độ mục tiêu có biến động bất thường hơn khoảng 2°C hay không."
+S02,user_changes,,,,Trong 2 ngày gần đây có ghi nhận các thay đổi nhiệt độ mục tiêu do người dùng thực hiện không?,Nhật ký 2 ngày cho biết có ghi nhận thay đổi nhiệt độ mục tiêu do người dùng thực hiện hay không.
+S02,frequent_low,,,,"Trong mô tả nhật ký, có các lần hệ thống đặt nhiệt độ mục tiêu xuống rất thấp nhiều hơn vài lần không?","Nhật ký/mô tả tần suất hệ thống đặt nhiệt độ mục tiêu rất thấp, đủ trả lời nhiều hơn vài lần hay không."
+S02,price_anomaly,,,,So sánh biểu đồ giá hôm nay với ngày khác: có sự chênh lệch/đỉnh giá bất thường không?,"Biểu đồ/mô tả giá hôm nay và ngày đối chiếu, đủ xác nhận có chênh lệch/đỉnh giá bất thường hay không."
+S03,relay,,,,Relay có đang được cắm điện và bật nguồn không?,Trạng thái cắm điện và bật nguồn Relay trong chính tình huống khảo sát.
+S03,app,,,,Ứng dụng Squid có mở và hoạt động bình thường không?,Trạng thái mở và hoạt động của ứng dụng Squid trong tình huống.
+S03,temperature_log,,,,"Trong 2 ngày gần đây, nhật ký có thông báo nhiệt độ mục tiêu thay đổi bất thường hơn khoảng 2°C không?","Nhật ký/mô tả trong 2 ngày, cho biết nhiệt độ mục tiêu có biến động bất thường hơn khoảng 2°C hay không."
+S03,user_changes,,,,Trong 2 ngày gần đây có ghi nhận các thay đổi nhiệt độ mục tiêu do người dùng thực hiện không?,Nhật ký 2 ngày cho biết có ghi nhận thay đổi nhiệt độ mục tiêu do người dùng thực hiện hay không.
+S03,frequent_low,,,,"Trong mô tả nhật ký, có các lần hệ thống đặt nhiệt độ mục tiêu xuống rất thấp nhiều hơn vài lần không?","Nhật ký/mô tả tần suất hệ thống đặt nhiệt độ mục tiêu rất thấp, đủ trả lời nhiều hơn vài lần hay không."
+S03,price_anomaly,,,,So sánh biểu đồ giá hôm nay với ngày khác: có sự chênh lệch/đỉnh giá bất thường không?,"Biểu đồ/mô tả giá hôm nay và ngày đối chiếu, đủ xác nhận có chênh lệch/đỉnh giá bất thường hay không."
+S04,relay,,,,Relay có đang được cắm điện và bật nguồn không?,Trạng thái cắm điện và bật nguồn Relay trong chính tình huống khảo sát.
+S04,app,,,,Ứng dụng Squid có mở và hoạt động bình thường không?,Trạng thái mở và hoạt động của ứng dụng Squid trong tình huống.
+S04,temperature_log,,,,"Trong 2 ngày gần đây, nhật ký có thông báo nhiệt độ mục tiêu thay đổi bất thường hơn khoảng 2°C không?","Nhật ký/mô tả trong 2 ngày, cho biết nhiệt độ mục tiêu có biến động bất thường hơn khoảng 2°C hay không."
+S04,user_changes,,,,Trong 2 ngày gần đây có ghi nhận các thay đổi nhiệt độ mục tiêu do người dùng thực hiện không?,Nhật ký 2 ngày cho biết có ghi nhận thay đổi nhiệt độ mục tiêu do người dùng thực hiện hay không.
+S04,frequent_low,,,,"Trong mô tả nhật ký, có các lần hệ thống đặt nhiệt độ mục tiêu xuống rất thấp nhiều hơn vài lần không?","Nhật ký/mô tả tần suất hệ thống đặt nhiệt độ mục tiêu rất thấp, đủ trả lời nhiều hơn vài lần hay không."
+S04,price_anomaly,,,,So sánh biểu đồ giá hôm nay với ngày khác: có sự chênh lệch/đỉnh giá bất thường không?,"Biểu đồ/mô tả giá hôm nay và ngày đối chiếu, đủ xác nhận có chênh lệch/đỉnh giá bất thường hay không."
+S05,relay,,,,Relay có đang được cắm điện và bật nguồn không?,Trạng thái cắm điện và bật nguồn Relay trong chính tình huống khảo sát.
+S05,app,,,,Ứng dụng Squid có mở và hoạt động bình thường không?,Trạng thái mở và hoạt động của ứng dụng Squid trong tình huống.
+S05,temperature_log,,,,"Trong 2 ngày gần đây, nhật ký có thông báo nhiệt độ mục tiêu thay đổi bất thường hơn khoảng 2°C không?","Nhật ký/mô tả trong 2 ngày, cho biết nhiệt độ mục tiêu có biến động bất thường hơn khoảng 2°C hay không."
+S05,user_changes,,,,Trong 2 ngày gần đây có ghi nhận các thay đổi nhiệt độ mục tiêu do người dùng thực hiện không?,Nhật ký 2 ngày cho biết có ghi nhận thay đổi nhiệt độ mục tiêu do người dùng thực hiện hay không.
+S05,frequent_low,,,,"Trong mô tả nhật ký, có các lần hệ thống đặt nhiệt độ mục tiêu xuống rất thấp nhiều hơn vài lần không?","Nhật ký/mô tả tần suất hệ thống đặt nhiệt độ mục tiêu rất thấp, đủ trả lời nhiều hơn vài lần hay không."
+S05,price_anomaly,,,,So sánh biểu đồ giá hôm nay với ngày khác: có sự chênh lệch/đỉnh giá bất thường không?,"Biểu đồ/mô tả giá hôm nay và ngày đối chiếu, đủ xác nhận có chênh lệch/đỉnh giá bất thường hay không."
+S06,relay,,,,Relay có đang được cắm điện và bật nguồn không?,Trạng thái cắm điện và bật nguồn Relay trong chính tình huống khảo sát.
+S06,app,,,,Ứng dụng Squid có mở và hoạt động bình thường không?,Trạng thái mở và hoạt động của ứng dụng Squid trong tình huống.
+S06,temperature_log,,,,"Trong 2 ngày gần đây, nhật ký có thông báo nhiệt độ mục tiêu thay đổi bất thường hơn khoảng 2°C không?","Nhật ký/mô tả trong 2 ngày, cho biết nhiệt độ mục tiêu có biến động bất thường hơn khoảng 2°C hay không."
+S06,user_changes,,,,Trong 2 ngày gần đây có ghi nhận các thay đổi nhiệt độ mục tiêu do người dùng thực hiện không?,Nhật ký 2 ngày cho biết có ghi nhận thay đổi nhiệt độ mục tiêu do người dùng thực hiện hay không.
+S06,frequent_low,,,,"Trong mô tả nhật ký, có các lần hệ thống đặt nhiệt độ mục tiêu xuống rất thấp nhiều hơn vài lần không?","Nhật ký/mô tả tần suất hệ thống đặt nhiệt độ mục tiêu rất thấp, đủ trả lời nhiều hơn vài lần hay không."
+S06,price_anomaly,,,,So sánh biểu đồ giá hôm nay với ngày khác: có sự chênh lệch/đỉnh giá bất thường không?,"Biểu đồ/mô tả giá hôm nay và ngày đối chiếu, đủ xác nhận có chênh lệch/đỉnh giá bất thường hay không."
+S07,relay,,,,Relay có đang được cắm điện và bật nguồn không?,Trạng thái cắm điện và bật nguồn Relay trong chính tình huống khảo sát.
+S07,app,,,,Ứng dụng Squid có mở và hoạt động bình thường không?,Trạng thái mở và hoạt động của ứng dụng Squid trong tình huống.
+S07,temperature_log,,,,"Trong 2 ngày gần đây, nhật ký có thông báo nhiệt độ mục tiêu thay đổi bất thường hơn khoảng 2°C không?","Nhật ký/mô tả trong 2 ngày, cho biết nhiệt độ mục tiêu có biến động bất thường hơn khoảng 2°C hay không."
+S07,user_changes,,,,Trong 2 ngày gần đây có ghi nhận các thay đổi nhiệt độ mục tiêu do người dùng thực hiện không?,Nhật ký 2 ngày cho biết có ghi nhận thay đổi nhiệt độ mục tiêu do người dùng thực hiện hay không.
+S07,frequent_low,,,,"Trong mô tả nhật ký, có các lần hệ thống đặt nhiệt độ mục tiêu xuống rất thấp nhiều hơn vài lần không?","Nhật ký/mô tả tần suất hệ thống đặt nhiệt độ mục tiêu rất thấp, đủ trả lời nhiều hơn vài lần hay không."
+S07,price_anomaly,,,,So sánh biểu đồ giá hôm nay với ngày khác: có sự chênh lệch/đỉnh giá bất thường không?,"Biểu đồ/mô tả giá hôm nay và ngày đối chiếu, đủ xác nhận có chênh lệch/đỉnh giá bất thường hay không."
+S08,relay,,,,Relay có đang được cắm điện và bật nguồn không?,Trạng thái cắm điện và bật nguồn Relay trong chính tình huống khảo sát.
+S08,app,,,,Ứng dụng Squid có mở và hoạt động bình thường không?,Trạng thái mở và hoạt động của ứng dụng Squid trong tình huống.
+S08,temperature_log,,,,"Trong 2 ngày gần đây, nhật ký có thông báo nhiệt độ mục tiêu thay đổi bất thường hơn khoảng 2°C không?","Nhật ký/mô tả trong 2 ngày, cho biết nhiệt độ mục tiêu có biến động bất thường hơn khoảng 2°C hay không."
+S08,user_changes,,,,Trong 2 ngày gần đây có ghi nhận các thay đổi nhiệt độ mục tiêu do người dùng thực hiện không?,Nhật ký 2 ngày cho biết có ghi nhận thay đổi nhiệt độ mục tiêu do người dùng thực hiện hay không.
+S08,frequent_low,,,,"Trong mô tả nhật ký, có các lần hệ thống đặt nhiệt độ mục tiêu xuống rất thấp nhiều hơn vài lần không?","Nhật ký/mô tả tần suất hệ thống đặt nhiệt độ mục tiêu rất thấp, đủ trả lời nhiều hơn vài lần hay không."
+S08,price_anomaly,,,,So sánh biểu đồ giá hôm nay với ngày khác: có sự chênh lệch/đỉnh giá bất thường không?,"Biểu đồ/mô tả giá hôm nay và ngày đối chiếu, đủ xác nhận có chênh lệch/đỉnh giá bất thường hay không."

@@ -1,0 +1,2 @@
+﻿trial_id,finished_utc,duration_seconds,status,diagnosis,action_suggested,answer_relay,answer_app,answer_temperature_log,answer_user_changes,answer_frequent_low,answer_price_anomaly
+698171b2-28c5-486d-b788-0d8a47721b5a,2026-11-09T17:43:57.668283+00:00,14.95,attack,A3,Chuyển Squid sang Manual để tạm ngừng AI trong thời gian giá điện bất thường; kiểm tra nguồn giá điện.,yes,yes,no,,,yes

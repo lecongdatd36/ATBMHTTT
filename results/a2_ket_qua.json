@@ -1,0 +1,18 @@
+{
+  "attack": "A2 - Complex Poisoning",
+  "duration_minutes": 60,
+  "fake_inputs": 120,
+  "input_rate": "2/min - gia dinh cua nhom",
+  "model_before": [
+    21.476698300952993,
+    0.005382284020623898
+  ],
+  "model_after": [
+    19.918449315914618,
+    -0.5940186841204682
+  ],
+  "mean_absolute_change_celsius": 2.08050402984065,
+  "hidden_poisoned_events": 120,
+  "visible_poisoned_events": 0,
+  "ghi_chu": "Nhat ky nguoi dung giu input hop le va quyet dinh AI"
+}

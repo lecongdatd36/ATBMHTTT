@@ -1,0 +1,2 @@
+﻿trial_id,finished_utc,duration_seconds,status,diagnosis,action_suggested,answer_relay,answer_app,answer_temperature_log,answer_user_changes,answer_frequent_low,answer_price_anomaly
+9647e351-2c1b-4cdb-95cb-a769192425b4,2026-11-09T17:43:40.249911+00:00,1.94,connection_issue,,"Kiểm tra nguồn của Relay, cắm lại và đợi khởi động; nếu vẫn lỗi thì báo người phụ trách.",yes,no,,,,

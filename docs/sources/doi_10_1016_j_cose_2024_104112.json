@@ -1,0 +1,807 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        5
+      ]
+    ],
+    "date-time": "2026-12-05T13:28:58Z",
+    "timestamp": 1796477338618,
+    "version": "4.11.3"
+  },
+  "reference-count": 43,
+  "publisher": "Elsevier BV",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2025,
+            1,
+            1
+          ]
+        ],
+        "date-time": "2025-01-01T00:00:00Z",
+        "timestamp": 1735689600000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2025,
+            1,
+            1
+          ]
+        ],
+        "date-time": "2025-01-01T00:00:00Z",
+        "timestamp": 1735689600000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2024,
+            9,
+            19
+          ]
+        ],
+        "date-time": "2024-09-19T00:00:00Z",
+        "timestamp": 1726704000000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "http://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/501100000266",
+      "name": "Engineering and Physical Sciences Research Council",
+      "doi-asserted-by": "publisher",
+      "id": [
+        {
+          "id": "10.13039/501100000266",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [
+    "Computers &amp; Security"
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2025,
+        1
+      ]
+    ]
+  },
+  "DOI": "10.1016/j.cose.2024.104112",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2024,
+        9,
+        19
+      ]
+    ],
+    "date-time": "2024-09-19T20:16:26Z",
+    "timestamp": 1726776986000
+  },
+  "page": "104112",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 10,
+  "special_numbering": "C",
+  "title": [
+    "Doing cybersecurity at home: A human-centred approach for mitigating attacks in AI-enabled home devices"
+  ],
+  "prefix": "10.1016",
+  "volume": "148",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-3176-7672",
+      "authenticated-orcid": false,
+      "given": "Asimina",
+      "family": "Vasalou",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Laura",
+      "family": "Benton",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ana",
+      "family": "Serta",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-0059-8685",
+      "authenticated-orcid": false,
+      "given": "Andrea",
+      "family": "Gauthier",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-4967-4394",
+      "authenticated-orcid": false,
+      "given": "Ceylan",
+      "family": "Besevli",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Sarah",
+      "family": "Turner",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0001-6828-0684",
+      "authenticated-orcid": false,
+      "given": "Rea",
+      "family": "Gill",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Rachael",
+      "family": "Payler",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-8913-4173",
+      "authenticated-orcid": false,
+      "given": "Etienne",
+      "family": "Roesch",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Kevin",
+      "family": "McAreavey",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Kim",
+      "family": "Bauters",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Weiru",
+      "family": "Liu",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Hsueh-Ju",
+      "family": "Chen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0003-3415-4924",
+      "authenticated-orcid": false,
+      "given": "Dennis",
+      "family": "Ivory",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Manos",
+      "family": "Panaousis",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Georgios",
+      "family": "Loukas",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "78",
+  "reference": [
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0001",
+      "series-title": "Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems. Presented at the CHI ’18: CHI Conference on Human Factors in Computing Systems",
+      "first-page": "1",
+      "article-title": "Trends and trajectories for explainable, accountable and intelligible systems: an HCI Research Agenda",
+      "author": "Abdul",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0002",
+      "series-title": "Proceedings of the 2016 CHI Conference on Human Factors in Computing Systems, CHI ’16",
+      "first-page": "5262",
+      "article-title": "It is too hot: an in-situ study of three designs for heating",
+      "author": "Alan",
+      "year": "2016"
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0003",
+      "series-title": "Proceedings of the 2023 ACM Designing Interactive Systems Conference. Presented at the DIS’23",
+      "first-page": "1060",
+      "article-title": "Location, location, security? Exploring location-based smart device security concerns and mitigations within low-rent homes",
+      "author": "Benton",
+      "year": "2023"
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0004",
+      "series-title": "Seventeenth Symposium on Usable Privacy and Security (SOUPS 2021)",
+      "first-page": "493",
+      "article-title": "\"The thing doesn't have a name’’: learning from emergent real-world interventions in smart home security",
+      "author": "Bouwmeester",
+      "year": "2021"
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0005",
+      "series-title": "Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems. Presented at the CHI ’21: CHI Conference on Human Factors in Computing Systems",
+      "first-page": "1",
+      "article-title": "“It did not give me an option to decline”: a longitudinal analysis of the user experience of security and privacy in smart home products",
+      "author": "Chalhoub",
+      "year": "2021"
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0006",
+      "doi-asserted-by": "crossref",
+      "first-page": "14355",
+      "DOI": "10.1109/JIOT.2021.3069951",
+      "article-title": "ExHPD: exploiting human, physical, and driving behaviors to detect vehicle cyber attacks",
+      "volume": "8",
+      "author": "Chen",
+      "year": "2021",
+      "journal-title": "IEEE Internet Thing. J"
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0007",
+      "series-title": "Attacking Artificial Intelligence (No. 8)",
+      "author": "Comiter",
+      "year": "2019"
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0009",
+      "doi-asserted-by": "crossref",
+      "first-page": "319",
+      "DOI": "10.1207/s15327051hci2103_2",
+      "article-title": "Collective information practice: exploring privacy and security as social and cultural phenomena",
+      "volume": "21",
+      "author": "Dourish",
+      "year": "2006",
+      "journal-title": "Hum. Comput. Interact."
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0010",
+      "doi-asserted-by": "crossref",
+      "first-page": "82",
+      "DOI": "10.55612/s-5002-050-005",
+      "article-title": "Co-living as a rental home experience: smart home technologies and autonomy",
+      "volume": "50",
+      "author": "Ehrenberg",
+      "year": "2021",
+      "journal-title": "Interact. Des. Architect."
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0011",
+      "series-title": "Fifteenth Symposium on Usable Privacy and Security (SOUPS 2019)",
+      "first-page": "21",
+      "article-title": "Privacy and security threat models and mitigation strategies of older adults",
+      "author": "Frik",
+      "year": "2019"
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0012",
+      "unstructured": "Guardian, 2023. Energy bills: 13m British homes ‘did not turn on heating when cold last winter’."
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0013",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.cose.2022.102677",
+      "article-title": "Survey on smart homes: vulnerabilities, risks, and countermeasures",
+      "volume": "117",
+      "author": "Hammi",
+      "year": "2022",
+      "journal-title": "Comput. Secur."
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0014",
+      "doi-asserted-by": "crossref",
+      "first-page": "101",
+      "DOI": "10.1016/j.cose.2018.02.020",
+      "article-title": "Detecting semantic social engineering attacks with the weakest link: implementation and empirical evaluation of a human-as-a-security-sensor framework",
+      "volume": "76",
+      "author": "Heartfield",
+      "year": "2018",
+      "journal-title": "Comput. Secur."
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0015",
+      "doi-asserted-by": "crossref",
+      "first-page": "101",
+      "DOI": "10.1016/j.cose.2018.02.020",
+      "article-title": "Detecting semantic social engineering attacks with the weakest link: implementation and empirical evaluation of a human-as-a-security-sensor framework",
+      "volume": "76",
+      "author": "Heartfield",
+      "year": "2018",
+      "journal-title": "Comput. Secur."
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0016",
+      "doi-asserted-by": "crossref",
+      "first-page": "398",
+      "DOI": "10.1016/j.cose.2018.07.011",
+      "article-title": "A taxonomy of cyber-physical threats and impact in the smart home",
+      "volume": "78",
+      "author": "Heartfield",
+      "year": "2018",
+      "journal-title": "Comput. Secur."
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0017",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1007/s00779-023-01774-5",
+      "article-title": "User experiences with simulated cyber-physical attacks on smart home IoT",
+      "author": "Huijts",
+      "year": "2023",
+      "journal-title": "Pers Ubiquit. Comput."
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0018",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1145/3210310",
+      "article-title": "Assisted Shifting of Electricity Use: a Long-Term Study of Managing Residential Heating",
+      "volume": "25",
+      "author": "Jensen",
+      "year": "2018",
+      "journal-title": "ACM Transact. Comput. Hum. Interact."
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0019",
+      "series-title": "Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems. Presented at the CHI ’18: CHI Conference on Human Factors in Computing Systems",
+      "first-page": "1",
+      "article-title": "Designing the Desirable Smart Home: a Study of Household Experiences and Energy Consumption Impacts",
+      "author": "Jensen",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0020",
+      "doi-asserted-by": "crossref",
+      "first-page": "809",
+      "DOI": "10.1007/s00779-021-01591-8",
+      "article-title": "The current state of research on people, culture and cybersecurity",
+      "volume": "25",
+      "author": "Jeong",
+      "year": "2021",
+      "journal-title": "Person. Ubiquit. Comput."
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0021",
+      "doi-asserted-by": "crossref",
+      "first-page": "7",
+      "DOI": "10.1007/s43926-020-00001-4",
+      "article-title": "Role of artificial intelligence in the Internet of Things (IoT) cybersecurity",
+      "volume": "1",
+      "author": "Kuzlu",
+      "year": "2021",
+      "journal-title": "Discov. Internet Thing."
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0022",
+      "series-title": "Cyber-Physical Attacks: A Growing Invisible Threat",
+      "author": "Loukas",
+      "year": "2015"
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0023",
+      "doi-asserted-by": "crossref",
+      "first-page": "8182",
+      "DOI": "10.1109/JIOT.2019.2935189",
+      "article-title": "IoT: Internet of Threats? A survey of practical security vulnerabilities in real IoT devices",
+      "volume": "6",
+      "author": "Meneghello",
+      "year": "2019",
+      "journal-title": "IEEE Internet Thing. J."
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0024",
+      "series-title": "Proceedings of the 2014 ACM International Joint Conference on Pervasive and Ubiquitous Computing. Presented at the UbiComp",
+      "first-page": "105",
+      "article-title": "From today's augmented houses to tomorrow's smart homes: new directions for home automation research",
+      "volume": "14",
+      "author": "Mennicken",
+      "year": "2014"
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0025",
+      "first-page": "22071",
+      "volume": "116",
+      "author": "Murdoch",
+      "year": "2019"
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0026",
+      "series-title": "2017 IEEE International Symposium on Technologies for Homeland Security (Hst)",
+      "first-page": "1",
+      "article-title": "A survey of fault and attack tree modeling and analysis for cyber risk management",
+      "author": "Nagaraju",
+      "year": "2017"
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0027",
+      "doi-asserted-by": "crossref",
+      "first-page": "180",
+      "DOI": "10.1038/s41560-020-0574-0",
+      "article-title": "Social impacts and control in the smart home",
+      "volume": "5",
+      "author": "Nicholls",
+      "year": "2020",
+      "journal-title": "Nat. Energy"
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0028",
+      "doi-asserted-by": "crossref",
+      "first-page": "963",
+      "DOI": "10.1007/s43681-022-00217-w",
+      "article-title": "Explainable AI lacks regulative reasons: why AI and human decision-making are not equally opaque",
+      "volume": "3",
+      "author": "Peters",
+      "year": "2023",
+      "journal-title": "AI Ethic."
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0029",
+      "series-title": "Home: Ethnography and design, Home",
+      "author": "Pink",
+      "year": "2017"
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0030",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.cosrev.2019.100199",
+      "article-title": "A taxonomy and survey of attacks against machine learning",
+      "volume": "34",
+      "author": "Pitropakis",
+      "year": "2019",
+      "journal-title": "Comput. Sci. Rev."
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0031",
+      "series-title": "The 12th International Conference on Advances in Information Technology. Presented at the IAIT2021: The 12th International Conference on Advances in Information Technology",
+      "first-page": "1",
+      "article-title": "Human Factors in Cybersecurity: a Scoping Review",
+      "author": "Rahman",
+      "year": "2021"
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0032",
+      "unstructured": "Roba Abbas, K.M., Pitt, J., Vogel, K.M., Zaferirakopoulos, M., 2023. Artificial Intelligence (AI) in Cybersecurity: a Socio-Technical Research Roadmap. The Alan Turing Insitute."
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0033",
+      "series-title": "2022 IEEE 7th European Symposium on Security and Privacy (EuroS&P). Presented at the 2022 IEEE 7th European Symposium on Security and Privacy (EuroS&P)",
+      "first-page": "392",
+      "article-title": "Difficult for Thee, But Not for Me: measuring the Difficulty and User Experience of Remediating Persistent IoT Malware",
+      "author": "Rodriguez",
+      "year": "2022"
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0034",
+      "series-title": "Eighteenth Symposium on Usable Privacy and Security (SOUPS 2022)",
+      "first-page": "613",
+      "article-title": "Being hacked: understanding victims’ experiences of IoT hacking",
+      "author": "Rostami",
+      "year": "2022"
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0035",
+      "series-title": "Extended Abstracts of the 2021 CHI Conference on Human Factors in Computing Systems. Presented at the CHI ’21: CHI Conference on Human Factors in Computing Systems",
+      "first-page": "1",
+      "article-title": "Participatory threat modelling: exploring paths to reconfigure cybersecurity",
+      "author": "Slupska",
+      "year": "2021"
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0036",
+      "series-title": "Proceedings of the 26th Conference on Pattern Languages of Programs",
+      "first-page": "1",
+      "article-title": "Security begins at home: everyday security behaviour and lessons for cybersecurity research",
+      "author": "Spero",
+      "year": "2019"
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0037",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Still, J.D., 2016. Cybersecurity needs you! interactions 23, 54–58. doi:10.1145/2899383.",
+      "DOI": "10.1145/2899383"
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0038",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Turner, S., Nurse, J.R.C., Li, S., 2021. When Googling it doesn't work: the challenge of finding security advice for smart home devices. pp. 115–126. doi:10.1007/978-3-030-81111-2_10.",
+      "DOI": "10.1007/978-3-030-81111-2_10"
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0039",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1145/3555159",
+      "article-title": "“You just assume it is in there, I guess”: understanding UK families’ application and knowledge of smart home cyber security",
+      "volume": "6",
+      "author": "Turner",
+      "year": "2022",
+      "journal-title": "Proceed. ACM Hum. Comput. Interact."
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0040",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1016/j.ijhcs.2024.103245",
+      "article-title": "In pursuit of comfort: an exploration of smart heating in everyday life",
+      "author": "Vasalou",
+      "year": "2024",
+      "journal-title": "Int. J. Hum. Comput. Stud."
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0041",
+      "series-title": "2015 IEEE International Workshop On Information Forensics and Security (WIFS)",
+      "first-page": "1",
+      "article-title": "Decision tree-based detection of denial of service and command injection attacks on robotic vehicles",
+      "author": "Vuong",
+      "year": "2015"
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0042",
+      "series-title": "2022 IEEE Symposium on Security and Privacy (SP). Presented at the 2022 IEEE Symposium on Security and Privacy (SP)",
+      "first-page": "2344",
+      "article-title": "SoK: a framework for unifying at-risk user research",
+      "author": "Warford",
+      "year": "2022"
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0043",
+      "series-title": "Thirteenth Symposium on Usable Privacy and Security (SOUPS 2017)",
+      "first-page": "65",
+      "article-title": "End user security & privacy concerns with smart homes",
+      "author": "Zeng",
+      "year": "2017"
+    },
+    {
+      "key": "10.1016/j.cose.2024.104112_bib0044",
+      "doi-asserted-by": "crossref",
+      "first-page": "169",
+      "DOI": "10.1016/j.ijhcs.2019.05.005",
+      "article-title": "Moving from a ‘human-as-problem” to a ‘human-as-solution” cybersecurity mindset",
+      "volume": "131",
+      "author": "Zimmermann",
+      "year": "2019",
+      "journal-title": "Int. J. Hum. Comput. Stud."
+    }
+  ],
+  "container-title": [
+    "Computers &amp; Security"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S0167404824004176?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S0167404824004176?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        1,
+        24
+      ]
+    ],
+    "date-time": "2025-01-24T19:57:14Z",
+    "timestamp": 1737748634000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0167404824004176"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2025,
+        1
+      ]
+    ]
+  },
+  "references-count": 43,
+  "alternative-id": [
+    "S0167404824004176"
+  ],
+  "URL": "https://doi.org/10.1016/j.cose.2024.104112",
+  "relation": {},
+  "ISSN": [
+    "0167-4048"
+  ],
+  "issn-type": [
+    {
+      "value": "0167-4048",
+      "type": "print"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2025,
+        1
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+    },
+    {
+      "value": "Doing cybersecurity at home: A human-centred approach for mitigating attacks in AI-enabled home devices",
+      "name": "articletitle",
+      "label": "Article Title"
+    },
+    {
+      "value": "Computers & Security",
+      "name": "journaltitle",
+      "label": "Journal Title"
+    },
+    {
+      "value": "https://doi.org/10.1016/j.cose.2024.104112",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+    },
+    {
+      "value": "© 2024 The Author(s). Published by Elsevier Ltd.",
+      "name": "copyright",
+      "label": "Copyright"
+    }
+  ],
+  "article-number": "104112"
+}

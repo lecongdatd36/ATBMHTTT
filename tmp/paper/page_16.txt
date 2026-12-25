@@ -1,0 +1,131 @@
+perceived multiple indicators related to the attacks but were not 
+necessarily aware of their variety. Instead of acquiring the skill to use the 
+helper tool to disambiguate the type of cyber-attack and course of ac­
+tion, each participant developed their own routine. This involved the 
+examination of a fixed set of indicators across all three types of cyber- 
+attacks and the application of the same action (to reset a Squid pro­
+file), which had been practiced as part of the initial training session with 
+A1 and was also applicable to A2. Further examination of how the helper 
+tool question-checks were used (see Fig. 6) showed that compared to A1 
+where diagnosis was 90% accurate, for A2 and A3 this dropped to 45% 
+and 10% respectively, with most participants incorrectly diagnosing the 
+remaining two attacks as A1.
+These forms of engagement and practices related to the cybersecurity 
+intervention introduced a vicious cycle: participants followed the incorrect 
+pathway within the helper tool without being aware when they misdiagnosed 
+the cyber-attacks for A1. This strengthened the perception that cyber-attacks 
+and their remedial actions were always the same, and reinforced the idea that 
+the best strategy was to rely on a fixed set of indicators to diagnose all attack 
+types. The consequences of this cycle were most vividly exemplified in 
+A3. It introduced Squid users to the idea that attacks could target 
+different components of the smart device ecosystem, and occur at the 
+level of the device manufacturer, notably a frequent type of attack 
+encountered in the consumer context. From the four households who 
+registered an A3, none had taken the correct remedial action and when 
+discussing these results retrospectively with these households they 
+expressed surprise at what had caused it.
+Drawing from our behavioural data, these engagement patterns 
+could be attributed to participants generalising what they learned in 
+their training with A1 to the other cyber-attacks, aligned with previous 
+research indicating that people tend to reapply known cybersecurity 
+strategies to new devices (Bouwmeester et al., 2021; Zeng et al., 2017). 
+Accordingly, participants generalised the same strategy across the three 
+attacks developing a singular, inaccurate mental model of cyber-attacks. 
+In contrast to attacks which do not share the same cause and where 
+transferability of learning could expose users to risk, we suggest that 
+attacks of the same type (as were A1 and A2) that share similar 
+remedial actions, causes and indicators, could provide a promising 
+avenue to develop training that elicits transferable learning. 
+Another explanation, supported by the study’s qualitative findings, was 
+that the helper tool’s final video summary, which contained crucial in­
+formation about the causes of each attack diagnosed and its suitable 
+remedial action, was ineffective. Drawing from the ineffectiveness of the 
+video summary, future helper tools could build up the causal expla­
+nation of the attack whilst the user answers the diagnostic 
+questions.
+In addition to how people cognitively engaged with the helper tool’s 
+design and the design implications raised, the home context had a 
+profound impact on participants’ general level of engagement with most 
+citing demands of everyday home life as key reasons to this. This weak 
+engagement reflects what has previously been observed by other re­
+searchers (Zimmermann and Renaud, 2019). We contend that user 
+assistance in the form of a helper, is vital to protect users particularly 
+against novel attacks, yet as our study shows users’ time to deeply 
+engage can be limited and contingent to what is happening in their home 
+at the time. Moreover, the need to monitor and understand cyber-attacks 
+on AI-enabled devices runs counter to the expectation many have that 
+automation saves time. To address this challenge, designers of these 
+devices could consider how to incorporate helper tools that guide users 
+to troubleshoot their devices and investigate attacks in 
+semi-automated ways to reduce effort, e.g., checking through pages 
+of notification logs, making potential abnormalities more salient. Such 
+interaction design strategies could reduce the time-consuming analysis 
+our intervention required without undermining user understanding.
+Considering the helper tool as a form of ’training’ to recognise at­
+tacks, one might anticipate users accessing it less as they grow more 
+confident in their own abilities. Our study evidences the range of reasons 
+that can disrupt this training, raises implications at the level of cyber­
+security intervention design, and reveals the importance of carefully 
+considering people’s perspectives on how these procedures integrate 
+into their daily routines. As shown in 7.1 the helper tool successfully 
+drew attention to a range of indicators that might have otherwise been 
+overlooked, despite failing to convey the idea that AI cyber-attacks can 
+take different forms that require differentiated actions. To address these 
+caveats, future research could actively engage users in co-designing such 
+interventions whilst grounding them in theories of how people learn.
+7.4. Impactful actions for AI cyber-attacks
+A key challenge reported in previous literature relates to the 
+complicated, or onerous, procedures required to resolve cyber-attacks 
+that constrain user agency (Bouwmeester et al., 2021; Rodriguez 
+et al., 2022). Contrasting with this, the main remedial action in two of 
+the three cyber-attacks within Squid was to reset the profile, restoring 
+the AI model(s) through a single click. Prior research reports that users 
+prioritise addressing the immediate consequences of a cyber-attack over 
+engaging and dealing with the underlying cause(s) (Frik et al., 2019). In 
+line with this, our findings showed that in a third of the cyber-attacks 
+participants undertook the remedial action before engaging with the 
+helper tool, which would have allowed them to assess whether the ac­
+tion was appropriate. This pre-emptive behaviour was likely accentu­
+ated by the frequency of cyber-attacks in the study. The impetus to take 
+action was driven by a need to resolve uncertainty when it was not clear 
+whether a cyber-attack was ongoing, and to alleviate the anxiety this 
+triggered. Since home routines competed with people’s ability to engage 
+with the helper tool, participants also believed the resetting of profiles to 
+be a low-effort action due to it being quick to perform and restore the 
+system.
+Contrasting with this perception, however, resetting the profile came 
+with the imperative of time and effort. It raised the need for participants 
+to retrain the AI model in line with their household’s heating prefer­
+ences, at the risk of introducing ambiguity that made it subsequently 
+more difficult for new attacks to be identified (see 7.2). Whilst simple 
+restorative actions like these (i.e., reset) can offer immediate comfort, 
+they can also be redundant introducing hidden effort on the part of the 
+user. In the context of Squid, a more suitable immediate action for 
+managing ambiguity would have been to put the device in manual mode 
+(thus removing control from the AI), interrupting the potential cyber- 
+attack and affording time to act. Therefore, particularly in scenarios 
+where the causes of cyber-attacks may be challenging to identify, our 
+findings emphasise a consideration for designing “universal actions” 
+that offer users with different technical skills and availability the 
+capability to pause or restore the impacts of cyber-attacks, alongside the 
+need to educate them about the costs/consequences of the different 
+actions available to mitigate cyber-attacks.
+7.5. Limitations and future work
+Conducting cybersecurity research in the wild is challenging given 
+the low incidence of cyber-attacks in everyday life. In this work we 
+addressed this challenge by emulating attacks that could be subse­
+quently mitigated through purposefully designed features embedded in 
+an AI-enabled device. Given this methodological approach, inevitably 
+participants experienced a sense of vigilance and tuned into the cyber- 
+attacks. As described under 6.2.1, whilst in the first week most house­
+holds were looking out for attacks, some reported a decline in attending 
+to the cyber-attacks over the course of the study. Future work that draws 
+on a similar research design may seek to extend the study timespan to 
+foster this habituation and enhance naturalistic behaviours. Further­
+more, to investigate the impact of the multimodal indicators, we took 
+the decision to time the attacks to when participants reported being 
+typically at home. Despite these efforts, as Fig. 7 suggests, there was 
+often a time lag between an attack and participants’ response, owing to 
+A. Vasalou et al.                                                                                                                                                                                                                                
+Computers & Security 148 (2025) 104112 
+16 

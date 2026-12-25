@@ -1,0 +1,139 @@
+initially ignored. In this study, just over half of participants were notified 
+more than once, with 11% requiring 10+ notifications. Users’ slow 
+response resulted in the overall cyber-attack lasting longer than ex­
+pected, highlighting the importance of ensuring that notifications are 
+quickly noticed and acted upon (Rodriguez et al. 2022).
+In addition to the difficulties involved in identifying cyber-attacks, 
+users face several challenges in attempting to remediate the situation, 
+such as the lack of security guidance in device manuals and the generic 
+advice they receive from their Internet Service Provider (ISP). Although 
+this is partially due to data protection regulation restrictions on identi­
+fying specific devices, Bouwmeester et al. (2021) show that even when 
+the ISP has provided users with steps to deal with infected devices, most 
+users failed to complete them (e.g., changing the password on the 
+device/router; disconnecting device; restarting/resetting device and/or 
+resetting the router). Furthermore, there are new forms of persistent 
+threat that cannot simply be resolved through standard approaches such 
+as restarting/resetting devices and require more complex actions from 
+users (Rodriguez et al., 2022). A key challenge thus stems from the 
+overall limited technical tools that can practically support users to 
+perform the remediation (Rodriguez et al., 2022; Zimmermann and 
+Renaud, 2019).
+Against this complex landscape, the available research concerned 
+with designing and understanding how users can remediate their AI- 
+enabled devices has not yet considered how this extends to attacks on 
+the AI component, a gap we address in our research. Given the current 
+lack of AI-specific guidelines, we draw on broader literature concerned 
+with the cybersecurity of connected devices. Past work suggests that 
+users will have a better chance at identifying and recovering from a 
+security breach if: (i) manufacturers support user awareness of major 
+threats and remediation strategies, and (ii) devices provide more in­
+formation about their operations (Turner et al., 2022; Zeng et al., 2017). 
+This can include indicators that can help users identify suspicious 
+behaviour, such as login/settings change logs and alerts (Bouwmeester 
+et al., 2021; Spero and Biddle, 2019), as well as behaviours that may be 
+commonly mistaken as hacks (Rostami et al., 2022). Moreover, it has 
+been suggested that smart devices, more broadly, could offer some form 
+of assisted remediation, such as a knowledge base providing the user 
+with a set of actions and tasks (Bouwmeester et al., 2021; Rostami et al., 
+2022; Turner et al., 2022).
+This body of literature informs the initial conceptual underpinnings 
+of this paper and guides our efforts to design an AI-enabled technology 
+intended to support cybersecurity diagnosis and remediation. Table 1
+summarises this work in the form of key principles.
+2.3. Motivation and research questions
+In summary, this paper is motivated by the relevance of cyber- 
+attacks on AI-enabled devices that are becoming increasingly 
+embedded in the physical realm, particularly in our homes (Loukas, 
+2015), and the onus for the user to resolve them. We respond to the 
+limited research directly engaging with the particular challenges 
+involved in cyber-attacks on AI-enabled devices, where the system 
+behaviour is already often perceived as unpredictable and incompre­
+hensible, even before an attack has occurred. Despite some guidance on 
+how to support users with connected devices, we have identified a 
+research gap around how smart devices with AI should be designed to 
+enable users to successfully understand and address cyber-attacks, for 
+example through specific attack indicators. We argue that shedding light 
+on this issue can inform how we might design future AI-enabled devices 
+to include indicators that are most likely to be perceived (e.g. a light 
+showing a microphone is in use) or how devices could be engineered to 
+include physical safeguards (e.g. a smart camera lens shutter).
+To address this gap, we designed a new cybersecurity intervention 
+around an AI-enabled technology for domestic use – a bespoke smart 
+heating system we called “Squid”. Using Squid as an exemplar of an AI- 
+enabled device we seek to contextualise cybersecurity principles to 
+support users to mitigate integrity attacks performed on the AI compo­
+nent. Thus, following an introduction to Squid, in Section 3, we draw on 
+the principles reported in Table 1 to present the intervention consisting 
+of: (i) indicators (e.g., Explainable AI features, physical device outputs) 
+designed to communicate typical and atypical AI behaviour; (ii) reme­
+diation actions; (iii) an assisted remediation tool designed to scaffold the 
+use of these features to navigate the nuances of cyber-attacks on the AI. 
+Our overarching research aim is to understand if and how this new 
+cybersecurity intervention supports users to identify, diagnose and 
+remediate integrity cyber-attacks on AI in the home context. Taking an 
+exploratory approach, that pays attention to how everyday life factors 
+can interact with new interventions in this context, we ask the following 
+research questions:
+• RQ1: Which types of AI integrity attacks are easiest to spot and what 
+indicators contribute to this?
+• RQ2: How do home users interact with Squid’s features and its 
+assisted remediation tool to mitigate an integrity attack?
+• RQ3: How do home users make sense of cybersecurity in the context 
+of AI?
+3. SQUID: a smart home technology for heating
+Squid is a smart technology we developed that uses AI to regulate 
+heating. It was inspired from previous research by Alan and colleagues 
+(Alan et al., 2016), who used AI to develop a smart thermostat sup­
+porting home users to adjust their heating based on dynamic tariffs, 
+which are increasingly introduced into the context of domestic energy 
+use. Drawing from this research, Squid’s AI is premised on the 
+assumption that people have sensory preferences that inform their ideal 
+room temperature, but also have a preference as to how much they are 
+willing to pay for energy. Thus, Squid’s automation allows for frequently 
+adjusting the temperature settings throughout the day in response to the 
+varying price conditions, removing the need for time-consuming manual 
+interventions.
+For the purposes of this research, Squid was designed to operate in 
+one room regulating the heating of a single radiator. It included three 
+components (see Fig. 1) – two were physical components from the 
+commercially-available Netatmo smart radiator valve kit, and the third, 
+a web app, developed as part of the research:
+Table 1 
+A set of principles for designing new AI-enabled devices to support cybersecurity 
+diagnosis and remediation and key challenges resulting from the AI component 
+of these devices.
+Cybersecurity design principles for smart 
+technology
+Related literature
+Smart device designers should provide 
+guidance about how to identify potential 
+cyber-attacks in their devices, including 
+‘normal’ behaviours that may be 
+commonly mistaken as attacks.
+(Bouwmeester et al., 2021; Huijts 
+et al., 2023; Rostami et al., 2022)
+Smart devices should make explicit the 
+actions they are performing, as part of their 
+normal behaviour, to allow the user to 
+easily monitor these.
+(Turner et al., 2022; Zeng et al., 
+2017)
+Smart device manufacturers should share a 
+set of clear perceivable cyber-attack 
+indicators.
+(Comiter, 2019; Kuzlu et al., 2021)
+Smart devices should incorporate some form 
+of assisted remediation (e.g., helper tool) 
+for common types of attack.
+(Bouwmeester et al., 2021; Rostami 
+et al., 2022; Turner et al., 2022).
+Smart devices should provide clear feedback 
+on any remediation actions to help users 
+determine when an attack has been 
+resolved.
+(Bouwmeester et al., 2021; Rostami 
+et al., 2022)
+A. Vasalou et al.                                                                                                                                                                                                                                
+Computers & Security 148 (2025) 104112 
+3 

@@ -1,0 +1,36 @@
+{
+  "participants": 19,
+  "recorded_responses": 152,
+  "scenarios": 8,
+  "valid_responses_per_question": {
+    "C1": 152,
+    "C2": 152,
+    "C3": 152
+  },
+  "missing_responses_per_question": {
+    "C1": 0,
+    "C2": 0,
+    "C3": 0
+  },
+  "helper_evaluated_scenarios": 0,
+  "helper_not_evaluable_scenarios": 8,
+  "helper_diagnosis_eligible_scenarios": 0,
+  "evidence_supplied": false,
+  "source_data_unchanged": true,
+  "source_checksums": {
+    "khao_sat_goc_an_danh.csv": "f1182a4c214adfc61b990080c58c0d59f417bac46cebffeada1e7e485d827fbb",
+    "ket_qua_cham_diem.csv": "2f2672599dc9862dd9f572f9e825cb4a8381be2e0172efd3d134c4d2814c1fee",
+    "tong_hop_hinh7.csv": "e07fa502f0b5b4f9a135bdaed021dd9ea118f5a2291bcca5f0701c53ef50ad0f",
+    "trang_thai_5_profile.json": "eed877eb7990cd563d28172efdb07d669b29d72ff015f7a2e940df57ec1cc187",
+    "trang_thai_mac_dinh.json": "7d000aeccb5487b6047056596eedd09b09ec5a38acf6c095d33799bbf48b4b3c",
+    "lich_suoi_7_ngay.json": "fad83f57ac0f00e323d8fd5721c0de909955bc12add00b4f70de4b83f284d6df"
+  },
+  "tree_source_sha256": "9a42ce54d36fdc79f5c0de54d7114ed3d64a2d198710b8db20ce1344b91ab3f4",
+  "source_csv_count": 54,
+  "audit_all_pass": true,
+  "figure": "hinh7_khao_sat_nhom.png",
+  "figure_dpi": 300,
+  "study_type": "RECORDED_SCENARIO_SURVEY_NOT_LIVE_SQUID_INTERACTION",
+  "interpretation": "Descriptive only; no post-assistance survey; no causal improvement claim",
+  "no_helper_accuracy_without_denominator": true
+}

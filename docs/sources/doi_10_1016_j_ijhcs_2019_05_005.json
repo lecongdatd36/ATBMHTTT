@@ -1,0 +1,1562 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        5
+      ]
+    ],
+    "date-time": "2026-12-05T09:17:00Z",
+    "timestamp": 1796462220244,
+    "version": "4.11.3"
+  },
+  "reference-count": 166,
+  "publisher": "Elsevier BV",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2019,
+            11,
+            1
+          ]
+        ],
+        "date-time": "2019-11-01T00:00:00Z",
+        "timestamp": 1572566400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2019,
+            11,
+            1
+          ]
+        ],
+        "date-time": "2019-11-01T00:00:00Z",
+        "timestamp": 1572566400000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+    }
+  ],
+  "funder": [
+    {
+      "DOI": "10.13039/501100002347",
+      "name": "Bundesministerium für Bildung und Forschung",
+      "doi-asserted-by": "publisher",
+      "id": [
+        {
+          "id": "10.13039/501100002347",
+          "id-type": "DOI",
+          "asserted-by": "publisher"
+        }
+      ]
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [
+    "International Journal of Human-Computer Studies"
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2019,
+        11
+      ]
+    ]
+  },
+  "DOI": "10.1016/j.ijhcs.2019.05.005",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2019,
+        5,
+        16
+      ]
+    ],
+    "date-time": "2019-05-16T12:10:16Z",
+    "timestamp": 1558008616000
+  },
+  "page": "169-187",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 157,
+  "special_numbering": "C",
+  "title": [
+    "Moving from a ‘human-as-problem” to a ‘human-as-solution” cybersecurity mindset"
+  ],
+  "prefix": "10.1016",
+  "volume": "131",
+  "author": [
+    {
+      "given": "Verena",
+      "family": "Zimmermann",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-7187-6531",
+      "authenticated-orcid": false,
+      "given": "Karen",
+      "family": "Renaud",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "78",
+  "reference": [
+    {
+      "issue": "12",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0001",
+      "doi-asserted-by": "crossref",
+      "first-page": "40",
+      "DOI": "10.1145/322796.322806",
+      "article-title": "Users are not the enemy",
+      "volume": "42",
+      "author": "Adams",
+      "year": "1999",
+      "journal-title": "Commun. ACM"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0002",
+      "first-page": "1",
+      "article-title": "IBM X-Force Threat Intelligence Index 2017 The Year of the Mega Breach",
+      "volume": "March",
+      "author": "Alvarez",
+      "year": "2017",
+      "journal-title": "IBM Secur."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0003",
+      "series-title": "Root Cause Analysis: Simplified Tools and Techniques",
+      "author": "Andersen",
+      "year": "2006"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0004",
+      "series-title": "26th USENIX Security Symposium (USENIX Security 17)",
+      "first-page": "1092",
+      "article-title": "Understanding the Mirai botnet",
+      "author": "Antonakakis",
+      "year": "2017"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0005",
+      "series-title": "Cyber Wars",
+      "author": "Arthur",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0006",
+      "series-title": "Australia’s Cyber Security Strategy",
+      "author": "Australian Government",
+      "year": "2016"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0007",
+      "series-title": "Analysing Policy",
+      "author": "Bacchi",
+      "year": "2009"
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0008",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.4236/ojps.2012.21001",
+      "article-title": "Why study problematizations? Making politics visible",
+      "volume": "2",
+      "author": "Bacchi",
+      "year": "2012",
+      "journal-title": "Open J. Polit. Sci."
+    },
+    {
+      "issue": "10",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0009",
+      "first-page": "531",
+      "article-title": "The veterans affairs root cause analysis system in action",
+      "volume": "28",
+      "author": "Bagian",
+      "year": "2002",
+      "journal-title": "Joint Comm. J. Qual.Improv."
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0010",
+      "doi-asserted-by": "crossref",
+      "first-page": "19",
+      "DOI": "10.1109/MSP.2004.71",
+      "article-title": "In search of usable security: five lessons from the field",
+      "volume": "2",
+      "author": "Balfanz",
+      "year": "2004",
+      "journal-title": "IEEE Secur. Priv."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0011",
+      "doi-asserted-by": "crossref",
+      "first-page": "145",
+      "DOI": "10.1016/j.cose.2017.04.009",
+      "article-title": "Prevention is better than cure! Designing information security awareness programs to overcome users’ non-compliance with information security policies in banks",
+      "volume": "68",
+      "author": "Bauer",
+      "year": "2017",
+      "journal-title": "Comput. Secur."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0012",
+      "series-title": "Homicide Rate Hits 10-year High",
+      "author": "BBC",
+      "year": "2005"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0013",
+      "series-title": "TalkTalk Fined £400,000 for Theft of Customer Details",
+      "author": "BBC",
+      "year": "2016"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0014",
+      "series-title": "The Naked Pilot",
+      "author": "Beaty",
+      "year": "2010"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0015",
+      "doi-asserted-by": "crossref",
+      "first-page": "127",
+      "DOI": "10.2307/1229459",
+      "article-title": "A theory of path dependence in corporate ownership and governance",
+      "volume": "52",
+      "author": "Bebchuk",
+      "year": "1999",
+      "journal-title": "Stan. L. Rev."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0016",
+      "series-title": "Root Cause Analyses of Nunn-McCurdy Breaches, Volume 1",
+      "author": "Blickstein",
+      "year": "2011"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0017",
+      "series-title": "How The Hackers Broke Into Sony And Why It Could Happen To Any Company",
+      "author": "Bort",
+      "year": "2014"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0018",
+      "series-title": "Interview with R.P. Droit and T. Ferenczi. In Acts of Resistance: Against the New Myths of Our Time",
+      "article-title": "The left hand and the right hand of the state",
+      "author": "Bourdieu",
+      "year": "1998"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0019",
+      "series-title": "Revealed: Marriott’s 500 Million Hack Came After A String Of Security Breaches",
+      "author": "Brewster",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0020",
+      "series-title": "Sony Hacked Yet Again, Plaintext Passwords, e-mails, DOB Posted",
+      "author": "Bright",
+      "year": "2011"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0021",
+      "series-title": "Proceedings of the 2001 workshop on New security paradigms",
+      "first-page": "41",
+      "article-title": "Safe and sound: a safety-critical approach to security",
+      "author": "Brostoff",
+      "year": "2001"
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0022",
+      "doi-asserted-by": "crossref",
+      "first-page": "523",
+      "DOI": "10.2307/25750690",
+      "article-title": "Information security policy compliance: an empirical study of rationality-based beliefs and information security awareness",
+      "volume": "34",
+      "author": "Bulgurcu",
+      "year": "2010",
+      "journal-title": "MIS Quart."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0023",
+      "series-title": "Woman Who Helped Dramatically Reduce Youth Murders in Scotland Urges London to Treat Violence as a ‘disease’",
+      "author": "Bulman",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0024",
+      "series-title": "A Phenomenological Study of Information Security Incidents Experienced by Information Security Professionals Providing Corporate Information Security Incident Management",
+      "author": "Burkhead",
+      "year": "2014"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0025",
+      "series-title": "OPM Breach Diverges into Finger-Pointing and Dispute Over Initial Detection",
+      "author": "Carman",
+      "year": "2015"
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0026",
+      "doi-asserted-by": "crossref",
+      "first-page": "51",
+      "DOI": "10.1136/qhc.11.1.51",
+      "article-title": "Leading organisational learning in health care",
+      "volume": "11",
+      "author": "Carroll",
+      "year": "2002",
+      "journal-title": "BMJ Qual. Saf."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0027",
+      "series-title": "Strengthening Digital Society Against Cyber Shocks — Key Findings From The Global State of Information Security Survey 2018",
+      "author": "Castelli",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0028",
+      "series-title": "Why Your Employees Are your Biggest Cybersecurity Risk (And What to do About It)",
+      "author": "CeBit Australia",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0029",
+      "series-title": "2018 Security Report - Welcome to the Future of Cyber Security",
+      "author": "Check Point Software Technologies Ltd",
+      "year": "2018"
+    },
+    {
+      "issue": "2-3",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0030",
+      "doi-asserted-by": "crossref",
+      "first-page": "401",
+      "DOI": "10.1007/s10623-015-0071-9",
+      "article-title": "Quantifying the security advantage of password expiration policies",
+      "volume": "77",
+      "author": "Chiasson",
+      "year": "2015",
+      "journal-title": "Des. Codes Cryptogr."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0031",
+      "series-title": "Data on 26.5M Veterans Stolen from VA Staffer’s Home",
+      "author": "CIO Staff",
+      "year": "2006"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0032",
+      "series-title": "VA Official Resigns Due to Data Theft",
+      "author": "CIO Staff",
+      "year": "2006"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0033",
+      "series-title": "Cisco 2018 Annual Cybersecurity Report",
+      "author": "Cisco",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0034",
+      "series-title": "Cofense PhishMe - Employee Conditioning for Resiliency Against Phishing",
+      "author": "Cofense",
+      "year": "2019"
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0035",
+      "first-page": "57",
+      "article-title": "Cognitive Active Cyber Defense: Finding Value through Hacking Human Nature",
+      "volume": "5",
+      "author": "Cooper",
+      "year": "2017",
+      "journal-title": "J. Law Cyber Warfare"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0036",
+      "series-title": "Human Error is to Blame for Most Breaches",
+      "author": "Daugherty",
+      "year": "2016"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0037",
+      "series-title": "Interview: Raphael Gray a.k.a. Curador",
+      "author": "Davis",
+      "year": "2001"
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0038",
+      "doi-asserted-by": "crossref",
+      "first-page": "177",
+      "DOI": "10.1007/s10111-008-0110-7",
+      "article-title": "Just culture: who gets to draw the line?",
+      "volume": "11",
+      "author": "Dekker",
+      "year": "2009",
+      "journal-title": "Cognit. Technol. Work"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0039",
+      "series-title": "Just Culture: Balancing Safety and Accountability",
+      "author": "Dekker",
+      "year": "2012"
+    },
+    {
+      "issue": "8",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0040",
+      "first-page": "32",
+      "article-title": "Employees: a problem to control or solution to harness",
+      "volume": "58",
+      "author": "Dekker",
+      "year": "2014",
+      "journal-title": "Profession. Saf."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0041",
+      "series-title": "Safety Differently: Human Factors for a New Era",
+      "author": "Dekker",
+      "year": "2014"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0042",
+      "series-title": "The Field Guide to Understanding ‘Human Error’",
+      "author": "Dekker",
+      "year": "2014"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0043",
+      "series-title": "Why do Things go Right?",
+      "author": "Dekker",
+      "year": "2018"
+    },
+    {
+      "issue": "6",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0044",
+      "doi-asserted-by": "crossref",
+      "first-page": "939",
+      "DOI": "10.1016/j.ssci.2011.01.008",
+      "article-title": "The complexity of failure: Implications of complexity theory for safety investigations",
+      "volume": "49",
+      "author": "Dekker",
+      "year": "2011",
+      "journal-title": "Saf. Sci."
+    },
+    {
+      "issue": "4",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0045",
+      "doi-asserted-by": "crossref",
+      "first-page": "240",
+      "DOI": "10.1007/s101110200022",
+      "article-title": "MABA-MABA or abracadabra? Progress on human–automation co-ordination",
+      "volume": "4",
+      "author": "Dekker",
+      "year": "2002",
+      "journal-title": "Cognit. Technol. Work"
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0046",
+      "doi-asserted-by": "crossref",
+      "first-page": "288",
+      "DOI": "10.1007/BF03396859",
+      "article-title": "Breaking new paths: theory and method in path dependence research",
+      "volume": "65",
+      "author": "Dobusch",
+      "year": "2013",
+      "journal-title": "Schmalenbach Bus. Rev."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0047",
+      "series-title": "Amy Pascal Says She Was ‘Fired,’ Talks Leaked Sony Emails and Angelina Jolie",
+      "author": "Donnelly",
+      "year": "2015"
+    },
+    {
+      "issue": "suppl 2",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0048",
+      "first-page": "ii3",
+      "article-title": "Learning from failure in health care: frequent opportunities, pervasive barriers",
+      "volume": "13",
+      "author": "Edmondson",
+      "year": "2004",
+      "journal-title": "BMJ Qual. Saf."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0049",
+      "series-title": "Fraudsters are Becoming More Sophisticated in the Ways They Con You Out of Your Precious Savings",
+      "author": "Fae",
+      "year": "2018"
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0050",
+      "doi-asserted-by": "crossref",
+      "first-page": "1611",
+      "DOI": "10.1257/aer.96.5.1611",
+      "article-title": "The hidden costs of control",
+      "volume": "96",
+      "author": "Falk",
+      "year": "2006",
+      "journal-title": "Am. Econ. Rev."
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0051",
+      "doi-asserted-by": "crossref",
+      "first-page": "60",
+      "DOI": "10.1080/15363750903181922",
+      "article-title": "Mission statement analysis of CCCU member institutions",
+      "volume": "9",
+      "author": "Firmin",
+      "year": "2009",
+      "journal-title": "Christ. High. Educ."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0052",
+      "series-title": "Technical Report",
+      "article-title": "Human Engineering for an Effective Air-Navigation and Traffic-Control System, and Appendixes 1 thru 3",
+      "author": "Fitts",
+      "year": "1951"
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0053",
+      "doi-asserted-by": "crossref",
+      "first-page": "1235",
+      "DOI": "10.1007/s10961-015-9419-6",
+      "article-title": "Inside the university technology transfer office: mission statement analysis",
+      "volume": "41",
+      "author": "Fitzgerald",
+      "year": "2016",
+      "journal-title": "J. Technol. Transfer"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0054",
+      "series-title": "Marriott Breach: Starwood Hacker gains Access to 500 Million Customer Records",
+      "author": "Forbes",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0055",
+      "series-title": "The Foucault effect: Studies in Governmentality",
+      "first-page": "73",
+      "article-title": "Questions of method",
+      "author": "Foucault",
+      "year": "1991"
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0056",
+      "doi-asserted-by": "crossref",
+      "first-page": "807",
+      "DOI": "10.1111/j.1365-2389.2009.01177.x",
+      "article-title": "Soil biodiversity monitoring in Europe: ongoing activities and challenges",
+      "volume": "60",
+      "author": "Gardi",
+      "year": "2009",
+      "journal-title": "Eur. J. Soil Sci."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0057",
+      "series-title": "Gophish - Open-Source Phishing Framework",
+      "author": "Gophish",
+      "year": "2017"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0058",
+      "series-title": "Technical Report",
+      "article-title": "Digital Identity Guidelines: Authentication and Lifecycle Management",
+      "author": "Grassi",
+      "year": "2017"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0059",
+      "series-title": "Captain Zap",
+      "author": "Hack Story",
+      "year": "2011"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0060",
+      "series-title": "Testimony of a Professional Hacker How Hackers Fool Your Employees",
+      "author": "Hacking News",
+      "year": "2015"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0061",
+      "series-title": "Verdraaide Organisaties",
+      "author": "Hart",
+      "year": "2013"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0062",
+      "series-title": "Microsoft Security Intelligence Report - Volume 23",
+      "author": "Hatekar",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0063",
+      "series-title": "Industrial Accident Prevention. A Scientific Approach.",
+      "author": "Heinrich",
+      "year": "1959"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0064",
+      "series-title": "Proceedings of the 2009 Workshop on New Security Paradigms Workshop",
+      "first-page": "133",
+      "article-title": "So long, and no thanks for the externalities: the rational rejection of security advice by users",
+      "author": "Herley",
+      "year": "2009"
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0065",
+      "doi-asserted-by": "crossref",
+      "first-page": "28",
+      "DOI": "10.1109/MSP.2011.150",
+      "article-title": "A research agenda acknowledging the persistence of passwords",
+      "volume": "10",
+      "author": "Herley",
+      "year": "2012",
+      "journal-title": "IEEE Secur. Priv."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0066",
+      "series-title": "National Cyber Security Strategy 2016-2021",
+      "author": "HM Government",
+      "year": "2016"
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0067",
+      "doi-asserted-by": "crossref",
+      "first-page": "221",
+      "DOI": "10.1016/j.ssci.2007.06.028",
+      "article-title": "Risk + Barriers = Safety?",
+      "volume": "46",
+      "author": "Hollnagel",
+      "year": "2008",
+      "journal-title": "Saf. Sci."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0068",
+      "series-title": "RAG — The Resilience Analysis Grid",
+      "author": "Hollnagel",
+      "year": "2011"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0069",
+      "series-title": "Safety-I and Safety-II: The Past and Future of Safety Management",
+      "author": "Hollnagel",
+      "year": "2014"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0070",
+      "series-title": "Resilience Engineering: Concepts and Precepts",
+      "author": "Hollnagel",
+      "year": "2006"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0071",
+      "series-title": "The Exceptionalist’s Approach to Private Sector Cybersecurity: A Marque and Reprisal Model",
+      "author": "Hopkins",
+      "year": "2011"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0072",
+      "series-title": "Equifax’s Chief Information Officer and Chief Security Officer are out",
+      "author": "Horowitz",
+      "year": "2017"
+    },
+    {
+      "issue": "suppl 1",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0073",
+      "doi-asserted-by": "crossref",
+      "first-page": "i7",
+      "DOI": "10.1136/qhc.12.suppl_1.i7",
+      "article-title": "Applying the Lessons of High Risk Industries to Health Care",
+      "volume": "12",
+      "author": "Hudson",
+      "year": "2003",
+      "journal-title": "BMJ Qual. Saf."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0074",
+      "series-title": "Alert (IR-ALERT-H-16-056-01):Cyber-Attack Against Ukrainian Critical Infrastructure",
+      "author": "ICS-CERT",
+      "year": "2016"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0075",
+      "unstructured": "Infosec Institute, Top 7 Security Threats for Employees. https://resources.infosecinstitute.com/category/enterprise/securityawareness/employee-security-threats/(Accessed 5 January 2019)(nd)."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0075",
+      "series-title": "Uber Hid 2016 Breach, Paying Hackers to Delete Stolen Data",
+      "author": "Isaac",
+      "year": "2017"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0076",
+      "series-title": "Cyber Security Professionals Blame Ceos for Data Breaches",
+      "author": "Ismail",
+      "year": "2017"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0077",
+      "series-title": "Pointing the Finger of Blame Over a Data Breach",
+      "author": "Keane",
+      "year": "2015"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0079",
+      "series-title": "International Conference on Financial Cryptography and Data Security",
+      "first-page": "70",
+      "article-title": "‘Comply or Die’ is dead: Long live security-aware principal agents",
+      "author": "Kirlappos",
+      "year": "2013"
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0080",
+      "doi-asserted-by": "crossref",
+      "first-page": "143",
+      "DOI": "10.1016/j.apergo.2006.03.010",
+      "article-title": "Human errors and violations in computer and information security: the viewpoint of network administrators and security specialists",
+      "volume": "38",
+      "author": "Kraemer",
+      "year": "2007",
+      "journal-title": "Applied Ergonomics"
+    },
+    {
+      "issue": "8",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0081",
+      "doi-asserted-by": "crossref",
+      "first-page": "840",
+      "DOI": "10.1016/j.cose.2010.08.001",
+      "article-title": "Cyber security for home users: a new way of protection through awareness enforcement",
+      "volume": "29",
+      "author": "Kritzinger",
+      "year": "2010",
+      "journal-title": "Comput. Secur."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0081",
+      "series-title": "Global Fraud & Risk Report, Forging New Paths in Times of Uncertainty",
+      "author": "Kroll.com",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0083",
+      "series-title": "20th ACM conference on Computer-Supported Cooperative Work and Social Computing (CSCW ’17)",
+      "article-title": "How software developers mitigate collaboration friction with chatbots",
+      "author": "Lebeuf",
+      "year": "2017"
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0084",
+      "doi-asserted-by": "crossref",
+      "first-page": "432",
+      "DOI": "10.1136/jech.2009.095018",
+      "article-title": "The social patterning of deaths due to assault in Scotland, 1980–2005: Population-based study",
+      "volume": "64",
+      "author": "Leyland",
+      "year": "2010",
+      "journal-title": "J. Epidemiol. Commun. Health"
+    },
+    {
+      "issue": "3-4",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0085",
+      "doi-asserted-by": "crossref",
+      "first-page": "215",
+      "DOI": "10.1016/j.cose.2008.11.003",
+      "article-title": "How significant is human error as a cause of privacy breaches? An empirical study and a framework for error management",
+      "volume": "28",
+      "author": "Liginlal",
+      "year": "2009",
+      "journal-title": "Comput. Secur."
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0086",
+      "doi-asserted-by": "crossref",
+      "first-page": "19",
+      "DOI": "10.1109/MAHC.2015.27",
+      "article-title": "The birth and death of the orange book",
+      "volume": "37",
+      "author": "Lipner",
+      "year": "2015",
+      "journal-title": "IEEE Ann. Hist. Comput."
+    },
+    {
+      "issue": "1-2",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0087",
+      "doi-asserted-by": "crossref",
+      "first-page": "3",
+      "DOI": "10.1504/IJCIS.2013.051608",
+      "article-title": "Nineteen national cyber security strategies",
+      "volume": "9",
+      "author": "Luiijf",
+      "year": "2013",
+      "journal-title": "Int. J. Crit. Infrastruct."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0087",
+      "series-title": "43 Million Passwords Hacked in Last.fm Breach",
+      "author": "Mannes",
+      "year": "2016"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0089",
+      "series-title": "Turn the Ship Around! A True Story of Turning Followers into Leaders",
+      "author": "Marquet",
+      "year": "2013"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0089",
+      "series-title": "LulzSec’s Sony Hack Really Was as Simple as It Claimed",
+      "author": "Martin",
+      "year": "2011"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0090",
+      "series-title": "Patch Fixes Wont Stop Massive Data Breaches. What Will?",
+      "author": "McAlpine",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0092",
+      "series-title": "Information Security and Employee Behaviour: How to Reduce Risk through Employee Education, Training and Awareness",
+      "author": "McIlwraith",
+      "year": "2016"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0093",
+      "series-title": "The Art of Deception: Controlling the Human Element of Security",
+      "author": "Mitnick",
+      "year": "2011"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0093",
+      "series-title": "MITRE True Story Series",
+      "author": "MITRE Corporation",
+      "year": "2009"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0094",
+      "series-title": "Cybersecurity Framework",
+      "author": "National Institute of Standards and Technology",
+      "year": "2014"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0096",
+      "series-title": "Minding the Gaps: Creating Resilience in Health Care",
+      "author": "Nemeth",
+      "year": "2008"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0096",
+      "series-title": "New Zealands Cyber Security Strategy",
+      "author": "New Zealand Department of the Prime Minister and Cabinet",
+      "year": "2016"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0097",
+      "series-title": "National Cyber Policy Office Proactive Release",
+      "author": "New Zealand Department of the Prime Minister and Cabinet",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0098",
+      "series-title": "From Murder Capital of Europe to Role Model for London",
+      "author": "O’Hare",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0100",
+      "series-title": "Submitted to PSAM10, International Probabilistic Safety Assessment and Management Conference",
+      "first-page": "7",
+      "article-title": "Development of early warning indicators based on resilience engineering",
+      "author": "Øien",
+      "year": "2010"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0100",
+      "series-title": "Hacker Gary McKinnon",
+      "author": "Out-Law.com",
+      "year": "2006"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0101",
+      "series-title": "Cyberthreat Report: Reconnaissance 2.0",
+      "author": "Palo Alto Networks Inc.",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0103",
+      "series-title": "International Conference on Forensics in Telecommunications, Information, and Multimedia",
+      "first-page": "160",
+      "article-title": "Cyber forensics ontology for cyber criminal investigation",
+      "author": "Park",
+      "year": "2009"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0104",
+      "doi-asserted-by": "crossref",
+      "first-page": "115",
+      "DOI": "10.1016/j.foreco.2018.03.052",
+      "article-title": "Understanding hurricane resistance and resilience in tropical dry forest trees: A functional traits approach",
+      "volume": "426",
+      "author": "Paz",
+      "year": "2018",
+      "journal-title": "Forest Ecol. Manag."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0105",
+      "series-title": "Information Security Policies, Procedures, and Standards: Guidelines for Effective Information Security Management",
+      "author": "Peltier",
+      "year": "2016"
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0106",
+      "doi-asserted-by": "crossref",
+      "first-page": "17",
+      "DOI": "10.1007/BF02701322",
+      "article-title": "Normal accident at three mile island",
+      "volume": "18",
+      "author": "Perrow",
+      "year": "1981",
+      "journal-title": "Society"
+    },
+    {
+      "issue": "4",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0107",
+      "doi-asserted-by": "crossref",
+      "first-page": "489",
+      "DOI": "10.1515/jhsem-2014-0035",
+      "article-title": "From weakest link to security hero: Transforming staff security behavior",
+      "volume": "11",
+      "author": "Pfleeger",
+      "year": "2014",
+      "journal-title": "J. Homel. Secur. Emerg.Manag."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0108",
+      "first-page": "1",
+      "article-title": "Information security and people: a conundrum for compliance",
+      "volume": "21",
+      "author": "Pham",
+      "year": "2017",
+      "journal-title": "Austr. J. Inf. Syst."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0108",
+      "series-title": "2017 Cost of Data Breach Study: Global Overview",
+      "author": "Ponemon Institute",
+      "year": "2017"
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0110",
+      "doi-asserted-by": "crossref",
+      "first-page": "551",
+      "DOI": "10.1016/j.im.2014.03.009",
+      "article-title": "Bridging the divide: a qualitative comparison of information security thought patterns between information security professionals and ordinary organizational insiders",
+      "volume": "51",
+      "author": "Posey",
+      "year": "2014",
+      "journal-title": "Inf. Manag."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0110",
+      "series-title": "Record 13-Year Sentence for Hacker Max Vision",
+      "author": "Poulsen",
+      "year": "2010"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0111",
+      "series-title": "National Cyber Security Strategy",
+      "author": "Public Safety Canada",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0112",
+      "series-title": "Report: Negligent Employees are No. 1 Cause of Cybersecurity Breaches at SMBs",
+      "author": "Rayome",
+      "year": "2017"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0113",
+      "series-title": "Human Behaviour: How to Prevent Employee Actions Compromising Your Cyber Security",
+      "author": "Redscan",
+      "year": "2017"
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0115",
+      "doi-asserted-by": "crossref",
+      "first-page": "94",
+      "DOI": "10.1108/CGIJ-01-2014-0001",
+      "article-title": "Clinical and Information Governance Proposes; Human Fallibility Disposes",
+      "volume": "19",
+      "author": "Renaud",
+      "year": "2014",
+      "journal-title": "Clin. Govern."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0116",
+      "first-page": "76",
+      "article-title": "Contemplating human-centred security & privacy research: Suggesting future directions",
+      "volume": "34",
+      "author": "Renaud",
+      "year": "2017",
+      "journal-title": "J. Inf. Secur. Appl."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0117",
+      "series-title": "International Symposium on Privacy Enhancing Technologies Symposium",
+      "first-page": "244",
+      "article-title": "Why doesn’t Jane protect her privacy?",
+      "author": "Renaud",
+      "year": "2014"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0118",
+      "first-page": "1",
+      "article-title": "Nudging folks towards stronger password choices: providing certainty is the key",
+      "author": "Renaud",
+      "year": "2018",
+      "journal-title": "Behav. Pub. Policy"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0118",
+      "series-title": "Austria’s FACC, Hit by Cyber Fraud, Fires CEO",
+      "author": "Reuters",
+      "year": "2016"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0119",
+      "series-title": "British Airways IT Outage Caused by Contractor Who Switched off Power",
+      "author": "Reuters",
+      "year": "2017"
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0121",
+      "doi-asserted-by": "crossref",
+      "first-page": "111",
+      "DOI": "10.1177/108602668900300202",
+      "article-title": "New challenges in organizational research: high reliability organizations",
+      "volume": "3",
+      "author": "Roberts",
+      "year": "1989",
+      "journal-title": "Ind. Crisis Quart."
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0122",
+      "doi-asserted-by": "crossref",
+      "first-page": "160",
+      "DOI": "10.1287/orsc.1.2.160",
+      "article-title": "Some characteristics of one type of high reliability organization",
+      "volume": "1",
+      "author": "Roberts",
+      "year": "1990",
+      "journal-title": "Organ. Sci."
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0123",
+      "first-page": "97",
+      "article-title": "The self-designing high-reliability organization: aircraft carrier flight operations at sea",
+      "volume": "51",
+      "author": "Rochlin",
+      "year": "1998",
+      "journal-title": "Naval War College Rev."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0123",
+      "series-title": "Cyber Security Report: Hacking Attacks on UK Businesses cost Investors 42bn",
+      "author": "Rodionova",
+      "year": "2017"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0125",
+      "series-title": "Proceedings of the 2016 CHI Conference on Human Factors in Computing Systems",
+      "first-page": "4298",
+      "article-title": "We’re on the same page: a usability study of secure email using pairs of novice users",
+      "author": "Ruoti",
+      "year": "2016"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0126",
+      "series-title": "Proceedings of the Ninth Symposium on Usable Privacy and Security",
+      "first-page": "5",
+      "article-title": "Confused Johnny: when automatic encryption leads to confusion and mistakes",
+      "author": "Ruoti",
+      "year": "2013"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0126",
+      "series-title": "Equifax CEO Richard Smith has ‘Retired’ Following Huge Data Breach",
+      "author": "Russell",
+      "year": "2017"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0128",
+      "series-title": "Handbook of Human Factors and Ergonomics",
+      "first-page": "1926",
+      "article-title": "Automation Surprises",
+      "volume": "2",
+      "author": "Sarter",
+      "year": "1997"
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0129",
+      "doi-asserted-by": "crossref",
+      "first-page": "122",
+      "DOI": "10.1023/A:1011902718709",
+      "article-title": "Transforming the weakest linka human/computer interaction approach to usable and effective security",
+      "volume": "19",
+      "author": "Sasse",
+      "year": "2001",
+      "journal-title": "BT Technol. J."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0130",
+      "series-title": "Near Miss Reporting as a Safety Tool",
+      "author": "Van der Schaaf",
+      "year": "2013"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0130",
+      "series-title": "LinkedIn’s Disturbing Breach notice",
+      "author": "Schuman",
+      "year": "2016"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0131",
+      "series-title": "PassSec+ Version 2.1",
+      "author": "SECUSO",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0132",
+      "series-title": "TORPEDO Version 1.0.9",
+      "author": "SECUSO",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0133",
+      "series-title": "Should We Treat Crime as Something to be Cured Rather Than Punished?",
+      "author": "Shackle",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0134",
+      "series-title": "Pointing the Digital Finger: Who’s Really to Blame for Security Breaches?",
+      "author": "Shinder",
+      "year": "2016"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0135",
+      "series-title": "Cyberspace Extortion: North Korea Versus the United States",
+      "author": "Siboni",
+      "year": "2014"
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0137",
+      "doi-asserted-by": "crossref",
+      "first-page": "217",
+      "DOI": "10.1016/j.im.2013.08.006",
+      "article-title": "Employees adherence to information security policies: An exploratory field study",
+      "volume": "51",
+      "author": "Siponen",
+      "year": "2014",
+      "journal-title": "Information & Management"
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0138",
+      "doi-asserted-by": "crossref",
+      "first-page": "64",
+      "DOI": "10.1109/MC.2010.35",
+      "article-title": "Compliance with information security policies: an empirical investigation",
+      "volume": "43",
+      "author": "Siponen",
+      "year": "2010",
+      "journal-title": "Computer"
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0139",
+      "doi-asserted-by": "crossref",
+      "first-page": "31",
+      "DOI": "10.1108/09685220010371394",
+      "article-title": "A conceptual foundation for organizational information security awareness",
+      "volume": "8",
+      "author": "Siponen",
+      "year": "2000",
+      "journal-title": "Inf. Manag. Comput. Secur."
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0140",
+      "doi-asserted-by": "crossref",
+      "first-page": "22",
+      "DOI": "10.1080/09627250408553240",
+      "article-title": "Cyber criminals on trial",
+      "volume": "58",
+      "author": "Smith",
+      "year": "2004",
+      "journal-title": "Crim. Just. Matters"
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0141",
+      "doi-asserted-by": "crossref",
+      "first-page": "75",
+      "DOI": "10.1109/MSECP.2003.1203228",
+      "article-title": "Humans in the loop: Human-computer interaction and security",
+      "volume": "99",
+      "author": "Smith",
+      "year": "2003",
+      "journal-title": "IEEE Secur. Priv."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0141",
+      "series-title": "Enforcement of Compliance with Network Security Policies",
+      "author": "Sobel",
+      "year": "2007"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0142",
+      "series-title": "60 Must-Know Cybersecurity Statistics for 2018",
+      "author": "Sobers",
+      "year": "2018"
+    },
+    {
+      "issue": "11",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0144",
+      "doi-asserted-by": "crossref",
+      "first-page": "1005",
+      "DOI": "10.1177/001872678603901104",
+      "article-title": "Perceived control by employees: a meta-analysis of studies concerning autonomy and participation at work",
+      "volume": "39",
+      "author": "Spector",
+      "year": "1986",
+      "journal-title": "Hum. Relat."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0144",
+      "series-title": "Yahoo’s Head Lawyer is Taking the Fall for its Hacking, While CEO Marissa Mayer is Getting her Pay Docked",
+      "author": "Swisher",
+      "year": "2017"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0145",
+      "series-title": "Internet Security Threat Report - Volume 23",
+      "author": "Symantec Corporation",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0146",
+      "series-title": "As Knife Crime Rises in England, Police Look to Glasgow",
+      "author": "The Economist",
+      "year": "2018"
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0148",
+      "doi-asserted-by": "crossref",
+      "first-page": "39",
+      "DOI": "10.1108/09685221211219191",
+      "article-title": "Combating information security apathy by encouraging prosocial organisational behaviour",
+      "volume": "20",
+      "author": "Thomson",
+      "year": "2012",
+      "journal-title": "Inf. Manag. Comput. Secur."
+    },
+    {
+      "issue": "4",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0149",
+      "first-page": "90",
+      "article-title": "How to avoid catastrophe",
+      "volume": "89",
+      "author": "Tinsley",
+      "year": "2011",
+      "journal-title": "Harvard Bus. Rev."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0149",
+      "series-title": "The Five Eyes The Intelligence Alliance of the Anglosphere",
+      "author": "Tossini",
+      "year": "2017"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0151",
+      "series-title": "Proceedings of the CHI Conference on Human Factors in Computing Systems",
+      "first-page": "3775",
+      "article-title": "Design and evaluation of a data-driven password meter",
+      "author": "Ur",
+      "year": "2017"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0151",
+      "series-title": "National Cyber Strategy of the United States of America",
+      "author": "US Government",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0152",
+      "series-title": "In The United States District Court For The Eastern District Of Virginia Alexandria Division. Criminal Case 1:16-cr-042",
+      "author": "USA",
+      "year": "2016"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0154",
+      "series-title": "46th Hawaii International Conference on System Sciences (HICSS)",
+      "first-page": "2988",
+      "article-title": "Enhancing password security through interactive fear appeals: a web-based field experiment",
+      "author": "Vance",
+      "year": "2013"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0154",
+      "series-title": "The Great Cyberheist",
+      "author": "Verini",
+      "year": "2010"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0156",
+      "series-title": "Proceedings of the 2007 Workshop on New Security Paradigms",
+      "first-page": "75",
+      "article-title": "Position: the user is the enemy",
+      "author": "Vidyaraman",
+      "year": "2008"
+    },
+    {
+      "issue": "14",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0157",
+      "doi-asserted-by": "crossref",
+      "first-page": "1401",
+      "DOI": "10.1056/NEJMsb0903885",
+      "article-title": "Balancing “no blame” with accountability in patient safety",
+      "volume": "361",
+      "author": "Wachter",
+      "year": "2009",
+      "journal-title": "New Engl Jo Med"
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0158",
+      "doi-asserted-by": "crossref",
+      "first-page": "781",
+      "DOI": "10.1080/02684527.2012.708530",
+      "article-title": "Cybersecurity: a pre-history",
+      "volume": "27",
+      "author": "Warner",
+      "year": "2012",
+      "journal-title": "Intell Natl. Secur."
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0159",
+      "first-page": "31",
+      "article-title": "Organizing for high reliability: processes of collective mindfulness",
+      "volume": "3",
+      "author": "Weick",
+      "year": "2008",
+      "journal-title": "Crisis Manag."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0159",
+      "series-title": "It’s New and It’s Bad: Yahoo Discloses 1B Account Breach",
+      "author": "Weise",
+      "year": "2016"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0160",
+      "series-title": "How Your Employees Put Your Organization at Risk",
+      "author": "White",
+      "year": "2015"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0162",
+      "series-title": "USENIX Security Symposium",
+      "first-page": "169",
+      "article-title": "Why Johnny can’t encrypt: a usability evaluation of PGP 5.0",
+      "volume": "348",
+      "author": "Whitten",
+      "year": "1999"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0162",
+      "series-title": "2018 Verizon Data Breach Investigations Report",
+      "author": "Widup",
+      "year": "2018"
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.ijhcs.2019.05.005_bib0164",
+      "doi-asserted-by": "crossref",
+      "first-page": "51",
+      "DOI": "10.1016/0167-4048(93)90012-T",
+      "article-title": "Human error: an overlooked but significant information security problem",
+      "volume": "12",
+      "author": "Wood",
+      "year": "1993",
+      "journal-title": "Comput. Secur."
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0164",
+      "series-title": "The Global Risks Report 2017 12th Edition",
+      "author": "World Economic Forum",
+      "year": "2017"
+    },
+    {
+      "key": "10.1016/j.ijhcs.2019.05.005_sbref0165",
+      "series-title": "Equifax Data Breach: What You Need to Know",
+      "author": "Yurieff",
+      "year": "2017"
+    }
+  ],
+  "container-title": [
+    "International Journal of Human-Computer Studies"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S1071581919300540?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S1071581919300540?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        10,
+        21
+      ]
+    ],
+    "date-time": "2025-10-21T06:23:51Z",
+    "timestamp": 1761027831000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1071581919300540"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2019,
+        11
+      ]
+    ]
+  },
+  "references-count": 166,
+  "alternative-id": [
+    "S1071581919300540"
+  ],
+  "URL": "https://doi.org/10.1016/j.ijhcs.2019.05.005",
+  "relation": {},
+  "ISSN": [
+    "1071-5819"
+  ],
+  "issn-type": [
+    {
+      "value": "1071-5819",
+      "type": "print"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2019,
+        11
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+    },
+    {
+      "value": "Moving from a ‘human-as-problem” to a ‘human-as-solution” cybersecurity mindset",
+      "name": "articletitle",
+      "label": "Article Title"
+    },
+    {
+      "value": "International Journal of Human-Computer Studies",
+      "name": "journaltitle",
+      "label": "Journal Title"
+    },
+    {
+      "value": "https://doi.org/10.1016/j.ijhcs.2019.05.005",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+    },
+    {
+      "value": "© 2019 Elsevier Ltd. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+Fig. 5 presents the question-check flow for each attack. As explained 
+under the Methodology (Section 5), all participants received training 
+around how to use the cybersecurity intervention, which included the 
+helper tool.
+Note that a cyber-attack on the AI of a smart heating application 
+means that either the user’s device or the Squid headquarters has been 
+compromised. Had a helper tool component been incorporated directly 
+into Squid, it would also be subjected to manipulation during an attack. 
+To address this, the helper tool was designed as a separate application.
+5. Methodology
+5.1. Recruitment
+The research took place between January and March 2023 with 
+households in England. It is important to note that the study coincided 
+with a surge in energy prices and increases in the cost of living more 
+broadly (Guardian, 2023). While this circumstance underscored the 
+relevance of Squid’s AI, the team was mindful that many households 
+faced added vulnerabilities during winter. Thus, in addition to recruiting 
+households who could commit to engaging with the study and had the 
+level of digital and data literacy needed to use Squid, we ensured the 
+households involved were not vulnerable to the cost of living or sudden 
+shifts in home temperature.
+The study was advertised through community centres, social media, 
+and snowball sampling through our existing networks. As an incentive, 
+the project offered compensation in vouchers that amounted to £120. 
+During the period of the cyber-attacks, participants were advised that 
+each attack diagnosed amounted to £10 (earning them a maximum of 
+£60 for a total of six attacks). This reward was introduced to incentivise 
+the continuous engagement required to interact with the cyber-attacks 
+(also see 5.3.2, a methodological decision which we reflect on in the 
+discussion).
+Households were recruited based on two criteria. First, we wished to 
+encompass a range of living arrangements and household compositions. 
+Second, we wanted to identify participants with a mix of professional 
+backgrounds. This sampling approach was deemed important for us to 
+capture heterogenous heating practices and different ways of interacting 
+with AI. Thirty-six households were initially identified/expressed in­
+terest, and eleven households signed up with one household dropping 
+out mid-way, due to personal reasons. Thus, ten households (18 par­
+ticipants) took part and completed the study. Except for one household, 
+all others were recruited through the research team’s extended social 
+and professional networks.
+5.2. Participants
+Within the above constraints we gathered a diverse cohort of par­
+ticipants in terms of professional background, household composition 
+and living arrangements, although all of them in middle-class areas. 
+Except for one participant, all others had earned a higher education 
+degree. All participants were competent technology users, and seven of 
+the households owned their home. From the ten households involved, 
+four were in London and six in the Southwest of England. Of the 18 
+participants, four were born and raised in Britain. The remaining par­
+ticipants had immigrated to England from nine different countries 
+(Turkey, Hong Kong, Taiwan, France, Germany, India, Spain, Slovakia, 
+Greece, Brazil). As Table 3 indicates, most households consisted of nu­
+clear families and couples. Participants’ dwellings were balanced be­
+tween single occupancy houses and flats. Only one couple lived in 
+shared accommodation. All participants used technology as part of their 
+everyday lives and reported being confident in using technology to 
+participate in professional and social activities. Except for one house­
+hold (Sam & Mara), the rest used at least one smart device. Two 
+households (Isaad; Barıs¸ & Maya) owned between three-four smart de­
+vices and considered themselves technology enthusiasts.
+From the eight households that had two adult occupants, one of them 
+led on the use of Squid with the other playing a supportive role. This 
+supportive role consisted of either using Squid occasionally when the 
+lead user was unavailable, or prompting the lead user to engage with 
+Squid e.g., when sensing the room was cold.
+5.3. Field study procedure
+The study received ethical approval from all participating univer­
+sities’ ethics committee. Following initial contact, participants were 
+invited to an introductory conversation about the research. The purpose 
+of this conversation was to share the aims of the research and ensure 
+participants were aware of and able to commit to the proposed tasks. 
+Once they registered interest, an information sheet and consent form 
+were provided. All adults in each household completed the informed 
+consent and participated in the data collection. Table 4 introduces the 
+field study research design which we describe in detail in this section.
+5.3.1. Phase 1: familiarisation with Squid
+The study started between the second and third week of January 
+2023 for all households. The research team visited each household to 
+install the smart valve. To ensure the smart valve would have an impact 
+Table 3 
+Participating households (participants’ names have been pseudonymised). The 
+lead user is indicated with an *. Participants who occasionally used Squid are 
+indicated with a ^.
+Participants and their 
+professions
+Household 
+composition
+Dwelling
+Smart devices
+*Simone, primary school 
+teacher (French)
+Parents, two 
+children
+Semi- 
+detached 
+house
+Smart watch, 
+smart metre
+^Theo, medical writer 
+(British)
+*Isaad, head of service 
+delivery (British/ 
+Moroccan)
+Father, two 
+children
+Detached 
+house
+Smart metre, 
+personal 
+assistant, smart 
+doorbell
+^Wiola, academic 
+university staff in 
+health (German)
+Parents, two 
+children
+Semi- 
+detached 
+house
+Smart watch, 
+smart metre, 
+personal 
+assistant
+*Naadir, town planning 
+consultant (Indian)
+*Ernesto, research 
+manager (Spanish)
+Parents, one 
+child
+Semi- 
+detached 
+house
+Smart metre
+^Klara, medical trainee 
+(Slovakian)
+*Carrie, 
+Communications 
+manager (British)
+Single occupant
+Three- 
+bedroom 
+terraced 
+house
+Smart metre
+^Maya, post-graduate 
+student (Turkish)
+Couple
+One-bedroom 
+flat
+Smart watch, 
+smart metre, 
+smart doorbell
+*Barıs¸, Civil engineer 
+(Turkish)
+^Sam, event worker 
+(British/Greek)
+Mother and adult 
+son
+Two- 
+bedroom flat
+None reported
+*Mara, academic 
+university staff in 
+education (Greek)
+*Kevin, marketing 
+(Hong Kong)
+Couple flat 
+sharing with 
+three flat mates
+Four- 
+bedroom flat 
+share
+Smart vacuum 
+cleaner
+Ria, sales (Taiwanese)
+Açelya, CEO of a start-up 
+in education (Turkish)
+Couple
+Two- 
+bedroom flat
+Smart watch
+*Ender, CEO of a start- 
+up in accessibility 
+(Turkish)
+*Debora, head of R&D 
+(Brazilian)
+Parents, two 
+children
+Semi- 
+detached 
+house
+Personal 
+assistant
+^Aris, academic 
+university staff in 
+Microbiology (Greek)
+A. Vasalou et al.                                                                                                                                                                                                                                
+Computers & Security 148 (2025) 104112 
+8 

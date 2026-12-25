@@ -1,0 +1,1845 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        5
+      ]
+    ],
+    "date-time": "2026-12-05T13:55:25Z",
+    "timestamp": 1796478925431,
+    "version": "4.11.3"
+  },
+  "reference-count": 163,
+  "publisher": "Elsevier BV",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2022,
+            6,
+            1
+          ]
+        ],
+        "date-time": "2022-06-01T00:00:00Z",
+        "timestamp": 1654041600000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2022,
+            6,
+            1
+          ]
+        ],
+        "date-time": "2022-06-01T00:00:00Z",
+        "timestamp": 1654041600000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/legal/tdmrep-license"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2022,
+            6,
+            1
+          ]
+        ],
+        "date-time": "2022-06-01T00:00:00Z",
+        "timestamp": 1654041600000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-017"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2022,
+            6,
+            1
+          ]
+        ],
+        "date-time": "2022-06-01T00:00:00Z",
+        "timestamp": 1654041600000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-037"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2022,
+            6,
+            1
+          ]
+        ],
+        "date-time": "2022-06-01T00:00:00Z",
+        "timestamp": 1654041600000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-012"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2022,
+            6,
+            1
+          ]
+        ],
+        "date-time": "2022-06-01T00:00:00Z",
+        "timestamp": 1654041600000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-029"
+    },
+    {
+      "start": {
+        "date-parts": [
+          [
+            2022,
+            6,
+            1
+          ]
+        ],
+        "date-time": "2022-06-01T00:00:00Z",
+        "timestamp": 1654041600000
+      },
+      "content-version": "stm-asf",
+      "delay-in-days": 0,
+      "URL": "https://doi.org/10.15223/policy-004"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "elsevier.com",
+      "sciencedirect.com"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [
+    "Computers &amp; Security"
+  ],
+  "published-print": {
+    "date-parts": [
+      [
+        2022,
+        6
+      ]
+    ]
+  },
+  "DOI": "10.1016/j.cose.2022.102677",
+  "type": "journal-article",
+  "created": {
+    "date-parts": [
+      [
+        2022,
+        3,
+        4
+      ]
+    ],
+    "date-time": "2022-03-04T19:51:00Z",
+    "timestamp": 1646423460000
+  },
+  "page": "102677",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 141,
+  "special_numbering": "C",
+  "title": [
+    "Survey on smart homes: Vulnerabilities, risks, and countermeasures"
+  ],
+  "prefix": "10.1016",
+  "volume": "117",
+  "author": [
+    {
+      "ORCID": "https://orcid.org/0000-0002-4470-6406",
+      "authenticated-orcid": false,
+      "given": "Badis",
+      "family": "Hammi",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Sherali",
+      "family": "Zeadally",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Rida",
+      "family": "Khatoun",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "ORCID": "https://orcid.org/0000-0002-8610-3451",
+      "authenticated-orcid": false,
+      "given": "Jamel",
+      "family": "Nebhen",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "78",
+  "reference": [
+    {
+      "issue": "2",
+      "key": "10.1016/j.cose.2022.102677_bib0001",
+      "first-page": "489",
+      "article-title": "A survey on security and privacy challenges in smarthome based IoT",
+      "volume": "8",
+      "author": "Ahmed",
+      "year": "2021",
+      "journal-title": "Int. J. Contemp. Archit.“The New ARCH”"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0002",
+      "series-title": "2019 IEEE 20th International Symposium on “A World of Wireless, Mobile and Multimedia Networks” (WoWMoM)",
+      "first-page": "1",
+      "article-title": "IoT and the risk of internet exposure: risk assessment using Shodan queries",
+      "author": "Albataineh",
+      "year": "2019"
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.cose.2022.102677_bib0003",
+      "doi-asserted-by": "crossref",
+      "first-page": "817",
+      "DOI": "10.3390/s18030817",
+      "article-title": "Cyber and physical security vulnerability assessment for IoT-based smart homes",
+      "volume": "18",
+      "author": "Ali",
+      "year": "2018",
+      "journal-title": "Sensors"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0004",
+      "series-title": "2014 6th Computer Science and Electronic Engineering Conference (CEEC)",
+      "first-page": "115",
+      "article-title": "A secure scheme for a smart house based on cloud of things (CoT)",
+      "author": "Alohali",
+      "year": "2014"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0005",
+      "series-title": "2019 IEEE Symposium on Security and Privacy (SP)",
+      "first-page": "1362",
+      "article-title": "Sok: Security evaluation of home-based IoT deployments",
+      "author": "Alrawi",
+      "year": "2019"
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.cose.2022.102677_bib0006",
+      "doi-asserted-by": "crossref",
+      "first-page": "102482",
+      "DOI": "10.1016/j.ipm.2020.102482",
+      "article-title": "Customized blockchain-based architecture for secure smart home for lightweight IoT",
+      "volume": "58",
+      "author": "Ammi",
+      "year": "2021",
+      "journal-title": "Inf. Process. Manage."
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0007",
+      "series-title": "26th {USENIX} security symposium ({USENIX} Security 17)",
+      "first-page": "1093",
+      "article-title": "Understanding the mirai botnet",
+      "author": "Antonakakis",
+      "year": "2017"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0008",
+      "doi-asserted-by": "crossref",
+      "first-page": "117802",
+      "DOI": "10.1109/ACCESS.2020.3004662",
+      "article-title": "Investigating smart home security: is blockchain the answer?",
+      "volume": "8",
+      "author": "Arif",
+      "year": "2020",
+      "journal-title": "IEEE Access"
+    },
+    {
+      "issue": "16",
+      "key": "10.1016/j.cose.2022.102677_bib0009",
+      "doi-asserted-by": "crossref",
+      "first-page": "3594",
+      "DOI": "10.1016/j.comnet.2012.07.010",
+      "article-title": "The social internet of things (SIoT)–when social networks meet the internet of things: concept, architecture and network characterization",
+      "volume": "56",
+      "author": "Atzori",
+      "year": "2012",
+      "journal-title": "Comput. Netw."
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0010",
+      "series-title": "2017 2nd International Conference on Information Technology (INCIT)",
+      "first-page": "1",
+      "article-title": "Review of Ethereum: smart home case study",
+      "author": "Aung",
+      "year": "2017"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0011",
+      "series-title": "IFIP International Conference on Autonomous Infrastructure, Management and Security",
+      "first-page": "105",
+      "article-title": "Toward a source detection of botclouds: a PCA-based approach",
+      "author": "Badis",
+      "year": "2014"
+    },
+    {
+      "issue": "6",
+      "key": "10.1016/j.cose.2022.102677_bib0012",
+      "doi-asserted-by": "crossref",
+      "first-page": "1886",
+      "DOI": "10.3390/s18061886",
+      "article-title": "Boosting a low-cost smart home environment with usage and access control rules",
+      "volume": "18",
+      "author": "Barsocchi",
+      "year": "2018",
+      "journal-title": "Sensors"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_sbref0013",
+      "series-title": "IET Conference Proceedings",
+      "article-title": "Internet of things: a survey of technologies and security risks in smart home and city environments",
+      "author": "Bastos",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0014",
+      "series-title": "Technical Report",
+      "article-title": "Securing IoT Applications for the Next Era of Industry: An Important Challenge and Opportunity",
+      "author": "Bhattiprolu",
+      "year": "2020"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0015",
+      "series-title": "Joint European Conference on Machine Learning and Knowledge Discovery in Databases",
+      "first-page": "387",
+      "article-title": "Evasion attacks against machine learning at test time",
+      "author": "Biggio",
+      "year": "2013"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0016",
+      "series-title": "Technical Report",
+      "article-title": "Remote Exploitation of the NeoCoolcam IP Cameras and Gateway",
+      "author": "Bitdefender",
+      "year": "2015"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0017",
+      "series-title": "Seventeenth Symposium on Usable Privacy and Security ({SOUPS} 2021)",
+      "first-page": "493",
+      "article-title": "“The thing doesn’t have a name”: learning from emergent real-world interventions in smart home security",
+      "author": "Bouwmeester",
+      "year": "2021"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0018",
+      "series-title": "2016 European Intelligence and Security Informatics Conference (EISIC)",
+      "first-page": "172",
+      "article-title": "On privacy and security challenges in smart connected homes",
+      "author": "Bugeja",
+      "year": "2016"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0019",
+      "series-title": "2018 IEEE International Conference on Pervasive Computing and Communications Workshops (PerCom Workshops)",
+      "first-page": "537",
+      "article-title": "An investigation of vulnerabilities in smart connected cameras",
+      "author": "Bugeja",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0020",
+      "series-title": "2020 International Conference on Electrical, Communication, and Computer Engineering (ICECCE)",
+      "first-page": "1",
+      "article-title": "Efficient and robust security implementation in a smart home using the internet of things (IoT)",
+      "author": "Butt",
+      "year": "2020"
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.cose.2022.102677_bib0021",
+      "doi-asserted-by": "crossref",
+      "first-page": "794",
+      "DOI": "10.1109/TCE.2012.6311320",
+      "article-title": "An intelligent self-adjusting sensor for smart home services based on ZigBee communications",
+      "volume": "58",
+      "author": "Byun",
+      "year": "2012",
+      "journal-title": "IEEE Trans. Consum. Electron."
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0022",
+      "series-title": "2015 6th International Conference on Modeling, Simulation, and Applied Optimization (ICMSAO)",
+      "first-page": "1",
+      "article-title": "A survey of intrusion detection systems in wireless sensor networks",
+      "author": "Can",
+      "year": "2015"
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.cose.2022.102677_bib0023",
+      "doi-asserted-by": "crossref",
+      "first-page": "816",
+      "DOI": "10.1109/JIOT.2016.2516102",
+      "article-title": "Ghost-in-ZigBee: energy depletion attack on ZigBee-based wireless networks",
+      "volume": "3",
+      "author": "Cao",
+      "year": "2016",
+      "journal-title": "IEEE Internet Things J."
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.cose.2022.102677_bib0024",
+      "doi-asserted-by": "crossref",
+      "first-page": "496",
+      "DOI": "10.1007/s40565-016-0223-6",
+      "article-title": "Impact analysis of false data injection attacks on power system static security assessment",
+      "volume": "4",
+      "author": "Chen",
+      "year": "2016",
+      "journal-title": "J. Mod. Power Syst. Clean Energy"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0025",
+      "doi-asserted-by": "crossref",
+      "first-page": "740",
+      "DOI": "10.1016/j.future.2017.05.048",
+      "article-title": "A security authorization scheme for smart home internet of things devices",
+      "volume": "86",
+      "author": "Chifor",
+      "year": "2018",
+      "journal-title": "Future Gener. Comput. Syst."
+    },
+    {
+      "issue": "04",
+      "key": "10.1016/j.cose.2022.102677_bib0026",
+      "doi-asserted-by": "crossref",
+      "first-page": "61",
+      "DOI": "10.4236/wsn.2016.84006",
+      "article-title": "An investigative study for smart home security: issues, challenges and countermeasures",
+      "volume": "8",
+      "author": "Chitnis",
+      "year": "2016",
+      "journal-title": "Wirel. Sens. Netw."
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.cose.2022.102677_bib0027",
+      "first-page": "303",
+      "article-title": "A smart home system with security and electrical appliances",
+      "volume": "42",
+      "author": "Chiu",
+      "year": "2021",
+      "journal-title": "J. Inf. Optim. Sci."
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0028",
+      "doi-asserted-by": "crossref",
+      "first-page": "S15",
+      "DOI": "10.1016/j.diin.2017.06.010",
+      "article-title": "Digital forensic approaches for Amazon Alexa ecosystem",
+      "volume": "22",
+      "author": "Chung",
+      "year": "2017",
+      "journal-title": "Digital Invest."
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0029",
+      "series-title": "Technical Report",
+      "article-title": "New silex malware is bricking IoT devices, has scary plans",
+      "author": "Cimpanu",
+      "year": "2019"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0030",
+      "series-title": "Fifteenth Symposium on Usable Privacy and Security (SOUPS 2019)",
+      "article-title": "Of two minds about two-factor: understanding everyday FIDO U2F usability through device comparison and experience sampling",
+      "author": "Ciolino",
+      "year": "2019"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0031",
+      "doi-asserted-by": "crossref",
+      "first-page": "147",
+      "DOI": "10.1016/j.comnet.2019.01.023",
+      "article-title": "Internet of things: a survey on machine learning-based intrusion detection approaches",
+      "volume": "151",
+      "author": "da Costa",
+      "year": "2019",
+      "journal-title": "Comput. Netw."
+    },
+    {
+      "issue": "18",
+      "key": "10.1016/j.cose.2022.102677_bib0032",
+      "doi-asserted-by": "crossref",
+      "first-page": "3953",
+      "DOI": "10.1002/sec.1313",
+      "article-title": "Cooperative security management for broadband network environments",
+      "volume": "8",
+      "author": "Cruz",
+      "year": "2015",
+      "journal-title": "Secur. Commun. Netw."
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0033",
+      "doi-asserted-by": "crossref",
+      "first-page": "110",
+      "DOI": "10.1016/j.future.2018.06.027",
+      "article-title": "Taxonomy and analysis of security protocols for internet of things",
+      "volume": "89",
+      "author": "Das",
+      "year": "2018",
+      "journal-title": "Future Gener. Comput. Syst."
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0034",
+      "series-title": "Proceedings of the 10th ACM Conference on Security and Privacy in Wireless and Mobile Networks",
+      "first-page": "122133",
+      "article-title": "HanGuard: SDN-driven protection of smart home WiFi devices from malicious mobile apps",
+      "author": "Demetriou",
+      "year": "2017"
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.cose.2022.102677_bib0035",
+      "doi-asserted-by": "crossref",
+      "first-page": "94",
+      "DOI": "10.1145/2398356.2398377",
+      "article-title": "Computer security and the modern home",
+      "volume": "56",
+      "author": "Denning",
+      "year": "2013",
+      "journal-title": "Commun. ACM"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0036",
+      "doi-asserted-by": "crossref",
+      "first-page": "826",
+      "DOI": "10.1016/j.future.2019.04.017",
+      "article-title": "Machine learning in the internet of things: designed techniques for smart cities",
+      "volume": "100",
+      "author": "Din",
+      "year": "2019",
+      "journal-title": "Future Gener. Comput. Syst."
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0037",
+      "doi-asserted-by": "crossref",
+      "first-page": "180",
+      "DOI": "10.1016/j.jpdc.2019.08.005",
+      "article-title": "LSB: a lightweight scalable blockchain for IoT security and anonymity",
+      "volume": "134",
+      "author": "Dorri",
+      "year": "2019",
+      "journal-title": "J. Parallel Distrib. Comput."
+    },
+    {
+      "issue": "6",
+      "key": "10.1016/j.cose.2022.102677_bib0038",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1145/3412383",
+      "article-title": "Smart home personal assistants: a security and privacy review",
+      "volume": "53",
+      "author": "Edu",
+      "year": "2020",
+      "journal-title": "ACM Comput. Surv. (CSUR)"
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.cose.2022.102677_bib0039",
+      "doi-asserted-by": "crossref",
+      "first-page": "1141",
+      "DOI": "10.3390/s19051141",
+      "article-title": "A survey of internet of things (IoT) authentication schemes",
+      "volume": "19",
+      "author": "El-Hajj",
+      "year": "2019",
+      "journal-title": "Sensors"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0040",
+      "series-title": "Security requirements for cryptographic modules",
+      "author": "FIPS PUB 140-2",
+      "year": "2001"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0041",
+      "series-title": "Technical Report",
+      "author": "Foreign Cyber Actors Target Home and Office Routers and Networked Devices Worldwide",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0042",
+      "series-title": "2018 Third International Conference on Security of Smart Cities, Industrial Control System and Communications (SSIC)",
+      "first-page": "1",
+      "article-title": "An adaptive authentication and authorization scheme for IoT’s gateways: a blockchain based approach",
+      "author": "Fayad",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0043",
+      "series-title": "2016 IEEE Symposium on Security and Privacy (SP)",
+      "first-page": "636",
+      "article-title": "Security analysis of emerging smart home applications",
+      "author": "Fernandes",
+      "year": "2016"
+    },
+    {
+      "issue": "11",
+      "key": "10.1016/j.cose.2022.102677_bib0044",
+      "doi-asserted-by": "crossref",
+      "first-page": "3048",
+      "DOI": "10.3390/s20113048",
+      "article-title": "Teaching and learning IoT cybersecurity and vulnerability assessment with Shodan through practical use cases",
+      "volume": "20",
+      "author": "Fernández-Caramés",
+      "year": "2020",
+      "journal-title": "Sensors"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0045",
+      "series-title": "2019 16th IEEE Annual Consumer Communications & Networking Conference (CCNC)",
+      "first-page": "1",
+      "article-title": "A segregated architecture for a trust-based network of internet of things",
+      "author": "Ferraris",
+      "year": "2019"
+    },
+    {
+      "issue": "4",
+      "key": "10.1016/j.cose.2022.102677_bib0046",
+      "first-page": "797",
+      "article-title": "Comprehensive survey on internet of things, architecture, security aspects, applications, related technologies, economic perspective, and future directions",
+      "volume": "15",
+      "author": "Gafurov",
+      "year": "2019",
+      "journal-title": "J. Inf. Process. Syst."
+    },
+    {
+      "issue": "15",
+      "key": "10.1016/j.cose.2022.102677_bib0047",
+      "doi-asserted-by": "crossref",
+      "first-page": "2696",
+      "DOI": "10.1002/sec.1262",
+      "article-title": "ShoVAT: Shodan-based vulnerability assessment tool for internet-facing services",
+      "volume": "9",
+      "author": "Genge",
+      "year": "2016",
+      "journal-title": "Secur. Commun. Netw."
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0048",
+      "series-title": "IET Conference Proceedings",
+      "first-page": "10",
+      "article-title": "Cyber security of smart homes: development of a reference architecture for attack surface analysis",
+      "volume": "vol. 45",
+      "author": "Ghirardello",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0049",
+      "series-title": "Technical Report",
+      "article-title": "California Consumer Privacy Act (CCPA) Compliance Guide: Everything You Need to Know About the New Data Privacy Law",
+      "author": "Gilbert",
+      "year": "2020"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0050",
+      "series-title": "2018 International Conference on Advances in Computing, Communications and Informatics (ICACCI)",
+      "first-page": "2226",
+      "article-title": "Mitigating mirai malware spreading in IoT environment",
+      "author": "Gopal",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0051",
+      "series-title": "Journal of Physics: Conference Series",
+      "first-page": "012040",
+      "article-title": "Smart home security design applying one time PAD algorithm",
+      "volume": "vol. 1361",
+      "author": "Gunawan",
+      "year": "2019"
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.cose.2022.102677_bib0052",
+      "doi-asserted-by": "crossref",
+      "first-page": "1372",
+      "DOI": "10.1109/COMST.2020.2976075",
+      "article-title": "Realizing an internet of secure things: a survey on issues and enabling technologies",
+      "volume": "22",
+      "author": "Hamad",
+      "year": "2020",
+      "journal-title": "IEEE Commun. Surv. Tutor."
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0053",
+      "series-title": "2014 IEEE Network Operations and Management Symposium (NOMS)",
+      "first-page": "1",
+      "article-title": "Understanding botclouds from a system perspective: a principal component analysis",
+      "author": "Hammi",
+      "year": "2014"
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.cose.2022.102677_bib0054",
+      "doi-asserted-by": "crossref",
+      "first-page": "3440",
+      "DOI": "10.1109/JSYST.2020.2970167",
+      "article-title": "A lightweight ECC-based authentication scheme for internet of things (IoT)",
+      "volume": "14",
+      "author": "Hammi",
+      "year": "2020",
+      "journal-title": "IEEE Syst. J."
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.cose.2022.102677_bib0055",
+      "first-page": "1",
+      "article-title": "Iot technologies for smart cities",
+      "volume": "7",
+      "author": "Hammi",
+      "year": "2017",
+      "journal-title": "IET Netw."
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.cose.2022.102677_bib0056",
+      "doi-asserted-by": "crossref",
+      "first-page": "e3537",
+      "DOI": "10.1002/ett.3537",
+      "article-title": "An empirical investigation of botnet as a service for cyberattacks",
+      "volume": "30",
+      "author": "Hammi",
+      "year": "2019",
+      "journal-title": "Trans. Emerg. Telecommun.Technol."
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0057",
+      "doi-asserted-by": "crossref",
+      "first-page": "126",
+      "DOI": "10.1016/j.cose.2018.06.004",
+      "article-title": "Bubbles of trust: a decentralized blockchain-based authentication system for IoT",
+      "volume": "78",
+      "author": "Hammi",
+      "year": "2018",
+      "journal-title": "Comput. Secur."
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0058",
+      "series-title": "2017 1st Cyber Security in Networking Conference (CSNet)",
+      "first-page": "1",
+      "article-title": "A lightweight IoT security protocol",
+      "author": "Hammi",
+      "year": "2017"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0059",
+      "doi-asserted-by": "crossref",
+      "first-page": "82721",
+      "DOI": "10.1109/ACCESS.2019.2924045",
+      "article-title": "A survey on IoT security: application areas, security threats, and solution architectures",
+      "volume": "7",
+      "author": "Hassija",
+      "year": "2019",
+      "journal-title": "IEEE Access"
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.cose.2022.102677_bib0060",
+      "doi-asserted-by": "crossref",
+      "first-page": "2411",
+      "DOI": "10.1109/TSG.2017.2720159",
+      "article-title": "Efficient and privacy-preserving data aggregation scheme for smart grid against internal adversaries",
+      "volume": "8",
+      "author": "He",
+      "year": "2017",
+      "journal-title": "IEEE Trans. Smart Grid"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0061",
+      "series-title": "Complete Guide to Security and Privacy Metrics: Measuring Regulatory Compliance, Operational Resilience, and ROI",
+      "author": "Herrmann",
+      "year": "2007"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0062",
+      "series-title": "Proceedings of the 4th ACM Workshop on Security and Artificial Intelligence",
+      "first-page": "43",
+      "article-title": "Adversarial machine learning",
+      "author": "Huang",
+      "year": "2011"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0063",
+      "series-title": "Technical Report",
+      "article-title": "Cybersecurity in an IoT and Mobile World",
+      "author": "Jason",
+      "year": "2017"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0064",
+      "series-title": "Proceedings of the 2nd International Conference on Computer Science and Application Engineering",
+      "first-page": "1",
+      "article-title": "Design of security protection system for smart home based on web",
+      "author": "Ji",
+      "year": "2018"
+    },
+    {
+      "issue": "13",
+      "key": "10.1016/j.cose.2022.102677_bib0065",
+      "doi-asserted-by": "crossref",
+      "first-page": "4269",
+      "DOI": "10.1109/JSEN.2017.2705045",
+      "article-title": "Improving smart home security: integrating logical sensing into smart home",
+      "volume": "17",
+      "author": "Jose",
+      "year": "2017",
+      "journal-title": "IEEE Sens. J."
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0066",
+      "series-title": "MILCOM 2017-2017 IEEE Military Communications Conference (MILCOM)",
+      "first-page": "267",
+      "article-title": "The mirai botnet and the IoT zombie armies",
+      "author": "Kambourakis",
+      "year": "2017"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0067",
+      "series-title": "Technical Report",
+      "article-title": "Kaspersky Security Bulletin 2019. Statistics",
+      "author": "Kaspersky",
+      "year": "2020"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0068",
+      "series-title": "Technical Report",
+      "article-title": "New Mirai Variant Targets Zyxel Network-Attached Storage Devices",
+      "author": "Ken",
+      "year": "2019"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0069",
+      "doi-asserted-by": "crossref",
+      "first-page": "395",
+      "DOI": "10.1016/j.future.2017.11.022",
+      "article-title": "IoT security: review, blockchain solutions, and open challenges",
+      "volume": "82",
+      "author": "Khan",
+      "year": "2018",
+      "journal-title": "Future Gener. Comput. Syst."
+    },
+    {
+      "issue": "7",
+      "key": "10.1016/j.cose.2022.102677_bib0070",
+      "doi-asserted-by": "crossref",
+      "first-page": "80",
+      "DOI": "10.1109/MC.2017.201",
+      "article-title": "Ddos in the IoT: mirai and other botnets",
+      "volume": "50",
+      "author": "Kolias",
+      "year": "2017",
+      "journal-title": "Computer"
+    },
+    {
+      "issue": "4",
+      "key": "10.1016/j.cose.2022.102677_bib0071",
+      "doi-asserted-by": "crossref",
+      "first-page": "1933",
+      "DOI": "10.1109/COMST.2014.2320093",
+      "article-title": "Survey in smart grid and smart home security: issues, challenges and countermeasures",
+      "volume": "16",
+      "author": "Komninos",
+      "year": "2014",
+      "journal-title": "IEEE Commun. Surv. Tutor."
+    },
+    {
+      "issue": "4",
+      "key": "10.1016/j.cose.2022.102677_bib0072",
+      "doi-asserted-by": "crossref",
+      "first-page": "180",
+      "DOI": "10.1049/iet-cps.2017.0033",
+      "article-title": "GPS spoofing effect on phase angle monitoring and control in a real-time digital simulator-based hardware-in-the-loop environment",
+      "volume": "2",
+      "author": "Konstantinou",
+      "year": "2017",
+      "journal-title": "IET Cyber-Phys. Syst. Theory Appl."
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0073",
+      "series-title": "2017 25th Telecommunication Forum (TELFOR)",
+      "first-page": "1",
+      "article-title": "Security survey of the IoT wireless protocols",
+      "author": "Krejčí",
+      "year": "2017"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0074",
+      "series-title": "2018 IEEE International Conference on Intelligence and Safety for Robotics (ISR)",
+      "first-page": "7",
+      "article-title": "Detection and mitigation of false data injection attacks for secure interactive networked control systems",
+      "author": "Kubo",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0075",
+      "unstructured": "Kurakin, A., Goodfellow, I., Bengio, S., 2016. Adversarial machine learning at scale. arXiv preprint arXiv:1611.01236."
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0076",
+      "series-title": "Technical Report",
+      "article-title": "2020 State of Malware Report",
+      "author": "Labs",
+      "year": "2020"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0077",
+      "series-title": "Technical Report",
+      "article-title": "The Dark Side of Smart Lighting: Check Point Research Shows How Business and Home Networks Can Be Hacked from a Lightbulb",
+      "author": "Labs",
+      "year": "2020"
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.cose.2022.102677_bib0078",
+      "doi-asserted-by": "crossref",
+      "first-page": "62",
+      "DOI": "10.1109/MWC.2004.1269719",
+      "article-title": "The advantages of elliptic curve cryptography for wireless security",
+      "volume": "11",
+      "author": "Lauter",
+      "year": "2004",
+      "journal-title": "IEEE Wirel. Commun."
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0079",
+      "series-title": "2014 IEEE Conference on Communications and Network Security",
+      "first-page": "67",
+      "article-title": "Securing smart home: technologies, security challenges, and security requirements",
+      "author": "Lee",
+      "year": "2014"
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.cose.2022.102677_bib0080",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1186/s13673-020-0214-5",
+      "article-title": "A blockchain-based smart home gateway architecture for preventing data forgery",
+      "volume": "10",
+      "author": "Lee",
+      "year": "2020",
+      "journal-title": "Hum.-Centric Comput. Inf. Sci."
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0081",
+      "series-title": "Advances in Smart System Technologies",
+      "first-page": "827",
+      "article-title": "Smart home security system based on Zigbee",
+      "author": "Liang",
+      "year": "2021"
+    },
+    {
+      "issue": "4",
+      "key": "10.1016/j.cose.2022.102677_bib0082",
+      "doi-asserted-by": "crossref",
+      "first-page": "1630",
+      "DOI": "10.1109/TSG.2015.2495133",
+      "article-title": "A review of false data injection attacks against modern power systems",
+      "volume": "8",
+      "author": "Liang",
+      "year": "2016",
+      "journal-title": "IEEE Trans. Smart Grid"
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.cose.2022.102677_bib0083",
+      "doi-asserted-by": "crossref",
+      "first-page": "44",
+      "DOI": "10.3390/info7030044",
+      "article-title": "IoT privacy and security challenges for smart home environments",
+      "volume": "7",
+      "author": "Lin",
+      "year": "2016",
+      "journal-title": "Information"
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.cose.2022.102677_bib0084",
+      "doi-asserted-by": "crossref",
+      "first-page": "2435",
+      "DOI": "10.1109/TSG.2015.2418280",
+      "article-title": "A collaborative intrusion detection mechanism against false data injection attack in advanced metering infrastructure",
+      "volume": "6",
+      "author": "Liu",
+      "year": "2015",
+      "journal-title": "IEEE Trans. Smart Grid"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0085",
+      "series-title": "International Conference on Applied Human Factors and Ergonomics",
+      "first-page": "241",
+      "article-title": "Alexa vs. Siri vs. Cortana vs. Google assistant: a comparison of speech-based natural user interfaces",
+      "author": "López",
+      "year": "2017"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0086",
+      "series-title": "2018 IEEE Symposium on Computers and Communications (ISCC)",
+      "first-page": "00813",
+      "article-title": "The evolution of bashlite and mirai IoT botnets",
+      "author": "Marzano",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0087",
+      "first-page": "1",
+      "article-title": "Complete guide to shodan",
+      "volume": "1",
+      "author": "Matherly",
+      "year": "2016",
+      "journal-title": "Shodan LLC"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0088",
+      "doi-asserted-by": "crossref",
+      "first-page": "1",
+      "DOI": "10.1016/j.iot.2018.05.002",
+      "article-title": "Blockchain mechanisms for IoT security",
+      "volume": "1",
+      "author": "Minoli",
+      "year": "2018",
+      "journal-title": "Internet of Things"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0089",
+      "doi-asserted-by": "crossref",
+      "first-page": "81",
+      "DOI": "10.1016/j.iot.2018.08.009",
+      "article-title": "IoT-based smart homes: a review of system architecture, software, communications, privacy and security",
+      "volume": "1",
+      "author": "Mocrii",
+      "year": "2018",
+      "journal-title": "Internet of Things"
+    },
+    {
+      "issue": "6",
+      "key": "10.1016/j.cose.2022.102677_bib0090",
+      "doi-asserted-by": "crossref",
+      "first-page": "906",
+      "DOI": "10.26599/TST.2021.9010001",
+      "article-title": "Access control and authorization in smart homes: asurvey",
+      "volume": "26",
+      "author": "Mohammad",
+      "year": "2021",
+      "journal-title": "Tsinghua Sci. Technol."
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.cose.2022.102677_bib0091",
+      "doi-asserted-by": "crossref",
+      "first-page": "21",
+      "DOI": "10.1186/s13673-019-0183-8",
+      "article-title": "Trust-based recommendation systems in internet of things: a systematic literature review",
+      "volume": "9",
+      "author": "Mohammadi",
+      "year": "2019",
+      "journal-title": "Hum.-Centric Comput. Inf. Sci."
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0092",
+      "series-title": "2017 26th International Conference on Computer Communication and Networks (ICCCN)",
+      "first-page": "1",
+      "article-title": "Securing PKI requests for C-ITS systems",
+      "author": "Monteuuis",
+      "year": "2017"
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.cose.2022.102677_bib0093",
+      "doi-asserted-by": "crossref",
+      "first-page": "2218",
+      "DOI": "10.1109/TSG.2019.2949998",
+      "article-title": "A survey on the detection algorithms for false data injection attacks in smart grids",
+      "volume": "11",
+      "author": "Musleh",
+      "year": "2019",
+      "journal-title": "IEEE Trans. Smart Grid"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0094",
+      "series-title": "Proceedings of the 2016 ACM Workshop on Programming Languages and Analysis for Security",
+      "first-page": "97",
+      "article-title": "Automatic trigger generation for rule-based smart homes",
+      "author": "Nandi",
+      "year": "2016"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0095",
+      "series-title": "2019 International Conference on Information Science and Communication Technology (ICISCT)",
+      "first-page": "1",
+      "article-title": "Reliable image notifications for smart home security with MQTT",
+      "author": "Nazir",
+      "year": "2019"
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.cose.2022.102677_bib0096",
+      "doi-asserted-by": "crossref",
+      "first-page": "2702",
+      "DOI": "10.1109/COMST.2019.2910750",
+      "article-title": "Demystifying IoT security: an exhaustive survey on IoT vulnerabilities and a first empirical look on internet-scale IoT exploitations",
+      "volume": "21",
+      "author": "Neshenko",
+      "year": "2019",
+      "journal-title": "IEEE Commun. Surv. Tutor."
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0097",
+      "series-title": "Technical Report",
+      "article-title": "Did you Reboot Your Router Yet? Make Sure to do so and Soon",
+      "author": "Nunziati",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0098",
+      "unstructured": "O’Donnell, L., 2019. Thousands of IoT Devices Bricked By Silex Malware. https://threatpost.com/thousands-of-iot-devices-bricked-by-silex-malware/146065/."
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0099",
+      "series-title": "Technical Report",
+      "article-title": "Want to Send Spam? Hack the Fridge",
+      "author": "Osborne",
+      "year": "2014"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0100",
+      "series-title": "Technical Report",
+      "article-title": "IoT hacker builds Huawei-based botnet, enslaves 18,000 devices in one day",
+      "author": "Osborne",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0101",
+      "series-title": "Technical Report",
+      "article-title": "LizardStresser Botnet Targets IoT Devices to Launch 400Gbps Attacks",
+      "author": "Osborne",
+      "year": "2016"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0102",
+      "series-title": "Technical Report",
+      "article-title": "Mirai, Gafgyt IoT botnets stab systems with Apache Struts, SonicWall exploits",
+      "author": "Osborne",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_sbref0103",
+      "series-title": "Technical Report",
+      "article-title": "Securing Smart TVs",
+      "author": "Oregon FBI Tech Tuesday",
+      "year": "2019"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0104",
+      "series-title": "Technical Report",
+      "article-title": "This New Variant of Mirai Botnet Malware is Targeting Network-Attached Storage Devices",
+      "author": "Palmer",
+      "year": "2020"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0105",
+      "unstructured": "Panwar, N., Sharma, S., Mehrotra, S., Krzywiecki, Ł., Venkatasubramanian, N., 2019. Smart home survey on security and privacy. arXiv preprint arXiv:1904.05476."
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0106",
+      "series-title": "Proceedings of the 2017 ACM on Asia Conference on Computer and Communications Security",
+      "first-page": "506",
+      "article-title": "Practical black-box attacks against machine learning",
+      "author": "Papernot",
+      "year": "2017"
+    },
+    {
+      "issue": "2",
+      "key": "10.1016/j.cose.2022.102677_bib0107",
+      "first-page": "449",
+      "article-title": "S-mote: smart home framework for common household appliances in IoT network",
+      "volume": "15",
+      "author": "Park",
+      "year": "2019",
+      "journal-title": "J. Inf. Process. Syst."
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.cose.2022.102677_bib0108",
+      "doi-asserted-by": "crossref",
+      "first-page": "29",
+      "DOI": "10.1186/s13673-019-0190-9",
+      "article-title": "CIoT-Net: a scalable cognitive IoT based smart city network architecture",
+      "volume": "9",
+      "author": "Park",
+      "year": "2019",
+      "journal-title": "Hum.-Centric Comput. Inf. Sci."
+    },
+    {
+      "issue": "9",
+      "key": "10.1016/j.cose.2022.102677_bib0109",
+      "doi-asserted-by": "crossref",
+      "first-page": "2148",
+      "DOI": "10.3390/s19092148",
+      "article-title": "Security risk measurement for information leakage in IoT-based smart homes from a situational awareness perspective",
+      "volume": "19",
+      "author": "Park",
+      "year": "2019",
+      "journal-title": "Sensors"
+    },
+    {
+      "issue": "12",
+      "key": "10.1016/j.cose.2022.102677_bib0110",
+      "doi-asserted-by": "crossref",
+      "first-page": "125",
+      "DOI": "10.3390/fi10120125",
+      "article-title": "ǣNetwork sentimentǥ framework to improve security and privacy for smart home",
+      "volume": "10",
+      "author": "Pecorella",
+      "year": "2018",
+      "journal-title": "Future Internet"
+    },
+    {
+      "issue": "4",
+      "key": "10.1016/j.cose.2022.102677_bib0111",
+      "doi-asserted-by": "crossref",
+      "first-page": "46",
+      "DOI": "10.1109/MITP.2017.265105905",
+      "article-title": "Privacy issues and solutions for consumer wearables",
+      "volume": "20",
+      "author": "Perez",
+      "year": "2017",
+      "journal-title": "IT Prof"
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.cose.2022.102677_bib0112",
+      "doi-asserted-by": "crossref",
+      "first-page": "e15",
+      "DOI": "10.1002/spy2.15",
+      "article-title": "A review and an empirical analysis of privacy policy and notices for consumer internet of things",
+      "volume": "1",
+      "author": "Perez",
+      "year": "2018",
+      "journal-title": "Secur. Privacy"
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.cose.2022.102677_bib0113",
+      "first-page": "752",
+      "article-title": "Smart home security system using IoT",
+      "volume": "3",
+      "author": "Prathibha",
+      "year": "2020",
+      "journal-title": "Int. J. Res. Eng.Sci. Manage."
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0114",
+      "series-title": "Technical Report",
+      "article-title": "Your Fridge is Full of SPAM, Part II: Details",
+      "author": "Proofpoint",
+      "year": "2014"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0115",
+      "series-title": "Technical Report",
+      "article-title": "Your Fridge is Full of SPAM: Proof of An IoT-driven Attack",
+      "author": "Proofpoint",
+      "year": "2014"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0116",
+      "series-title": "Smart Systems and IoT: Innovations in Computing",
+      "first-page": "313",
+      "article-title": "Automated Ethereum smart contract for block chain based smart home security",
+      "author": "Qashlan",
+      "year": "2020"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0117",
+      "series-title": "2019 IEEE 5th Intl Conference on Big Data Security on Cloud (BigDataSecurity), IEEE Intl Conference on High Performance and Smart Computing, (HPSC) and IEEE Intl Conference on Intelligent Data and Security (IDS)",
+      "first-page": "19",
+      "article-title": "Anomaly detection models for smart home security",
+      "author": "Ramapatruni",
+      "year": "2019"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0118",
+      "series-title": "Artificial Intelligence Paradigms for Smart Cyber-Physical Systems",
+      "first-page": "251",
+      "article-title": "IoT applications in smart home security: addressing safety and security threats",
+      "author": "Rastogi",
+      "year": "2021"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0119",
+      "series-title": "Technical Report",
+      "article-title": "Better Check This List: Worst Passwords of 2018",
+      "author": "Rentz",
+      "year": "2019"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0120",
+      "series-title": "Technical Report",
+      "article-title": "OWASP Releases Latest Top 10 IoT Vulnerabilities",
+      "author": "Rentz",
+      "year": "2019"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0121",
+      "series-title": "2017 IEEE Symposium on Security and Privacy (SP)",
+      "first-page": "195",
+      "article-title": "IoT Goes Nuclear: Creating a Zigbee Chain Reaction",
+      "author": "Ronen",
+      "year": "2017"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0122",
+      "series-title": "AIP Conference Proceedings",
+      "doi-asserted-by": "crossref",
+      "first-page": "030035",
+      "DOI": "10.1063/1.5095120",
+      "article-title": "On the internet of things: security, threat and control",
+      "volume": "vol. 2086",
+      "author": "Sahinaslan",
+      "year": "2019"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0123",
+      "series-title": "2019 15th International Wireless Communications & Mobile Computing Conference (IWCMC)",
+      "first-page": "1989",
+      "article-title": "Securing smart home networks with software-defined perimeter",
+      "author": "Sallam",
+      "year": "2019"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0124",
+      "series-title": "Technical Report",
+      "article-title": "Shadow IoT: A Growing Threat to Enterprise Security",
+      "author": "Security",
+      "year": "2020"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0125",
+      "series-title": "2018 20th International Conference on Advanced Communication Technology (ICACT)",
+      "first-page": "172",
+      "article-title": "IoT security vulnerability: a case study of a web camera",
+      "author": "Seralathan",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0126",
+      "series-title": "Proceedings of the 13th International Conference on Availability, Reliability and Security",
+      "first-page": "1",
+      "article-title": "Towards in-network security for smart homes",
+      "author": "Serror",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0127",
+      "doi-asserted-by": "crossref",
+      "first-page": "62058",
+      "DOI": "10.1109/ACCESS.2019.2916345",
+      "article-title": "Homomorphic consortium blockchain for smart home system sensitive data privacy preserving",
+      "volume": "7",
+      "author": "She",
+      "year": "2019",
+      "journal-title": "IEEE Access"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0128",
+      "series-title": "Technical Report",
+      "article-title": "Smart Home or Building (Home Automation or Domotics)",
+      "author": "Shea",
+      "year": "2020"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0129",
+      "series-title": "2017 IEEE Symposium on Security and Privacy (SP)",
+      "first-page": "3",
+      "article-title": "Membership inference attacks against machine learning models",
+      "author": "Shokri",
+      "year": "2017"
+    },
+    {
+      "issue": "39",
+      "key": "10.1016/j.cose.2022.102677_bib0130",
+      "first-page": "3",
+      "article-title": "Internet of things (IoT) of smart home: privacy and security",
+      "volume": "182",
+      "author": "Shouran",
+      "year": "2019",
+      "journal-title": "Int. J. Comput. Appl."
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0131",
+      "doi-asserted-by": "crossref",
+      "first-page": "132",
+      "DOI": "10.1016/j.cose.2019.06.002",
+      "article-title": "Anonymous authentication scheme for smart home environment with provable security",
+      "volume": "86",
+      "author": "Shuai",
+      "year": "2019",
+      "journal-title": "Comput. Secur."
+    },
+    {
+      "issue": "4",
+      "key": "10.1016/j.cose.2022.102677_bib0132",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1177/1550147719844159",
+      "article-title": "SH-BlockCC: a secure and efficient internet of things smart home architecture based on cloud computing and blockchain technology",
+      "volume": "15",
+      "author": "Singh",
+      "year": "2019",
+      "journal-title": "Int. J. Distrib. Sens. Netw."
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.cose.2022.102677_sbref0133",
+      "article-title": "Hard-coded credentials and web service in IoT: issues and challenges",
+      "volume": "2",
+      "author": "Singh Verma",
+      "year": "2019",
+      "journal-title": "Int. J. Comput. Intell. IoT"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0134",
+      "doi-asserted-by": "crossref",
+      "first-page": "1454",
+      "DOI": "10.1016/j.jclepro.2016.10.006",
+      "article-title": "A review of internet of things for smart home: challenges and solutions",
+      "volume": "140",
+      "author": "Stojkoska",
+      "year": "2017",
+      "journal-title": "J. Clean. Prod."
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0135",
+      "doi-asserted-by": "crossref",
+      "DOI": "10.1109/COMST.2019.2962586",
+      "article-title": "A survey on the internet of things (IoT) forensics: challenges, approaches and open issues",
+      "author": "Stoyanova",
+      "year": "2020",
+      "journal-title": "IEEE Commun. Surv. Tutor."
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0136",
+      "doi-asserted-by": "crossref",
+      "first-page": "465",
+      "DOI": "10.1016/j.procs.2018.08.198",
+      "article-title": "Design of smart home security system using object recognition and PIR sensor",
+      "volume": "135",
+      "author": "Surantha",
+      "year": "2018",
+      "journal-title": "Procedia Comput. Sci."
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0137",
+      "series-title": "2017 International Conference on Computer, Information and Telecommunication Systems (CITS)",
+      "first-page": "25",
+      "article-title": "An advanced internet of thing based security alert system for smart home",
+      "author": "Tanwar",
+      "year": "2017"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0138",
+      "doi-asserted-by": "crossref",
+      "first-page": "1040",
+      "DOI": "10.1016/j.future.2016.11.011",
+      "article-title": "Multi-layer cloud architectural model and ontology-based security service framework for IoT-based smart homes",
+      "volume": "78",
+      "author": "Tao",
+      "year": "2018",
+      "journal-title": "Future Gener. Comput. Syst."
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0139",
+      "series-title": "Technical Report",
+      "article-title": "OWASP Top 10 Internet of Things 2018",
+      "author": "Team",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0140",
+      "series-title": "2017 14th IEEE Annual Consumer Communications & Networking Conference (CCNC)",
+      "first-page": "480",
+      "article-title": "Evaluating the use of TLS and DTLS protocols in IoT middleware systems applied to E-health",
+      "author": "Tiburski",
+      "year": "2017"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0141",
+      "doi-asserted-by": "crossref",
+      "first-page": "144313",
+      "DOI": "10.1109/ACCESS.2021.3122009",
+      "article-title": "Big data-driven detection of false data injection attacks in smart meters",
+      "volume": "9",
+      "author": "Ünal",
+      "year": "2021",
+      "journal-title": "IEEE Access"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0142",
+      "series-title": "Technical Report",
+      "article-title": "2020 Unit 42 IoT threat report",
+      "author": "U. 42",
+      "year": "2020"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0143",
+      "series-title": "International Internet of Things Summit",
+      "first-page": "3",
+      "article-title": "Innovative TLS/DTLS security modules for IoT applications: concepts and experiments",
+      "author": "Urien",
+      "year": "2015"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0144",
+      "series-title": "Technical Report",
+      "article-title": "Mobile Security Index 2020 Report: Mobile Security is the Key to Unlocking the Potential of Your Cloud, Internet and IoT",
+      "author": "Verizon",
+      "year": "2020"
+    },
+    {
+      "issue": "11",
+      "key": "10.1016/j.cose.2022.102677_bib0145",
+      "doi-asserted-by": "crossref",
+      "first-page": "2381",
+      "DOI": "10.1109/JPROC.2013.2266858",
+      "article-title": "Wireless architectures for heterogeneous sensing in smart home applications: concepts and real implementation",
+      "volume": "101",
+      "author": "Viani",
+      "year": "2013",
+      "journal-title": "Proc. IEEE"
+    },
+    {
+      "issue": "3",
+      "key": "10.1016/j.cose.2022.102677_bib0146",
+      "first-page": "1",
+      "article-title": "Adversarial machine learning",
+      "volume": "12",
+      "author": "Vorobeychik",
+      "year": "2018",
+      "journal-title": "Synth. Lect. Artif. Intell.Mach. Learn."
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_sbref0147",
+      "series-title": "Technical Report",
+      "article-title": "Techwell",
+      "author": "Worst Passwords of 2018",
+      "year": "2020"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0148",
+      "series-title": "Better practices for IoT smart home security",
+      "author": "Wells",
+      "year": "2020"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0149",
+      "series-title": "Innovative Smart Grid Technologies-Asia (ISGT Asia), 2014 IEEE",
+      "first-page": "600",
+      "article-title": "A comparison of the popular home automation technologies",
+      "author": "Withanage",
+      "year": "2014"
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.cose.2022.102677_bib0150",
+      "doi-asserted-by": "crossref",
+      "first-page": "4490",
+      "DOI": "10.1109/TSG.2017.2661307",
+      "article-title": "Resonance attacks on load frequency control of smart grids",
+      "volume": "9",
+      "author": "Wu",
+      "year": "2017",
+      "journal-title": "IEEE Trans. Smart Grid"
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.cose.2022.102677_bib0151",
+      "doi-asserted-by": "crossref",
+      "first-page": "124",
+      "DOI": "10.1109/MSP.2010.938757",
+      "article-title": "Clock synchronization of wireless sensor networks",
+      "volume": "28",
+      "author": "Wu",
+      "year": "2010",
+      "journal-title": "IEEE Signal Process. Mag."
+    },
+    {
+      "issue": "6",
+      "key": "10.1016/j.cose.2022.102677_bib0152",
+      "doi-asserted-by": "crossref",
+      "first-page": "1359",
+      "DOI": "10.1109/TMM.2018.2879750",
+      "article-title": "Auxiliary classifier generative adversarial network with soft labels in imbalanced acoustic event detection",
+      "volume": "21",
+      "author": "Xia",
+      "year": "2018",
+      "journal-title": "IEEE Trans. Multimedia"
+    },
+    {
+      "issue": "5",
+      "key": "10.1016/j.cose.2022.102677_bib0153",
+      "doi-asserted-by": "crossref",
+      "first-page": "116",
+      "DOI": "10.1109/MCOM.2016.7470945",
+      "article-title": "Toward software defined smart home",
+      "volume": "54",
+      "author": "Xu",
+      "year": "2016",
+      "journal-title": "IEEE Commun. Mag."
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0154",
+      "series-title": "2018 IEEE 24th International Conference on Parallel and Distributed Systems (ICPADS)",
+      "first-page": "1004",
+      "article-title": "Building an Ethereum-based decentralized smart home system",
+      "author": "Xu",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0155",
+      "series-title": "Proceedings of the 2016 Network and Distributed Systems Symposium",
+      "article-title": "Automatically evading classifiers",
+      "volume": "vol. 10",
+      "author": "Xu",
+      "year": "2016"
+    },
+    {
+      "issue": "4",
+      "key": "10.1016/j.cose.2022.102677_bib0156",
+      "doi-asserted-by": "crossref",
+      "first-page": "2521",
+      "DOI": "10.1109/JIOT.2019.2946214",
+      "article-title": "Security and privacy of smart home systems based on the internet of things and stereo matching algorithms",
+      "volume": "7",
+      "author": "Yang",
+      "year": "2019",
+      "journal-title": "IEEE Internet Things J."
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0157",
+      "series-title": "ICC 2020 IEEE International Conference on Communications (ICC)",
+      "first-page": "1",
+      "article-title": "Intrusion detection for smart home security based on data augmentation with edge computing",
+      "author": "Yuan",
+      "year": "2020"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0158",
+      "doi-asserted-by": "crossref",
+      "first-page": "23817",
+      "DOI": "10.1109/ACCESS.2020.2968045",
+      "article-title": "Harnessing artificial intelligence capabilities to improve cybersecurity",
+      "volume": "8",
+      "author": "Zeadally",
+      "year": "2020",
+      "journal-title": "IEEE Access"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0159",
+      "doi-asserted-by": "crossref",
+      "first-page": "100075",
+      "DOI": "10.1016/j.iot.2019.100075",
+      "article-title": "Cryptographic technologies and protocol standards for internet of things",
+      "volume": "14",
+      "author": "Zeadally",
+      "year": "2021",
+      "journal-title": "Internet of Things"
+    },
+    {
+      "issue": "1",
+      "key": "10.1016/j.cose.2022.102677_bib0160",
+      "doi-asserted-by": "crossref",
+      "first-page": "23",
+      "DOI": "10.1007/s11277-012-0939-1",
+      "article-title": "Towards privacy protection in smart grid",
+      "volume": "73",
+      "author": "Zeadally",
+      "year": "2013",
+      "journal-title": "Wirel. Pers. Commun."
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0161",
+      "series-title": "28th {USENIX} Security Symposium ({USENIX} Security 19)",
+      "first-page": "159",
+      "article-title": "Understanding and improving security and privacy in multi-user smart homes: a design exploration and in-home user study",
+      "author": "Zeng",
+      "year": "2019"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0162",
+      "series-title": "2018 IEEE International Conference on Internet of Things (iThings) and IEEE Green Computing and Communications (GreenCom) and IEEE Cyber, Physical and Social Computing (CPSCom) and IEEE Smart Data (SmartData)",
+      "first-page": "81",
+      "article-title": "Improving IoT services in smart-home using blockchain smart contract",
+      "author": "Zhou",
+      "year": "2018"
+    },
+    {
+      "key": "10.1016/j.cose.2022.102677_bib0163",
+      "series-title": "Technical Report",
+      "article-title": "IoT Devices are Hard to Patch: Here’s Why–and How to Deal with Security",
+      "author": "Zou",
+      "year": "2019"
+    }
+  ],
+  "container-title": [
+    "Computers &amp; Security"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S016740482200075X?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://api.elsevier.com/content/article/PII:S016740482200075X?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2025,
+        9,
+        28
+      ]
+    ],
+    "date-time": "2025-09-28T19:13:58Z",
+    "timestamp": 1759086838000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S016740482200075X"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2022,
+        6
+      ]
+    ]
+  },
+  "references-count": 163,
+  "alternative-id": [
+    "S016740482200075X"
+  ],
+  "URL": "https://doi.org/10.1016/j.cose.2022.102677",
+  "relation": {},
+  "ISSN": [
+    "0167-4048"
+  ],
+  "issn-type": [
+    {
+      "value": "0167-4048",
+      "type": "print"
+    }
+  ],
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2022,
+        6
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "Elsevier",
+      "name": "publisher",
+      "label": "This article is maintained by"
+    },
+    {
+      "value": "Survey on smart homes: Vulnerabilities, risks, and countermeasures",
+      "name": "articletitle",
+      "label": "Article Title"
+    },
+    {
+      "value": "Computers & Security",
+      "name": "journaltitle",
+      "label": "Journal Title"
+    },
+    {
+      "value": "https://doi.org/10.1016/j.cose.2022.102677",
+      "name": "articlelink",
+      "label": "CrossRef DOI link to publisher maintained version"
+    },
+    {
+      "value": "article",
+      "name": "content_type",
+      "label": "Content Type"
+    },
+    {
+      "value": "© 2022 Elsevier Ltd. All rights reserved.",
+      "name": "copyright",
+      "label": "Copyright"
+    }
+  ],
+  "article-number": "102677"
+}

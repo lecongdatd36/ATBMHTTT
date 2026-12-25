@@ -1,0 +1,15 @@
+{
+  "tan_cong": "A3 - Evasion",
+  "bat_dau": "2019-01-01 15:00:00+00:00",
+  "ket_thuc": "2019-01-01 20:00:00+00:00",
+  "thoi_luong_gio": 5,
+  "so_moc_gia_bi_sua": 10,
+  "he_so_nhan_gia_gia_dinh": 3.0,
+  "tham_so_mo_hinh_khong_doi": [
+    21.476698300952993,
+    0.005382284020623898
+  ],
+  "sai_lech_trung_binh_trong_tan_cong": 0.23607020651497662,
+  "sai_lech_lon_nhat": 0.32687687314053093,
+  "sai_lech_sau_tan_cong": 0.0
+}

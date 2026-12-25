@@ -1,0 +1,159 @@
+profile?” takes the user to an additional page (see Fig. 3c), which dis­
+plays (clockwise from the top left) (i) the set of prior user inputs as data 
+points on a temperature vs. price chart; (ii) the mean vector and 99% 
+confidence interval of the Bayesian linear regression model after those 
+prior user inputs; (iii) the same chart as in Fig. 3b but with the addition 
+of the 99% confidence interval; and (iv) the same chart as in Fig. 3a but 
+with prices taken from a selected day rather than a selected time slot. All 
+four charts can be controlled using the buttons located at the bottom of 
+the page. Selecting the forward and next buttons labelled Inputs allows 
+users to inspect any prior AI model up to the last profile reset. Selecting 
+the forward and next buttons labelled Day allows users to inspect the 
+predicted target temperature schedule for that day if the profile were 
+active for the entire day.
+Finally, under the notifications tab (see Fig. 3d), the user can view 
+their own temperature inputs and the decisions the AI has taken for each 
+thirty-minute slot based on the price applying to that slot. Specifically, 
+for each AI decision, the notification provides a summary of the decision 
+that includes the preferred and target temperatures (in degrees ◦C), the 
+price sensitivity (displayed as “very low” to “very high”, mapping to the 
+six sections of the gauge), and the energy price that was considered.
+4. Cybersecurity in the context of squid
+4.1. Integrity cyber-attack types presenting in Squid
+Three integrity cyber-attacks were possible to trigger in Squid, which 
+interfered with the functioning of its AI, specifically with the aim to 
+emulate lowering the target temperatures. We chose integrity attacks 
+because they lead to impact that is directly observable by the partici­
+pants. In contrast, an availability attack, that makes the system inac­
+cessible, would have been indistinguishable to normal service 
+downtime, and a privacy attack would have left no trace that would be 
+observed by a non-expert user. Following the standard classification of 
+AI attacks on poisoning and evasion (Pitropakis et al., 2019), we chose 
+one poisoning integrity attack where it is the model that is targeted, and 
+one evasion integrity attack where it is the input data that is targeted. 
+For the poisoning attack, we also developed a variation that would be 
+harder to detect. We kept the total number of attack types to three to stay 
+within the timeframe constraints of the field study, while still covering 
+both categories of AI attacks and allowing for attacks of different 
+complexity.
+The simple AI poisoning attack, hereon Attack 1 (A1), involved the 
+input of multiple false temperature data with unrealistically low values 
+(between 7.5 and 10C) over a period of 20 min (two entries per minute), 
+which heavily modified the AI model towards an extremely low 
+preferred temperature and pushed the sensitivity to price outside its 
+usual range. These target temperature entries became part of the user’s 
+active heating profile such that Squid began to heat the radiator ac­
+cording to this new (poisoned) data. The complex AI poisoning attack, 
+or Attack 2 (A2) was a variation of A1. It involved the input of false 
+temperature data reducing the target temperatures, which were entered 
+into the system over an hour, becoming part of user’s active heating 
+profile. However, this attack also deleted the logs associated with the 
+false temperature data entries. Attack 3 (A3) was an evasion attack that 
+involved the manipulation of the price data that was used by the Squid 
+AI model to regulate the temperature, mimicking an attack to Squid’s 
+headquarters. Squid was thus using the wrong price data and subse­
+quently calculated the temperature incorrectly. The attack was 
+restricted to a period of five hours, after which the price data was 
+restored to its original, correct state.
+A1 and A2 had an enduring effect on one of Squid’s heating profiles, 
+which continued to affect the heating in the room unless the user acted 
+to address the attack and were thus more persistent compared to A3 
+which lasted for a fixed period. The sensory experience of A3 thus 
+depended on household occupants being present in the home when it 
+happened. Table 2 summarises the characteristics of the three attacks.
+4.2. Cybersecurity indicators, diagnosis, and actions
+A key challenge in supporting users to mitigate a cyber-attack are the 
+range of possible attack types that could affect technology in different 
+ways with each requiring a possibly different response. Informed by 
+previous research highlighting the importance of incorporating clear 
+indicators and meaningful actions in the design of smart technology (see 
+design principles under 2.2), Squid and its explainable AI features were 
+used to support users to notice, diagnose, and act on each attack.
+As Table 2 illustrates, with regards to indicators, during A1, it was 
+possible to observe the new entries introduced by the attack within 
+Squid’s notification log. The introduction of extremely low temperatures 
+also affected Squid’s gauge which now pointed to a red section and thus 
+indicated price sensitivity that is outside the reasonable range. A2 was 
+expressed within Squid in an identical way except for the notification log. 
+Looking at the logs, it was possible to observe unusually low tempera­
+tures, but it was harder to spot the attack since the excess false inputs 
+had been deleted. Finally, during A3, since the AI model was not 
+affected, the gauge remained in its usual position. If the user scrolled 
+through the notification logs, they might notice the unusually high prices 
+associated with the attack. Moreover, in enabling the user to interact 
+with the historical models and its future predictions, it was possible to 
+observe the price peak introduced by this attack in the ‘want to know 
+more about your profiles’ chart. Fig. 4 presents how these indicators 
+appeared to Squid’s users. We note, that in addition to the indicators 
+present in web application, during A1 and A2, the smart valve was 
+activated to open/close more frequently than the change of the energy 
+tariff, introducing a recurring buzzing sound for the duration of the 
+attack.
+In response to these attacks, users were provided with specific ac­
+tions. A1 and A2 were mitigated by resetting the poisoned heating 
+Table 2 
+Attack summary.
+Attacks
+Indicators
+Mitigation
+Persistence
+Attack 1 
+(A1)
+• Low temperature values in 
+the log registered during the 
+attack, and after the attack 
+(when the heating profile is 
+active) – visual (Fig 3d)
+• Excess logs added during the 
+attack – visual (Fig 3d)
+• Gauge pointed to the red 
+section – visual (Fig 3b)
+• Valve buzzes more 
+frequently during the attack 
+– auditory
+• Room gets colder - sensory
+Reset 
+profile
+Heating profile 
+affected until action 
+taken
+Attack 2 
+(A2)
+• Low temperature values in 
+the log registered during the 
+attack, and after the attack 
+(when the heating profile is 
+active) – visual (Fig 3d)
+• Gauge pointed to the red 
+section – visual (Fig 3b)
+• Valve buzzes more 
+frequently during the attack 
+– auditory
+• Room gets colder - sensory
+Reset 
+profile
+Heating profile 
+affected until action 
+taken
+Attack 3 
+(A3)
+• High price values and low 
+temperature values in the 
+log registered during the 
+attack – visual (Fig 3d)
+• AI interaction graph 
+allowing users to view the 
+model’s behaviour 
+historically, on the day and 
+its future predictions – visual 
+(Fig 3c)
+• Room gets colder while 
+attack is active - sensory
+Set to 
+manual
+Heating profile is 
+affected for the 5-hour 
+duration of the attack
+A. Vasalou et al.                                                                                                                                                                                                                                
+Computers & Security 148 (2025) 104112 
+6 

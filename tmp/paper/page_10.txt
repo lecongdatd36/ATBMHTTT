@@ -1,0 +1,61 @@
+• Logs from profile resets, changes to manual mode, and temper­
+ature inputs added by users alongside their timestamps.
+In addition to the data recorded during the one-month period, an 
+exit interview was carried out. The interview started by exploring the 
+indicators participants generally relied on to notice an attack, their 
+responsiveness to remediating the attack, which features they used and 
+why, and how the helper tool was used during the four-week period. 
+Following these general questions, the researcher introduced two diary 
+entries participants had created. The entries were selected to reflect 
+different experiences with the attacks, including challenges participants 
+had faced. Each diary entry was discussed with participants to ensure 
+the nuances and complexities of noticing and diagnosing the cyber- 
+attacks were reflected in the collected data. Having discussed partici­
+pants’ actual experiences, the researchers presented the three attack 
+types that had occurred with the aid of a visual sheet, the sensory, 
+auditory, and visual indicators associated with each attack, and the 
+actions required to mitigate it (as detailed in 4.2). This allowed partic­
+ipants to reflect on which integrity attacks they had experienced and 
+ease-difficulty in doing so.
+In total, 20 interviews were carried out across the two visits reported 
+here, the pre-study interview lasted an average of 56 min, and the exit 
+interview was an average of 63 min. All interviews were audio-recorded, 
+anonymised and transcribed.
+5.5. Data analysis
+Thematic analysis was carried out on the exit household interview 
+and the fieldnotes collected during the intervention. The first author, 
+who had coordinated the data collection during the fieldwork and was 
+familiar with the households, drew on the data to develop descriptive 
+summaries for each household that documented their interaction with 
+the intervention. The summaries were shared with the broader team of 
+five researchers involved in the data collection to ensure contextual 
+information was not missed. This step supported the second author, who 
+had not been involved in the data collection, in the process of famil­
+iarising herself with the data whilst also ensuring that any relevant in­
+sights from the data collection process were recorded. Following this 
+initial step, the same author carried out thematic analysis using NVivo. 
+For RQs 1 and 2, a deductive approach was taken where we developed 
+codes that aligned with the RQs. For RQ1, we coded the reasons par­
+ticipants offered for why specific integrity attack types were easy, or 
+more challenging, to spot with reference to the indicators that helped 
+them. For RQ2, the codes focused on households’ reported interactions 
+with Squid and the helper tool. Self-reports on what Squid features were 
+used to diagnose/act during an attack were classified deductively by 
+feature type. Following this, we also inductively analysed the same data 
+using an open coding approach to identify households’ interaction 
+patterns, the reasons behind these patterns, and everyday factors re­
+ported that shaped how they used Squid. For RQ3, we followed an 
+inductive coding approach on the same data, which explored the chal­
+lenges participants encountered with identifying and remediating the 
+attacks in the context of Squid’s design. These initial codes were 
+collaboratively discussed between the first two authors which led to 
+clarifications and refinements of the codes leading to further sub- 
+themes.
+In addition to this thematic analysis, an analysis was carried out on 
+the log data, which was visualised in Tableau. The first figure (Fig. 6) 
+visualised whether participants spotted the different types of attacks 
+over the one-month period, whilst also revealing when participants 
+Fig. 6. Overview of identified attacks (RQ1), use of helper tool to diagnose the attack and successful resolution of the attack (RQ2).
+A. Vasalou et al.                                                                                                                                                                                                                                
+Computers & Security 148 (2025) 104112 
+10 

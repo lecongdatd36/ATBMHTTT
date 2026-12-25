@@ -1,0 +1,41 @@
+{
+  "Profile_1": {
+    "observations": []
+  },
+  "Profile_2": {
+    "observations": [
+      {
+        "price": 12.0,
+        "temperature": 22.0
+      },
+      {
+        "price": 14.7,
+        "temperature": 23.0
+      }
+    ]
+  },
+  "Profile_3": {
+    "observations": [
+      {
+        "price": 8.0,
+        "temperature": 21.0
+      }
+    ]
+  },
+  "Profile_4": {
+    "observations": [
+      {
+        "price": 15.0,
+        "temperature": 22.5
+      }
+    ]
+  },
+  "Profile_5": {
+    "observations": [
+      {
+        "price": 9.0,
+        "temperature": 20.5
+      }
+    ]
+  }
+}

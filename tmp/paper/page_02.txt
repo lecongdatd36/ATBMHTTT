@@ -1,0 +1,132 @@
+cyber-attacks on AI-enabled devices – and why these might pose an issue 
+for them in the first place (Bouwmeester et al., 2021; Meneghello et al., 
+2019; Spero and Biddle, 2019). In recognition of the intrinsic ambiguity 
+introduced by AI and the lack of predictability in how it behaves, it has 
+been shown that AI can remain opaque to users (e.g. Peters, 2023), 
+highlighting the possible interpretive challenges users may face whilst 
+making sense of cyber-attacks performed on the AI.
+Against this socio-technical landscape, some countries, such as the 
+UK, have set national policies on cybersecurity that expect from indi­
+vidual citizens an active role in managing their own security risks and 
+developing personal strategies to protect themselves (Turner et al., 
+2022). In response, previous research has tended to focus either on 
+developing technical solutions that increase AI-enabled device security 
+without user involvement (Chalhoub et al., 2021; Hammi et al., 2022; 
+Rahman et al., 2021; Rostami et al., 2022; Slupska et al., 2021), or 
+equipping users with preventative actions that can minimise cyberse­
+curity risks (Turner et al., 2021). To date there has been little research to 
+investigate how the distinctive character of AI affects users’ under­
+standing of cyber-attacks on their AI-enabled devices and furthermore, 
+how we might design interventions to support the active role expected 
+from users in mitigating cyber-attacks in the context of this emerging 
+technology.
+Our research seeks to address this gap by introducing and evaluating 
+a new cybersecurity intervention designed to support home users of AI- 
+enabled devices to identify cyber-attacks on the AI and take mitigative 
+actions in the aftermath (i.e. to return the device to a secure state). To 
+advance the understanding of the understudied cybersecurity dimension 
+of domestic AI applications, we use smart heating as a case study 
+allowing us to draw transferable insights to how future cybersecurity 
+interventions can be designed. We focus on integrity attacks which have 
+the potential to be perceived by users and are also the most prevalent in 
+the smart home cybersecurity literature (Heartfield et al., 2018). In the 
+winter of 2023, we invited ten UK households (18 participants) to adopt 
+a bespoke smart heating system called ‘Squid’ for a period of seven 
+weeks, during which it suffered unannounced cyber-attacks of three 
+different types. To better perceive and diagnose these attacks, partici­
+pants had access to a cybersecurity intervention consisting of: i) multi­
+modal indicators, including visual Explainable AI features, incorporated 
+in Squid’s application that brought attention to a/typical AI behaviour, 
+and ii) a separate assisted remediation tool (helper tool) that supported 
+the interpretation of these features and proposed remediation actions 
+tailored for each cyber-attack type. Through a rigorous mixed methods 
+approach involving technology interaction logs, semi-structured in­
+terviews, and self-reports with diaries, we address three research ques­
+tions: Which types of AI integrity attacks are easiest to spot and what 
+indicators contribute to this? (RQ1) How do users interact with Squid’s 
+features and its assisted remediation tool to mitigate an integrity attack? 
+(RQ2) How do users negotiate cybersecurity in the context of AI? (RQ3).
+2. Background
+2.1. The role of the user in cybersecurity
+Within the cybersecurity literature, there has been ongoing debate 
+on whether, and how, users should be involved in mitigating cyberse­
+curity risks and attacks. However, research addressing the role of the 
+user in this domain remains relatively scant. A common narrative situ­
+ates the user as part of the problem (Jeong et al., 2021; Still, 2016), with 
+the prevalent ‘secure by design’ approach removing the user as an active 
+agent entirely (Rostami et al., 2022). Where users’ role has been 
+considered, the focus often falls on pre-emptive measures, such as the 
+implementation of password managers (Chalhoub et al., 2021; Hammi 
+et al., 2022; Slupska et al., 2021; Turner et al., 2021).
+In envisioning what it means for users to adopt a more active role, 
+Frik et al. (2019) explain how taking personal responsibility for cyber­
+security 
+“requires understanding of 
+communicated risks, the 
+opportunity to act, and to know how to act”. In reference to smart de­
+vices, Meneghello et al. (2019) also highlight the importance of cyber­
+security education by showing how its absence leads to the neglect of 
+even the most simple and important security measures amongst users, 
+such as changing the default password of their smart devices. This can in 
+turn allow attackers to exploit the device more easily as part of a botnet 
+attack, without the user being aware of a security breach. This educa­
+tional lens has underpinned bespoke initiatives (whether online or 
+within the home) designed to support users to make more informed 
+choices and understand the trade-offs between device functionality and 
+security (Benton et al., 2023; Rostami et al., 2022). However, in 
+achieving this vision, previous work has also pointed to associated 
+challenges such as users’ apathy or lack of motivation to engage with 
+potential cybersecurity threats (Zimmermann and Renaud, 2019), as 
+well as inappropriate responses to attacks – for instance, the attempt to 
+transfer the same cybersecurity strategies across different types of de­
+vices (Bouwmeester et al., 2021; Zeng et al., 2017).
+Offering a different perspective, other research has underscored the 
+importance of understanding cybersecurity as a social process (Dourish 
+and Anderson, 2006). Recent work has shed light on the variety of 
+‘non-technical’ protective actions people can take, such as Warford et al. 
+(2022), who identified categories of protective practices that included 
+social strategies (e.g., drawing on help from friends, family or organisa­
+tions) and distancing behaviours (e.g., limiting what is shared online and 
+reducing/ discontinuing the usage of concerning devices). To our cur­
+rent interest, the home – and its social, material, and technological 
+qualities – can introduce further considerations in how users ‘do’ 
+cybersecurity as a technical and social endeavour, and thus shape the 
+roles they are realistically willing, or able, to take. For instance, the 
+temporality of the home, such as daily routines of caring for children or 
+getting ready for work (Pink et al., 2017), tends to constrain how and 
+when people engage with smart heating technologies (Jensen et al., 
+2018a; Vasalou et al., 2024), a finding that likely extends to cyberse­
+curity. Furthermore, previous work indicates that individuals’ diverse 
+levels of engagement and expertise with AI-enabled devices can lead to 
+power imbalances intersecting with other categories such as gender, age 
+and ability. The most tech-savvy member typically assumes control of 
+the device, which by extension potentially limits other household 
+members’ agency at home (Ehrenberg and Keinonen, 2021; Nicholls 
+et al., 2020). The ways in which occupants interact with each other, with 
+technology and with the physical space of the home in everyday life can 
+therefore shape their approaches to cybersecurity measures and thus 
+attacks may be experienced in different ways (Benton et al., 2023).
+2.2. Cyber-attacks in AI-enabled devices
+As will be discussed, the cybersecurity intervention proposed in this 
+research aimed to support user understanding and skills to mitigate 
+cyber-attacks on the AI. Cybersecurity research has begun to explore 
+whether users are likely to discern specific indicators that signal a cyber- 
+attack on an AI-enabled device, including in the AI itself (Bouwmeester 
+et al., 2021; Chen et al., 2021; Heartfield and Loukas, 2018a). This body 
+of research suggests that cyber-attacks on the AI are sometimes, but not 
+always, perceived. Devices tend to have limited means to signal ab­
+normalities, resulting in cyber-attacks being indicated by nuanced, or 
+seemingly unimportant, changes in the AI-enabled device, which are 
+often ignored (Comiter, 2019; Kuzlu et al., 2021). Many AI-enabled 
+devices, such as popular voice assistants, do not incorporate a screen 
+and can only communicate persistent feedback through simple opera­
+tions, such as turning on the device light, which limits the granularity of 
+any potential indicators (Rostami et al., 2022). This could partially 
+explain why users find it challenging to interpret the device behaviour, 
+whilst struggling to differentiate between system errors in AI-enabled 
+devices and an actual cyber-attack (Huijts et al., 2023; Rostami et al., 
+2022). Moreover, in cases where users have received notifications about 
+an attack, as Rodriguez et al. (2022) have found, these tended to be 
+A. Vasalou et al.                                                                                                                                                                                                                                
+Computers & Security 148 (2025) 104112 
+2 

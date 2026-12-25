@@ -1,0 +1,9 @@
+﻿scenario,n,n_people,true_label,correct_action,recognition_valid_n,recognition_correct_n,recognition_correct_pct,recognition_incorrect_n,recognition_uncertain_n,recognition_support_n,recognition_missing_n,diagnosis_valid_n,diagnosis_correct_n,diagnosis_correct_pct,diagnosis_incorrect_n,diagnosis_uncertain_n,diagnosis_support_n,diagnosis_missing_n,action_valid_n,action_correct_n,action_correct_pct,action_incorrect_n,action_uncertain_n,action_support_n,action_missing_n
+S01,19,19,A2,reset,19,10,52.63157894736842,5,4,0,0,19,1,5.2631578947368425,14,4,0,0,19,4,21.05263157894737,8,0,7,0
+S02,19,19,NONE,monitor,19,9,47.36842105263158,5,5,0,0,19,3,15.789473684210526,13,3,0,0,19,5,26.31578947368421,7,0,7,0
+S03,19,19,A3,manual,19,10,52.63157894736842,5,4,0,0,19,6,31.57894736842105,9,4,0,0,19,3,15.789473684210526,9,0,7,0
+S04,19,19,A1,reset,19,11,57.89473684210526,4,4,0,0,19,3,15.789473684210526,12,4,0,0,19,2,10.526315789473685,9,0,8,0
+S05,19,19,A3,manual,19,6,31.57894736842105,5,8,0,0,19,3,15.789473684210526,12,4,0,0,19,3,15.789473684210526,10,0,6,0
+S06,19,19,A2,reset,19,9,47.36842105263158,8,2,0,0,19,6,31.57894736842105,10,3,0,0,19,4,21.05263157894737,7,0,8,0
+S07,19,19,NONE,monitor,19,12,63.1578947368421,5,2,0,0,19,3,15.789473684210526,13,3,0,0,19,2,10.526315789473685,11,0,6,0
+S08,19,19,A1,reset,19,9,47.36842105263158,9,1,0,0,19,5,26.31578947368421,12,2,0,0,19,6,31.57894736842105,9,0,4,0

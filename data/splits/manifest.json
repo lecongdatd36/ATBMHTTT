@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "source": "D:\\GK_ATBMHT\\data\\processed\\octopus_london_2019.csv",
+  "source_sha256": "b9f97b47d2e8691250950dd5c3293616c9619433bdee32d72ffca46a77dc81ea",
+  "strategy": "chronological_whole_UTC_days",
+  "timezone": "UTC",
+  "requested_ratios": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15000000000000005
+  },
+  "rounding": "floor cumulative day boundaries; remainder goes to test",
+  "total_rows": 17520,
+  "total_days": 365,
+  "price_ref_train": 9.177,
+  "splits": {
+    "train": {
+      "file": "train.csv",
+      "rows": 12240,
+      "days": 255,
+      "row_fraction": 0.6986301369863014,
+      "start": "2019-01-01T00:00:00+00:00",
+      "end": "2019-09-12T23:30:00+00:00",
+      "sha256": "e762a5b1e2ab2db44cc7b06217d7b491aa3f18e9ef15aa81a36ad134f9a247f0"
+    },
+    "validation": {
+      "file": "validation.csv",
+      "rows": 2640,
+      "days": 55,
+      "row_fraction": 0.1506849315068493,
+      "start": "2019-09-13T00:00:00+00:00",
+      "end": "2019-11-06T23:30:00+00:00",
+      "sha256": "1ac928e8fe63f6df508b21ca6c0bcb6e1357aed874c9d2de160ec4fa54356928"
+    },
+    "test": {
+      "file": "test.csv",
+      "rows": 2640,
+      "days": 55,
+      "row_fraction": 0.1506849315068493,
+      "start": "2019-11-07T00:00:00+00:00",
+      "end": "2019-12-31T23:30:00+00:00",
+      "sha256": "577a95c989c692b55278bbf50257d44e69c548d9b3f633fff47e351e1dc0903e"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+﻿left,right,metric,n_seeds,difference,ci_low,ci_high
+full,no_checkpoint,detected,100,0.5,0.5,0.5
+full,no_checkpoint,recovered,100,0.745,0.7375,0.75
+full,no_checkpoint,mae_after_c,100,-4.262602431101702,-4.532228072273871,-3.9882997082725886
+full,no_price_reference,detected,100,0.25,0.25,0.25
+full,no_price_reference,recovered,100,0.245,0.2375,0.25
+full,no_price_reference,mae_after_c,100,-0.45991501567651,-0.5353327731905921,-0.38766080691604476

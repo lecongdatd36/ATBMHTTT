@@ -1,0 +1,1293 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        12
+      ]
+    ],
+    "date-time": "2026-12-12T16:47:24Z",
+    "timestamp": 1797094044775,
+    "version": "4.11.3"
+  },
+  "publisher-location": "New York, NY, USA",
+  "reference-count": 187,
+  "publisher": "ACM",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2018,
+            4,
+            21
+          ]
+        ],
+        "date-time": "2018-04-21T00:00:00Z",
+        "timestamp": 1524268800000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://www.acm.org/publications/policies/copyright_policy#Background"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "dl.acm.org"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [],
+  "published-print": {
+    "date-parts": [
+      [
+        2018,
+        4,
+        21
+      ]
+    ]
+  },
+  "DOI": "10.1145/3173574.3174156",
+  "type": "proceedings-article",
+  "created": {
+    "date-parts": [
+      [
+        2018,
+        4,
+        20
+      ]
+    ],
+    "date-time": "2018-04-20T11:38:35Z",
+    "timestamp": 1524224315000
+  },
+  "page": "1-18",
+  "update-policy": "https://doi.org/10.1145/crossmark-policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 592,
+  "title": [
+    "Trends and Trajectories for Explainable, Accountable and Intelligible Systems"
+  ],
+  "prefix": "10.1145",
+  "author": [
+    {
+      "given": "Ashraf",
+      "family": "Abdul",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "National University of Singapore, Singapore, Singapore"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Jo",
+      "family": "Vermeulen",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Aarhus University, Aarhus, Denmark"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Danding",
+      "family": "Wang",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "National University of Singapore, Singapore, Singapore"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Brian Y.",
+      "family": "Lim",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "National University of Singapore, Singapore, Singapore"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Mohan",
+      "family": "Kankanhalli",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "National University of Singapore, Singapore, Singapore"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "320",
+  "published-online": {
+    "date-parts": [
+      [
+        2018,
+        4,
+        21
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "e_1_3_2_2_1_1",
+      "volume-title": "Workshop on Explainable AI (XAI). IJCAI",
+      "author": "Aha D. W.",
+      "year": "2017",
+      "unstructured": "Aha, D. W., Darrell, T., Pazzani, M., Reid, D., Sam-mut, C.,&Stone, P. (2017). Workshop on Explainable AI (XAI). IJCAI 2017."
+    },
+    {
+      "key": "e_1_3_2_2_2_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2943770"
+    },
+    {
+      "key": "e_1_3_2_2_3_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/2004102.2004117"
+    },
+    {
+      "key": "e_1_3_2_2_4_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1037/0003-066X.51.4.355"
+    },
+    {
+      "key": "e_1_3_2_2_5_1",
+      "volume-title": "Cognitive tutors: Lessons learned. The journal of the learning sciences, 4(2), 167--207",
+      "author": "Anderson J. R.",
+      "year": "1995",
+      "unstructured": "Anderson, J. R., Corbett, A. T., Koedinger, K. R.,&Pelletier, R. (1995). Cognitive tutors: Lessons learned. The journal of the learning sciences, 4(2), 167--207."
+    },
+    {
+      "key": "e_1_3_2_2_6_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/0950-7051(96)81920-4"
+    },
+    {
+      "key": "e_1_3_2_2_7_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1085777.1085780"
+    },
+    {
+      "key": "e_1_3_2_2_8_1",
+      "volume-title": "International Conference on Pervasive Compu-ting (pp. 55--72)",
+      "author": "Assad M.",
+      "year": "2007",
+      "unstructured": "Assad, M., Carmichael, D. J., Kay, J.,&Kummerfeld, B. (2007, May). PersonisAD: Distributed, active, scru-table model framework for context-aware services. In International Conference on Pervasive Compu-ting (pp. 55--72). Springer, Berlin, Heidelberg."
+    },
+    {
+      "key": "e_1_3_2_2_9_1",
+      "unstructured": "Barocas S. Friedler S. Hardt M. Kroll J. Venka-tasubramanian S. &Wallach H. The FAT-ML work-shop series on Fairness Accountability and Trans-parency in Machine Learning. Accessed on 2017-09-09. http://www.fatml.org/"
+    },
+    {
+      "key": "e_1_3_2_2_10_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2071536.2071541"
+    },
+    {
+      "key": "e_1_3_2_2_11_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1609/icwsm.v3i1.13937"
+    },
+    {
+      "key": "e_1_3_2_2_12_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1449715.1449724"
+    },
+    {
+      "key": "e_1_3_2_2_13_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1207/S15327051HCI16234_05"
+    },
+    {
+      "key": "e_1_3_2_2_14_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/503376.503450"
+    },
+    {
+      "key": "e_1_3_2_2_15_1",
+      "volume-title": "IJCAI-17 Workshop on Explainable AI (XAI) (p. 8).",
+      "author": "Biran O.",
+      "year": "2017",
+      "unstructured": "Biran, O.,&Cotton, C. (2017). Explanation and justi-fication in machine learning: A survey. In IJCAI-17 Workshop on Explainable AI (XAI) (p. 8)."
+    },
+    {
+      "key": "e_1_3_2_2_16_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/944919.944937"
+    },
+    {
+      "key": "e_1_3_2_2_17_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1088/1742-5468/2008/10/P10008"
+    },
+    {
+      "key": "e_1_3_2_2_18_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2632048.2632106"
+    },
+    {
+      "key": "e_1_3_2_2_19_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICHI.2015.26"
+    },
+    {
+      "key": "e_1_3_2_2_20_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1177/053901883022002003"
+    },
+    {
+      "key": "e_1_3_2_2_21_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/300679"
+    },
+    {
+      "key": "e_1_3_2_2_22_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2783258.2788613"
+    },
+    {
+      "key": "e_1_3_2_2_23_1",
+      "volume-title": "Workshop at the crossroads: The interaction of HCI and systems issues in UbiComp (Vol. 8).",
+      "author": "Chalmers M.",
+      "year": "2003",
+      "unstructured": "Chalmers, M.,&MacColl, I. (2003, October). Seam-ful and seamless design in ubiquitous computing. In Workshop at the crossroads: The interaction of HCI and systems issues in UbiComp (Vol. 8)."
+    },
+    {
+      "key": "e_1_3_2_2_24_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1978942.1978967"
+    },
+    {
+      "key": "e_1_3_2_2_25_1",
+      "volume-title": "Proceedings of the ACM SIGKDD Workshop on Interactive Data Exploration and Analytics. In ACM SIGKDD 2016 Full-day Workshop on Interactive Data Exploration and Ana-lytics. IDEA'16.",
+      "author": "Chau P.",
+      "year": "2016",
+      "unstructured": "Chau, P., Vreeken, J., van Leeuwen, M., Shahaf, D.,&Faloutsos, C. (2016). Proceedings of the ACM SIGKDD Workshop on Interactive Data Exploration and Analytics. In ACM SIGKDD 2016 Full-day Workshop on Interactive Data Exploration and Ana-lytics. IDEA'16."
+    },
+    {
+      "key": "e_1_3_2_2_26_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s11257-005-1269-8"
+    },
+    {
+      "key": "e_1_3_2_2_27_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2597768"
+    },
+    {
+      "key": "e_1_3_2_2_28_1",
+      "volume-title": "Illuminating the path: The research and development agenda for vis-ual analytics",
+      "author": "Cook K. A.",
+      "year": "2005",
+      "unstructured": "Cook, K. A.,&Thomas, J. J. (2005). Illuminating the path: The research and development agenda for vis-ual analytics."
+    },
+    {
+      "key": "e_1_3_2_2_29_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3097983.3098095"
+    },
+    {
+      "key": "e_1_3_2_2_30_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2556288.2557167"
+    },
+    {
+      "key": "e_1_3_2_2_31_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/292838.292845"
+    },
+    {
+      "key": "e_1_3_2_2_32_1",
+      "volume-title": "International Workshop on Task Models and Diagrams for User Interface Design (pp. 1--15)",
+      "author": "Coutaz J.",
+      "year": "2006",
+      "unstructured": "Coutaz, J. (2006, October). Meta-user interfaces for ambient spaces. In International Workshop on Task Models and Diagrams for User Interface Design (pp. 1--15). Springer, Berlin, Heidelberg."
+    },
+    {
+      "key": "e_1_3_2_2_33_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s11257-008-9051-3"
+    },
+    {
+      "key": "e_1_3_2_2_34_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2254556.2254572"
+    },
+    {
+      "key": "e_1_3_2_2_35_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2207676.2207738"
+    },
+    {
+      "key": "e_1_3_2_2_36_1",
+      "volume-title": "Human attention in visual question an-swering: Do humans and deep networks look at the same regions?. arXiv preprint arXiv:1606.03556",
+      "author": "Das A.",
+      "year": "2016",
+      "unstructured": "Das, A., Agrawal, H., Zitnick, C. L., Parikh, D.,&Ba-tra, D. (2016). Human attention in visual question an-swering: Do humans and deep networks look at the same regions?. arXiv preprint arXiv:1606.03556."
+    },
+    {
+      "key": "e_1_3_2_2_37_1",
+      "volume-title": "D. H. P. ISPARK: Interactive Visual Analytics for Fire Incidents and Station Place-ment. In ACM SIGKDD Workshop on Interactive Da-ta Exploration and Analytics (p. 29)",
+      "author": "Das S.",
+      "unstructured": "Das, S., McCarter, A., Minieri, J., Damaraju, N., Pad-manabhan, S.,&Chau, D. H. P. ISPARK: Interactive Visual Analytics for Fire Incidents and Station Place-ment. In ACM SIGKDD Workshop on Interactive Da-ta Exploration and Analytics (p. 29)."
+    },
+    {
+      "key": "e_1_3_2_2_38_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/SP.2016.42"
+    },
+    {
+      "key": "e_1_3_2_2_39_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/0004-3702(77)90003-0"
+    },
+    {
+      "key": "e_1_3_2_2_40_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s007790170019"
+    },
+    {
+      "key": "e_1_3_2_2_41_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1518701.1518832"
+    },
+    {
+      "key": "e_1_3_2_2_42_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1207/S15327051HCI16234_02"
+    },
+    {
+      "key": "e_1_3_2_2_43_1",
+      "volume-title": "Algorithmic Accountability Reporting: On the Investigation of Black Boxes",
+      "author": "Diakopoulos N.",
+      "year": "2014",
+      "unstructured": "Diakopoulos, N. (2014). Algorithmic Accountability Reporting: On the Investigation of Black Boxes. Co-lumbia University Academic Commons."
+    },
+    {
+      "key": "e_1_3_2_2_44_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2844110"
+    },
+    {
+      "key": "e_1_3_2_2_45_1",
+      "volume-title": "Algorithm Tips -- Find tips for stories on algorithms. Algorithmtips.org. Retrieved",
+      "author": "Diakopoulis N.",
+      "year": "2018",
+      "unstructured": "Diakopoulis, N. (2018). Algorithm Tips -- Find tips for stories on algorithms. Algorithmtips.org. Retrieved 8 January 2018, from http://algorithmtips.org/"
+    },
+    {
+      "key": "e_1_3_2_2_46_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1080/21670811.2016.1208053"
+    },
+    {
+      "key": "e_1_3_2_2_47_1",
+      "volume-title": "Algorithmic Transparency in the News Media. Digital Journalism",
+      "author": "Diakopoulos N.",
+      "year": "2017",
+      "unstructured": "Diakopoulos, N.,&Koliska, M. (2017). Algorithmic Transparency in the News Media. Digital Journalism,"
+    },
+    {
+      "key": "e_1_3_2_2_48_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/778712.778752"
+    },
+    {
+      "key": "e_1_3_2_2_49_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s00779-004-0293-8"
+    },
+    {
+      "key": "e_1_3_2_2_50_1",
+      "volume-title": "A Roadmap for a Rigorous Science of Interpretability. arXiv preprint arXiv:1702.08608",
+      "author": "Doshi-Velez F.",
+      "year": "2017",
+      "unstructured": "Doshi-Velez, F.,&Kim, B. (2017). A Roadmap for a Rigorous Science of Interpretability. arXiv preprint arXiv:1702.08608."
+    },
+    {
+      "key": "e_1_3_2_2_51_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/200968.200970"
+    },
+    {
+      "key": "e_1_3_2_2_52_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/270318.270324"
+    },
+    {
+      "key": "e_1_3_2_2_53_1",
+      "volume-title": "What we talk about when we talk about context. Personal and ubiquitous computing, 8(1), 19--30",
+      "author": "Dourish P.",
+      "year": "2004",
+      "unstructured": "Dourish, P. (2004). What we talk about when we talk about context. Personal and ubiquitous computing, 8(1), 19--30."
+    },
+    {
+      "key": "e_1_3_2_2_54_1",
+      "first-page": "35",
+      "article-title": "It's not privacy, and it's not fair",
+      "volume": "66",
+      "author": "Dwork C.",
+      "year": "2013",
+      "unstructured": "Dwork, C.,&Mulligan, D. K. (2013). It's not privacy, and it's not fair. Stan. L. Rev. Online, 66, 35.",
+      "journal-title": "Stan. L. Rev. Online"
+    },
+    {
+      "key": "e_1_3_2_2_55_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/S1071-5819(03)00038-7"
+    },
+    {
+      "key": "e_1_3_2_2_56_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/503124.503154"
+    },
+    {
+      "key": "e_1_3_2_2_57_1",
+      "unstructured": "European Union General Data Protection regulation (GDPR). 2016. Accessed on 2017-09-09. http://www.eugdpr.org/"
+    },
+    {
+      "key": "e_1_3_2_2_58_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1731903.1731935"
+    },
+    {
+      "key": "e_1_3_2_2_59_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1753326.1753629"
+    },
+    {
+      "key": "e_1_3_2_2_60_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s00779-008-0206-3"
+    },
+    {
+      "key": "e_1_3_2_2_61_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2851581.2856492"
+    },
+    {
+      "key": "e_1_3_2_2_62_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1378773.1378804"
+    },
+    {
+      "key": "e_1_3_2_2_63_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/CCNC.2006.1593032"
+    },
+    {
+      "key": "e_1_3_2_2_64_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/3086952"
+    },
+    {
+      "key": "e_1_3_2_2_65_1",
+      "volume-title": "European Union regulations on algorithmic decision-making and a\" right to explanation\". arXiv preprint arXiv:1606.08813",
+      "author": "Goodman B.",
+      "year": "2016",
+      "unstructured": "Goodman, B.,&Flaxman, S. (2016). European Union regulations on algorithmic decision-making and a\" right to explanation\". arXiv preprint arXiv:1606.08813."
+    },
+    {
+      "key": "e_1_3_2_2_66_1",
+      "volume-title": "Google Scholar. Retrieved",
+      "author": "Google Scholar",
+      "year": "2018",
+      "unstructured": "Google Scholar. (2018). Google Scholar. Retrieved 7 January 2018, from http://scholar.google.com/"
+    },
+    {
+      "key": "e_1_3_2_2_67_1",
+      "volume-title": "Question asking during tutoring. American educational research journal, 31(1), 104--137",
+      "author": "Graesser A. C.",
+      "year": "1994",
+      "unstructured": "Graesser, A. C.,&Person, N. K. (1994). Question asking during tutoring. American educational research journal, 31(1), 104--137."
+    },
+    {
+      "key": "e_1_3_2_2_68_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.2307/249487"
+    },
+    {
+      "key": "e_1_3_2_2_69_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3027063.3027091"
+    },
+    {
+      "key": "e_1_3_2_2_70_1",
+      "volume-title": "Proceedings of the National academy of Sciences, 101 (suppl 1), 5228--5235",
+      "author": "Griffiths T. L.",
+      "year": "2004",
+      "unstructured": "Griffiths, T. L.,&Steyvers, M. (2004). Finding scien-tific topics. Proceedings of the National academy of Sciences, 101 (suppl 1), 5228--5235."
+    },
+    {
+      "key": "e_1_3_2_2_71_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3025453.3025808"
+    },
+    {
+      "key": "e_1_3_2_2_72_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1753326.1753552"
+    },
+    {
+      "key": "e_1_3_2_2_73_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1518701.1518803"
+    },
+    {
+      "key": "e_1_3_2_2_74_1",
+      "volume-title": "Explainable Artificial Intelligence (XAI)",
+      "author": "Gunning D.",
+      "year": "2017",
+      "unstructured": "Gunning, D. (2017). Explainable Artificial Intelligence (XAI). Defense Advanced Research Projects Agency (DARPA). Accessed on 2017-09-09. http://www.darpa.mil/program/explainable-artificial-intelligence"
+    },
+    {
+      "key": "e_1_3_2_2_75_1",
+      "volume-title": "Rule extraction algorithm for deep neural networks: A review. arXiv preprint arXiv:1610.05267",
+      "author": "Hailesilassie T.",
+      "year": "2016",
+      "unstructured": "Hailesilassie, T. (2016). Rule extraction algorithm for deep neural networks: A review. arXiv preprint arXiv:1610.05267."
+    },
+    {
+      "key": "e_1_3_2_2_76_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2939672.2945386"
+    },
+    {
+      "key": "e_1_3_2_2_77_1",
+      "volume-title": "Causes and explanations: A structural-model approach. Part I: Causes. The British journal for the philosophy of science, 56(4), 843--887",
+      "author": "Halpern J. Y.",
+      "year": "2005",
+      "unstructured": "Halpern, J. Y.,&Pearl, J. (2005a). Causes and explanations: A structural-model approach. Part I: Causes. The British journal for the philosophy of science, 56(4), 843--887."
+    },
+    {
+      "key": "e_1_3_2_2_78_1",
+      "volume-title": "Causes and expla-nations: A structural-model approach. Part II: Expla-nations. The British journal for the philosophy of sci-ence, 56(4), 889--911",
+      "author": "Halpern J. Y.",
+      "year": "2005",
+      "unstructured": "Halpern, J. Y.,&Pearl, J. (2005b). Causes and expla-nations: A structural-model approach. Part II: Expla-nations. The British journal for the philosophy of sci-ence, 56(4), 889--911."
+    },
+    {
+      "key": "e_1_3_2_2_79_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.neucom.2016.05.040"
+    },
+    {
+      "key": "e_1_3_2_2_80_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ijhcs.2008.09.008"
+    },
+    {
+      "key": "e_1_3_2_2_81_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/358916.358995"
+    },
+    {
+      "key": "e_1_3_2_2_82_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10994-013-5413-0"
+    },
+    {
+      "key": "e_1_3_2_2_83_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1371/journal.pone.0098679"
+    },
+    {
+      "key": "e_1_3_2_2_84_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2702123.2702180"
+    },
+    {
+      "key": "e_1_3_2_2_85_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/3157096.3157133"
+    },
+    {
+      "key": "e_1_3_2_2_86_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1162/desi.2008.24.3.72"
+    },
+    {
+      "key": "e_1_3_2_2_87_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1460563.1460569"
+    },
+    {
+      "key": "e_1_3_2_2_88_1",
+      "volume-title": "Proceedings of the Workshop on Adaptive Workflow Systems at CSCW'98",
+      "author": "Kammer P. J.",
+      "year": "1998",
+      "unstructured": "Kammer, P. J., Bolcer, G. A.,&Bergman, M. (1998). Requirements for Supporting Dynamic and Adaptive Workflow on the WWW. In Proceedings of the Workshop on Adaptive Workflow Systems at CSCW'98."
+    },
+    {
+      "key": "e_1_3_2_2_89_1",
+      "volume-title": "UM03 Workshop on User Modeling for Ubiquitous Computing (pp. 1--11)",
+      "author": "Kay J.",
+      "year": "2003",
+      "unstructured": "Kay, J., Kummerfeld, B.,&Lauder, P. (2003, June). Managing private user models and shared personas. In UM03 Workshop on User Modeling for Ubiquitous Computing (pp. 1--11)."
+    },
+    {
+      "key": "e_1_3_2_2_90_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2858036.2858558"
+    },
+    {
+      "key": "e_1_3_2_2_91_1",
+      "unstructured": "Kim B. (2015a). Interactive and interpretable ma-chine learning models for human machine collabora-tion (Doctoral dissertation Massachusetts Institute of Technology)."
+    },
+    {
+      "key": "e_1_3_2_2_92_1",
+      "volume-title": "iBCM: Interactive Bayesian Case Model Empowering Humans via Intuitive Interaction",
+      "author": "Kim B.",
+      "year": "2015",
+      "unstructured": "Kim, B., Glassman, E., Johnson, B.,&Shah, J. (2015b). iBCM: Interactive Bayesian Case Model Empowering Humans via Intuitive Interaction."
+    },
+    {
+      "key": "e_1_3_2_2_93_1",
+      "volume-title": "K. R. Proceed-ings of the 2016 ICML Workshop on Human Inter-pretability in Machine Learning (WHI",
+      "author": "Kim B.",
+      "year": "2016",
+      "unstructured": "Kim, B., Malioutov D. M., Varshney, K. R. Proceed-ings of the 2016 ICML Workshop on Human Inter-pretability in Machine Learning (WHI 2016). arXiv preprint, arXiv:1607.02531."
+    },
+    {
+      "key": "e_1_3_2_2_94_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/2969033.2969045"
+    },
+    {
+      "key": "e_1_3_2_2_95_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/985692.985712"
+    },
+    {
+      "key": "e_1_3_2_2_96_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1824760.1824761"
+    },
+    {
+      "key": "e_1_3_2_2_97_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3025453.3025838"
+    },
+    {
+      "key": "e_1_3_2_2_98_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/1759779.1759790"
+    },
+    {
+      "key": "e_1_3_2_2_99_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2858036.2858529"
+    },
+    {
+      "key": "e_1_3_2_2_100_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2207676.2207678"
+    },
+    {
+      "key": "e_1_3_2_2_101_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1502650.1502678"
+    },
+    {
+      "key": "e_1_3_2_2_102_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1017/S026988890200019X"
+    },
+    {
+      "key": "e_1_3_2_2_103_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2939672.2939874"
+    },
+    {
+      "key": "e_1_3_2_2_104_1",
+      "volume-title": "Laplacian dynamics and multiscale modular structure in networks. arXiv preprint arXiv:0812.1770",
+      "author": "Lambiotte R.",
+      "year": "2008",
+      "unstructured": "Lambiotte, R., Delvenne, J. C.,&Barahona, M. (2008). Laplacian dynamics and multiscale modular structure in networks. arXiv preprint arXiv:0812.1770."
+    },
+    {
+      "key": "e_1_3_2_2_105_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/BF02019183"
+    },
+    {
+      "key": "e_1_3_2_2_106_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2998181.2998230"
+    },
+    {
+      "key": "e_1_3_2_2_107_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3025453.3025884"
+    },
+    {
+      "key": "e_1_3_2_2_108_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2702123.2702548"
+    },
+    {
+      "key": "e_1_3_2_2_109_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ijhcs.2017.03.007"
+    },
+    {
+      "key": "e_1_3_2_2_110_1",
+      "unstructured": "Letham B. Rudin C. McCormick T. H. &Madigan D. (2012). Building interpretable classifiers with rules using Bayesian analysis. Department of Statistics Technical Report tr609 University of Washington."
+    },
+    {
+      "key": "e_1_3_2_2_111_1",
+      "volume-title": "Reducing Communication Uncertainty with Social Intelligibility: Challenges and Opportunities. In CHI 2017 Workshop on Designing for Uncertainty in HCI.",
+      "author": "Lim B. Y.",
+      "year": "2017",
+      "unstructured": "Lim, B. Y., Ayalon, O.,&Toch, E. 2017. Reducing Communication Uncertainty with Social Intelligibility: Challenges and Opportunities. In CHI 2017 Workshop on Designing for Uncertainty in HCI."
+    },
+    {
+      "key": "e_1_3_2_2_112_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1620545.1620576"
+    },
+    {
+      "key": "e_1_3_2_2_113_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1864349.1864353"
+    },
+    {
+      "key": "e_1_3_2_2_114_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2037373.2037399"
+    },
+    {
+      "key": "e_1_3_2_2_115_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2030112.2030168"
+    },
+    {
+      "key": "e_1_3_2_2_116_1",
+      "volume-title": "International Conference on Human-Computer Interaction (pp. 92--101)",
+      "author": "Lim B. Y.",
+      "year": "2013",
+      "unstructured": "Lim, B. Y.,&Dey, A. K. (2013, July). Evaluating In-telligibility Usage and Usefulness in a Context-Aware Application. In International Conference on Human-Computer Interaction (pp. 92--101). Springer, Berlin, Heidelberg."
+    },
+    {
+      "key": "e_1_3_2_2_117_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1518701.1519023"
+    },
+    {
+      "key": "e_1_3_2_2_118_1",
+      "volume-title": "Proceedings of the 23rd ACM International Conference Adjunct Papers on Intelligent User Interfaces.",
+      "author": "Lim B. Y.",
+      "year": "2018",
+      "unstructured": "Lim, B. Y., Smith, A.,&Stumpf, S. (2018). ExSS: Ex-plainable smart systems. In Proceedings of the 23rd ACM International Conference Adjunct Papers on Intelligent User Interfaces."
+    },
+    {
+      "key": "e_1_3_2_2_119_1",
+      "volume-title": "The mythos of model interpreta-bility. arXiv preprint, arXiv:1606.03490",
+      "author": "Lipton Z. C.",
+      "year": "2016",
+      "unstructured": "Lipton, Z. C. (2016). The mythos of model interpreta-bility. arXiv preprint, arXiv:1606.03490."
+    },
+    {
+      "key": "e_1_3_2_2_120_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2632048.2632086"
+    },
+    {
+      "key": "e_1_3_2_2_121_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2556288.2556969"
+    },
+    {
+      "key": "e_1_3_2_2_122_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.cognition.2008.10.007"
+    },
+    {
+      "key": "e_1_3_2_2_123_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.cogpsych.2010.05.002"
+    },
+    {
+      "key": "e_1_3_2_2_124_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.cognition.2004.12.009"
+    },
+    {
+      "key": "e_1_3_2_2_125_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/1812799.1812875"
+    },
+    {
+      "key": "e_1_3_2_2_126_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1080/10618600.1997.10474735"
+    },
+    {
+      "key": "e_1_3_2_2_127_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3025453.3025764"
+    },
+    {
+      "key": "e_1_3_2_2_128_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2396636.2396642"
+    },
+    {
+      "key": "e_1_3_2_2_129_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3027063.3052752"
+    },
+    {
+      "key": "e_1_3_2_2_130_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3025453.3025626"
+    },
+    {
+      "key": "e_1_3_2_2_131_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2632048.2636076"
+    },
+    {
+      "key": "e_1_3_2_2_132_1",
+      "volume-title": "Explanation in Artificial Intelligence: Insights from the Social Sciences. arXiv preprint, arXiv: 1706.07269",
+      "author": "Miller T.",
+      "year": "2017",
+      "unstructured": "Miller, T. (2017). Explanation in Artificial Intelligence: Insights from the Social Sciences. arXiv preprint, arXiv: 1706.07269"
+    },
+    {
+      "key": "e_1_3_2_2_133_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/1053072.1053104"
+    },
+    {
+      "key": "e_1_3_2_2_134_1",
+      "volume-title": "Proceedings of ECCBR-04 Workshop on Explanations in CBR (pp. 1--10)",
+      "author": "Muñoz-Avila H.",
+      "year": "2004",
+      "unstructured": "Muñoz-Avila, H.,&Aha, D. (2004). On the role of explanation for hierarchical case-based planning in real-time strategy games. In Proceedings of ECCBR-04 Workshop on Explanations in CBR (pp. 1--10)."
+    },
+    {
+      "key": "e_1_3_2_2_135_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1124772.1124832"
+    },
+    {
+      "key": "e_1_3_2_2_136_1",
+      "volume-title": "Tuning of the Latent Dirichlet Al-location Models Parameters {R package ldatuning version 0.2.0}. Cran.r-project.org. Retrieved",
+      "author": "Nikita M.",
+      "year": "2018",
+      "unstructured": "Nikita, M. (2018). Tuning of the Latent Dirichlet Al-location Models Parameters {R package ldatuning version 0.2.0}. Cran.r-project.org. Retrieved 7 January 2018, from https://cran.r-project.org/web/packages/ldatuning/"
+    },
+    {
+      "key": "e_1_3_2_2_137_1",
+      "volume-title": "The design of future things. Basic books",
+      "author": "Norman D.",
+      "year": "2009",
+      "unstructured": "Norman, D. (2009). The design of future things. Basic books."
+    },
+    {
+      "key": "e_1_3_2_2_138_1",
+      "volume-title": "The design of everyday things: Revised and expanded edition",
+      "author": "Norman D.",
+      "year": "2013",
+      "unstructured": "Norman, D. (2013). The design of everyday things: Revised and expanded edition. Basic Books (AZ)."
+    },
+    {
+      "key": "e_1_3_2_2_139_1",
+      "unstructured": "Núñez H. Angulo C. &Català A. (2002 April). Rule extraction from support vector machines. In Esann (pp. 107--112)."
+    },
+    {
+      "key": "e_1_3_2_2_140_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1207/s15327051hci0803_1"
+    },
+    {
+      "key": "e_1_3_2_2_141_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1866029.1866038"
+    },
+    {
+      "key": "e_1_3_2_2_142_1",
+      "volume-title": "IJCAI Proceedings-International Joint Conference on Artificial Intelligence (Vol. 22",
+      "author": "Patel K.",
+      "year": "2011",
+      "unstructured": "Patel, K., Drucker, S. M., Fogarty, J., Kapoor, A.,&Tan, D. S. (2011, July). Using multiple models to un-derstand data. In IJCAI Proceedings-International Joint Conference on Artificial Intelligence (Vol. 22, No. 1, p. 1723)."
+    },
+    {
+      "key": "e_1_3_2_2_143_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2207676.2207771"
+    },
+    {
+      "key": "e_1_3_2_2_144_1",
+      "first-page": "1999",
+      "volume-title": "Proceedings Of The National Conference On Arti-ficial Intelligence (Vol. 21",
+      "author": "Poulin B.",
+      "year": "2006",
+      "unstructured": "Poulin, B., Eisner, R., Szafron, D., Lu, P., Greiner, R., Wishart, D. S., ...&Anvik, J. (2006, July). Visual ex-planation of evidence with additive classifiers. In Proceedings Of The National Conference On Arti-ficial Intelligence (Vol. 21, No. 2, p. 1822). Menlo Park, CA; Cambridge, MA; London; AAAI Press; MIT Press; 1999"
+    },
+    {
+      "key": "e_1_3_2_2_145_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1185657.1185802"
+    },
+    {
+      "key": "e_1_3_2_2_146_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2939672.2939778"
+    },
+    {
+      "key": "e_1_3_2_2_147_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.2139/ssrn.2512069"
+    },
+    {
+      "key": "e_1_3_2_2_148_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TKDE.2007.190734"
+    },
+    {
+      "key": "e_1_3_2_2_149_1",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Rosenthal S. Selvaraj S. P. &Veloso M. M. (2016 July). Verbalization: Narration of Autonomous Robot Experience. In IJCAI (pp. 862--868).",
+      "DOI": "10.5555/3060621.3060741"
+    },
+    {
+      "key": "e_1_3_2_2_150_1",
+      "volume-title": "Proceedings of the Seventh International ExaCt workshop.",
+      "author": "Roth-Berghofer T.",
+      "year": "2012",
+      "unstructured": "Roth-Berghofer, T., Leake, D. B.,&Cassens, J. (2012, July). Explanation-aware Computing ExaCt 2012. In Proceedings of the Seventh International ExaCt workshop."
+    },
+    {
+      "key": "e_1_3_2_2_151_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1152215.1152267"
+    },
+    {
+      "key": "e_1_3_2_2_152_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/WMCSA.1994.16"
+    },
+    {
+      "key": "e_1_3_2_2_153_1",
+      "doi-asserted-by": "publisher",
+      "unstructured": "Schmidt A. &Herrmann T. (2017). 2017. Interven-tion user interfaces: a new interaction paradigm for automated systems. interactions 24 5 (August 2017) 40--45. 10.1145/3121357",
+      "DOI": "10.1145/3121357"
+    },
+    {
+      "key": "e_1_3_2_2_154_1",
+      "volume-title": "Elsevier.com. Retrieved",
+      "author": "Scopus",
+      "year": "2018",
+      "unstructured": "Scopus | The largest database of peer-reviewed liter-ature | Elsevier. (2018). Elsevier.com. Retrieved 7 January 2018, from https://www.elsevier.com/solutions/scopus"
+    },
+    {
+      "key": "e_1_3_2_2_155_1",
+      "volume-title": "Grad-CAM: Visual Explanations from Deep Networks via Gradient-based Localization. See https://arxiv. org/abs/1610.02391 v3",
+      "author": "Selvaraju R. R.",
+      "year": "2016",
+      "unstructured": "Selvaraju, R. R., Cogswell, M., Das, A., Vedantam, R., Parikh, D.,&Batra, D. (2016). Grad-CAM: Visual Explanations from Deep Networks via Gradient-based Localization. See https://arxiv. org/abs/1610.02391 v3."
+    },
+    {
+      "key": "e_1_3_2_2_156_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1073/pnas.1618211113"
+    },
+    {
+      "key": "e_1_3_2_2_157_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/267505.267514"
+    },
+    {
+      "key": "e_1_3_2_2_158_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2977645"
+    },
+    {
+      "key": "e_1_3_2_2_159_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s10462-005-4607-7"
+    },
+    {
+      "key": "e_1_3_2_2_160_1",
+      "volume-title": "Interpretable Machine Learning Models for the Digital Clock Drawing Test. arXiv pre-print arXiv:1606.07163",
+      "author": "Souillard-Mandar W.",
+      "year": "2016",
+      "unstructured": "Souillard-Mandar, W., Davis, R., Rudin, C., Au, R.,&Penney, D. (2016). Interpretable Machine Learning Models for the Digital Clock Drawing Test. arXiv pre-print arXiv:1606.07163."
+    },
+    {
+      "key": "e_1_3_2_2_161_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/WI-IAT.2010.241"
+    },
+    {
+      "key": "e_1_3_2_2_162_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.ijhcs.2009.03.004"
+    },
+    {
+      "key": "e_1_3_2_2_163_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.5555/38407"
+    },
+    {
+      "key": "e_1_3_2_2_164_1",
+      "volume-title": "Proceedings of the Second Interdisciplinary World Congress on Mass Customization and Personalization.",
+      "author": "Stolze M.",
+      "year": "2003",
+      "unstructured": "Stolze, M.,&Ströbel, M. (2003). Dealing with learning in ecommerce product navigation and decision sup-port: the teaching salesman problem. In Proceedings of the Second Interdisciplinary World Congress on Mass Customization and Personalization."
+    },
+    {
+      "key": "e_1_3_2_2_165_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/S0004-3702(83)80014-9"
+    },
+    {
+      "key": "e_1_3_2_2_166_1",
+      "first-page": "xxvii",
+      "article-title": "Big data for all: Privacy and user control in the age of analytics",
+      "volume": "11",
+      "author": "Tene O.",
+      "year": "2012",
+      "unstructured": "Tene, O.,&Polonetsky, J. (2012). Big data for all: Privacy and user control in the age of analytics. Nw. J. Tech.&Intell. Prop., 11, xxvii.",
+      "journal-title": "Nw. J. Tech.&Intell. Prop."
+    },
+    {
+      "key": "e_1_3_2_2_167_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3058499"
+    },
+    {
+      "key": "e_1_3_2_2_168_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1111/j.1747-9991.2007.00081.x"
+    },
+    {
+      "key": "e_1_3_2_2_169_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1240624.1240630"
+    },
+    {
+      "key": "e_1_3_2_2_170_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1006/ijhc.2002.1017"
+    },
+    {
+      "key": "e_1_3_2_2_171_1",
+      "unstructured": "USACM. 2017. Statement on Algorithmic Transpar-ency and Accountability. Accessed on 2017-09-09. https://www.acm.org/binaries/content/assets/public-policy/2017_usacm_statement_algorithms.pdf"
+    },
+    {
+      "key": "e_1_3_2_2_172_1",
+      "volume-title": "EMYCIN: A knowledge engineer's tool for constructing rule-based expert systems. Rule-based expert systems: The MYCIN experiments of the Stan-ford Heuristic Programming Project, 302--313",
+      "author": "van Melle W.",
+      "year": "1984",
+      "unstructured": "van Melle, W., Shortliffe, E. H.,&Buchanan, B. G. (1984). EMYCIN: A knowledge engineer's tool for constructing rule-based expert systems. Rule-based expert systems: The MYCIN experiments of the Stan-ford Heuristic Programming Project, 302--313."
+    },
+    {
+      "key": "e_1_3_2_2_173_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1864431.1864493"
+    },
+    {
+      "key": "e_1_3_2_2_174_1",
+      "volume-title": "Designing for intelligibility and control in ubiquitous computing environments. (Doc-toral dissertation)",
+      "author": "Vermeulen J.",
+      "year": "2014",
+      "unstructured": "Vermeulen, J. (2014). Designing for intelligibility and control in ubiquitous computing environments. (Doc-toral dissertation). Hasselt University."
+    },
+    {
+      "key": "e_1_3_2_2_175_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2598510.2598604"
+    },
+    {
+      "key": "e_1_3_2_2_176_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2470654.2466255"
+    },
+    {
+      "key": "e_1_3_2_2_177_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-3-642-05408-2_24"
+    },
+    {
+      "key": "e_1_3_2_2_178_1",
+      "volume-title": "Ubicomp 2009 Posters.",
+      "author": "Vermeulen J.",
+      "year": "2009",
+      "unstructured": "Vermeulen, J., Vanderhulst, G., Luyten, K.,&Coninx, K. (2009). Answering why and why not questions in ubiquitous computing. In Ubicomp 2009 Posters."
+    },
+    {
+      "key": "e_1_3_2_2_179_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/IE.2010.56"
+    },
+    {
+      "key": "e_1_3_2_2_180_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1013115.1013140"
+    },
+    {
+      "key": "e_1_3_2_2_181_1",
+      "volume-title": "W. Proceedings of NIPS 2016 Workshop on Interpretable Machine Learning for Complex Systems. arXiv preprint, arXiv: arXiv:1611",
+      "author": "Wilson A. G.",
+      "unstructured": "Wilson, A. G., Kim, B.,&Herlands, W. Proceedings of NIPS 2016 Workshop on Interpretable Machine Learning for Complex Systems. arXiv preprint, arXiv: arXiv:1611.09139."
+    },
+    {
+      "key": "e_1_3_2_2_182_1",
+      "volume-title": "GI Jahrestagung (1)(pp. 495--500).",
+      "author": "Wolff S.",
+      "year": "2008",
+      "unstructured": "Wolff, S.,&Grüter, B. (2008). Context, emergent game play and the mobile gamer as producer. In GI Jahrestagung (1)(pp. 495--500)."
+    },
+    {
+      "key": "e_1_3_2_2_183_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2493432.2493489"
+    },
+    {
+      "key": "e_1_3_2_2_184_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.pmcj.2005.08.004"
+    },
+    {
+      "key": "e_1_3_2_2_185_1",
+      "volume-title": "Men Also Like Shopping: Re-ducing Gender Bias Amplification using Corpus",
+      "author": "Zhao J.",
+      "year": "2017",
+      "unstructured": "Zhao, J., Wang, T., Yatskar, M., Ordonez, V.,&Chang, K. W. (2017). Men Also Like Shopping: Re-ducing Gender Bias Amplification using Corpus"
+    },
+    {
+      "key": "e_1_3_2_2_186_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1031171.1031252"
+    },
+    {
+      "key": "e_1_3_2_2_187_1",
+      "volume-title": "International Conference on Discovery Science (pp. 457--473)",
+      "author": "Zilke J. R.",
+      "year": "2016",
+      "unstructured": "Zilke, J. R., Mencía, E. L.,&Janssen, F. (2016, Octo-ber). DeepRED--Rule Extraction from Deep Neural Networks. In International Conference on Discovery Science (pp. 457--473). Springer International Publish-ing."
+    }
+  ],
+  "event": {
+    "name": "CHI '18: CHI Conference on Human Factors in Computing Systems",
+    "location": "Montreal QC Canada",
+    "acronym": "CHI '18",
+    "sponsor": [
+      "SIGCHI ACM Special Interest Group on Computer-Human Interaction"
+    ]
+  },
+  "container-title": [
+    "Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems"
+  ],
+  "original-title": [],
+  "link": [
+    {
+      "URL": "https://dl.acm.org/doi/10.1145/3173574.3174156",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://dl.acm.org/doi/pdf/10.1145/3173574.3174156",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        21
+      ]
+    ],
+    "date-time": "2026-09-21T14:20:21Z",
+    "timestamp": 1790000421000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://dl.acm.org/doi/10.1145/3173574.3174156"
+    }
+  },
+  "subtitle": [
+    "An HCI Research Agenda"
+  ],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2018,
+        4,
+        21
+      ]
+    ]
+  },
+  "references-count": 187,
+  "alternative-id": [
+    "10.1145/3173574.3174156",
+    "10.1145/3173574"
+  ],
+  "URL": "https://doi.org/10.1145/3173574.3174156",
+  "relation": {},
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2018,
+        4,
+        21
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "2018-04-21",
+      "order": 3,
+      "name": "published",
+      "label": "Published",
+      "group": {
+        "name": "publication_history",
+        "label": "Publication History"
+      }
+    }
+  ]
+}

@@ -1,0 +1,745 @@
+{
+  "indexed": {
+    "date-parts": [
+      [
+        2026,
+        10,
+        17
+      ]
+    ],
+    "date-time": "2026-10-17T07:24:57Z",
+    "timestamp": 1792221897251,
+    "version": "4.4.0"
+  },
+  "publisher-location": "New York, NY, USA",
+  "reference-count": 94,
+  "publisher": "ACM",
+  "license": [
+    {
+      "start": {
+        "date-parts": [
+          [
+            2021,
+            5,
+            6
+          ]
+        ],
+        "date-time": "2021-05-06T00:00:00Z",
+        "timestamp": 1620259200000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://www.acm.org/publications/policies/copyright_policy#Background"
+    }
+  ],
+  "content-domain": {
+    "domain": [
+      "dl.acm.org"
+    ],
+    "crossmark-restriction": true
+  },
+  "short-container-title": [],
+  "published-print": {
+    "date-parts": [
+      [
+        2021,
+        5,
+        6
+      ]
+    ]
+  },
+  "DOI": "10.1145/3411764.3445691",
+  "type": "proceedings-article",
+  "created": {
+    "date-parts": [
+      [
+        2021,
+        5,
+        8
+      ]
+    ],
+    "date-time": "2021-05-08T01:37:51Z",
+    "timestamp": 1620437871000
+  },
+  "page": "1-16",
+  "update-policy": "https://doi.org/10.1145/crossmark-policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 68,
+  "title": [
+    "“It did not give me an option to decline”: A Longitudinal Analysis of the User Experience of Security and Privacy in Smart Home Products"
+  ],
+  "prefix": "10.1145",
+  "author": [
+    {
+      "given": "George",
+      "family": "Chalhoub",
+      "sequence": "first",
+      "affiliation": [
+        {
+          "name": "Department of Computer Science University of Oxford, United Kingdom"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Martin J",
+      "family": "Kraemer",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Computer Science University of Oxford, United Kingdom"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Norbert",
+      "family": "Nthala",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Media and Information Michigan State University, United States"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    },
+    {
+      "given": "Ivan",
+      "family": "Flechais",
+      "sequence": "additional",
+      "affiliation": [
+        {
+          "name": "Department of Computer Science University of Oxford, United Kingdom"
+        }
+      ],
+      "role": [
+        {
+          "vocabulary": "crossref",
+          "role": "author"
+        }
+      ]
+    }
+  ],
+  "member": "320",
+  "published-online": {
+    "date-parts": [
+      [
+        2021,
+        5,
+        7
+      ]
+    ]
+  },
+  "reference": [
+    {
+      "key": "e_1_3_2_1_1_1",
+      "volume-title": "Fifteenth Symposium on Usable Privacy and Security (SOUPS",
+      "author": "Abdi Noura",
+      "year": "2019",
+      "unstructured": "Noura Abdi, Kopo M. Ramokapane, and Jose M. Such. 2019. More than Smart Speakers: Security and Privacy Perceptions of Smart Home Personal Assistants. In Fifteenth Symposium on Usable Privacy and Security (SOUPS 2019)."
+    },
+    {
+      "key": "e_1_3_2_1_2_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/TSMCC.2012.2189204"
+    },
+    {
+      "key": "e_1_3_2_1_3_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.2147/JMDH.S104807"
+    },
+    {
+      "key": "e_1_3_2_1_4_1",
+      "unstructured": "Noah Apthorpe Dillon Reisman and Nick Feamster. 2017. A smart home is no castle: Privacy vulnerabilities of encrypted iot traffic. arXiv preprint arXiv:1705.06805(2017)."
+    },
+    {
+      "key": "e_1_3_2_1_5_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3214262"
+    },
+    {
+      "key": "e_1_3_2_1_6_1",
+      "volume-title": "The role of privacy assurance mechanisms in building trust and the moderating role of privacy concern. European Journal of Information Systems 24, 6",
+      "author": "Bansal Gaurav",
+      "year": "2015",
+      "unstructured": "Gaurav Bansal, Fatemeh ‘Mariam’ Zahedi, and David Gefen. 2015. The role of privacy assurance mechanisms in building trust and the moderating role of privacy concern. European Journal of Information Systems 24, 6 (2015), 624–644."
+    },
+    {
+      "key": "e_1_3_2_1_7_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s00779-006-0071-x"
+    },
+    {
+      "key": "e_1_3_2_1_8_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-94-011-2094-4_6"
+    },
+    {
+      "key": "e_1_3_2_1_9_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/572020.572044"
+    },
+    {
+      "key": "e_1_3_2_1_10_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1037/13620-004"
+    },
+    {
+      "key": "e_1_3_2_1_11_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1978942.1979249"
+    },
+    {
+      "key": "e_1_3_2_1_12_1",
+      "volume-title": "Degrees of Agency in Owners and Users of Home IoT Devices. In CHI’17 workshop: Making Home: Asserting Agency in the Age of IoT. Association for Computing Machinery (ACM).",
+      "author": "Cecchinato Marta",
+      "year": "2017",
+      "unstructured": "Marta Cecchinato and Daniel Harrison. 2017. Degrees of Agency in Owners and Users of Home IoT Devices. In CHI’17 workshop: Making Home: Asserting Agency in the Age of IoT. Association for Computing Machinery (ACM)."
+    },
+    {
+      "key": "e_1_3_2_1_13_1",
+      "volume-title": "The Role of User Experience in the Security and Privacy Design of Smart Home Cameras. In Sixteenth Symposium on Usable Privacy and Security (${$SOUPS$}$",
+      "author": "Chalhoub George",
+      "year": "2020",
+      "unstructured": "George Chalhoub, Ivan Flechais, Norbert Nthala, and Ruba Abu-Salma. 2020. Innovation Inaction or In Action? The Role of User Experience in the Security and Privacy Design of Smart Home Cameras. In Sixteenth Symposium on Usable Privacy and Security (${$SOUPS$}$ 2020). 185–204."
+    },
+    {
+      "key": "e_1_3_2_1_14_1",
+      "unstructured": "Bradley Chambers. 2020. HomeKit Weekly: Apple should allow selective access to HomeKit devices for Family Sharing. https://9to5mac.com/2020/01/24/homekit-family-sharing/"
+    },
+    {
+      "key": "e_1_3_2_1_15_1",
+      "unstructured": "Charlton Alistair. 2018. Sharing your smart home with others is a minefield of inconvenience. https://www.gearbrain.com/sharing-smart-home-devices-2608366363.html"
+    },
+    {
+      "key": "e_1_3_2_1_16_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1753326.1753423"
+    },
+    {
+      "key": "e_1_3_2_1_17_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-3-540-74853-3_8"
+    },
+    {
+      "key": "e_1_3_2_1_18_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2030112.2030118"
+    },
+    {
+      "key": "e_1_3_2_1_19_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2370216.2370226"
+    },
+    {
+      "key": "e_1_3_2_1_20_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.3414/ME9104"
+    },
+    {
+      "key": "e_1_3_2_1_21_1",
+      "volume-title": "Computing Community: A white paper prepared for the computing community consortium committee of the computing research association.",
+      "author": "Cranor L.",
+      "year": "2015",
+      "unstructured": "L. Cranor, T. Rabin, V. Shmatikov, S. Vadhan, and D. Weitzner. 2015. Towards a Privacy Research Roadmap for the Computing Community: A white paper prepared for the computing community consortium committee of the computing research association. (2015)."
+    },
+    {
+      "key": "e_1_3_2_1_22_1",
+      "volume-title": "Research design: Qualitative, quantitative, and mixed methods approaches",
+      "author": "Creswell W.",
+      "unstructured": "John W. Creswell and J. David Creswell. 2017. Research design: Qualitative, quantitative, and mixed methods approaches. Sage publications."
+    },
+    {
+      "key": "e_1_3_2_1_23_1",
+      "unstructured": "Ry Crist. 2015. Multiple users multiple systems multiple devices: Is this the smart home from hell?https://www.cnet.com/news/multiple-users-multiple-systems-multiple-devices-is-this-the-smart-home-from-hell/"
+    },
+    {
+      "key": "e_1_3_2_1_24_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1837110.1837130"
+    },
+    {
+      "key": "e_1_3_2_1_25_1",
+      "unstructured": "Angela Dale Sara Arber and Michael Procter. 1988. Doing secondary analysis. Unwin Hyman."
+    },
+    {
+      "key": "e_1_3_2_1_26_1",
+      "unstructured": "Anupam Das Joseph Bonneau Matthew Caesar Nikita Borisov and XiaoFeng Wang. 2014. The tangled web of password reuse.. In NDSS Vol. 14. 23–26."
+    },
+    {
+      "key": "e_1_3_2_1_27_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/11853565_2"
+    },
+    {
+      "key": "e_1_3_2_1_28_1",
+      "first-page": "33",
+      "article-title": "Technologies for an aging society: a systematic review of “smart home” applications",
+      "volume": "3",
+      "author": "Demiris George",
+      "year": "2008",
+      "unstructured": "George Demiris and Brian K. Hensel. 2008. Technologies for an aging society: a systematic review of “smart home” applications. Yearb Med Inform 3(2008), 33–40.",
+      "journal-title": "Yearb Med Inform"
+    },
+    {
+      "key": "e_1_3_2_1_29_1",
+      "volume-title": "2010. Ergonomics of human system interaction-Part 210: Human-centred design for interactive systems (formerly known as 13407)",
+      "author": "ISO DIS.",
+      "year": "2010",
+      "unstructured": "ISO DIS. 2010. 9241-210: 2010. Ergonomics of human system interaction-Part 210: Human-centred design for interactive systems (formerly known as 13407). International Standardization Organization (ISO). Switzerland (2010)."
+    },
+    {
+      "key": "e_1_3_2_1_30_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1891/1541-6577.23.3.203"
+    },
+    {
+      "key": "e_1_3_2_1_31_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s00779-004-0308-5"
+    },
+    {
+      "key": "e_1_3_2_1_32_1",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Stuart E. Dreyfus and Hubert L. Dreyfus. 1980. A five-stage model of the mental activities involved in directed skill acquisition. Technical Report. California Univ Berkeley Operations Research Center.",
+      "DOI": "10.21236/ADA084551"
+    },
+    {
+      "key": "e_1_3_2_1_33_1",
+      "unstructured": "Chris Duckett. 2018. Google needs to break up its all-or-nothing approach to permissions. https://www.zdnet.com/article/google-needs-to-break-up-its-all-or-nothing-approach-to-permissions/"
+    },
+    {
+      "key": "e_1_3_2_1_34_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2702123.2702251"
+    },
+    {
+      "key": "e_1_3_2_1_35_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3290605.3300764"
+    },
+    {
+      "key": "e_1_3_2_1_36_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3290605.3300498"
+    },
+    {
+      "key": "e_1_3_2_1_37_1",
+      "volume-title": "Moments of Truth with Conversational Agents: An Exploratory Quest for the Relevant Experiences of Alexa Users. ECIS 2020 Research Papers (June 2020",
+      "author": "Goernemann Esther",
+      "year": "2020",
+      "unstructured": "Esther Goernemann and Sarah Spiekermann. 2020. Moments of Truth with Conversational Agents: An Exploratory Quest for the Relevant Experiences of Alexa Users. ECIS 2020 Research Papers (June 2020). https://aisel.aisnet.org/ecis2020_rp/169"
+    },
+    {
+      "key": "e_1_3_2_1_38_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1534903.1534905"
+    },
+    {
+      "key": "e_1_3_2_1_39_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/1-4020-4023-7_24"
+    },
+    {
+      "key": "e_1_3_2_1_40_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-3-642-01516-8_8"
+    },
+    {
+      "key": "e_1_3_2_1_41_1",
+      "volume-title": "27th ${$USENIX$}$ Security Symposium (${$USENIX$}$ Security 18). 255–272.",
+      "author": "He Weijia",
+      "unstructured": "Weijia He, Maximilian Golla, Roshni Padhi, Jordan Ofek, Markus Dürmuth, Earlence Fernandes, and Blase Ur. 2018. Rethinking access control and authentication for the home internet of things (IoT). In 27th ${$USENIX$}$ Security Symposium (${$USENIX$}$ Security 18). 255–272."
+    },
+    {
+      "key": "e_1_3_2_1_42_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1177/104973239700700306"
+    },
+    {
+      "key": "e_1_3_2_1_43_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/990064.990087"
+    },
+    {
+      "key": "e_1_3_2_1_44_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2632048.2632079"
+    },
+    {
+      "key": "e_1_3_2_1_45_1",
+      "unstructured": "Information Commissioner’s Office. 2020. When is consent appropriate?https://ico.org.uk/for-organisations/guide-to-data-protection/guide-to-the-general-data-protection-regulation-gdpr/consent/when-is-consent-appropriate/"
+    },
+    {
+      "key": "e_1_3_2_1_46_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/MPRV.2002.1012340"
+    },
+    {
+      "key": "e_1_3_2_1_47_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3025453.3025799"
+    },
+    {
+      "key": "e_1_3_2_1_48_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3287049"
+    },
+    {
+      "key": "e_1_3_2_1_49_1",
+      "volume-title": "Secondary data analysis: A method of which the time has come. Qualitative and quantitative methods in libraries 3, 3",
+      "author": "Johnston P.",
+      "year": "2017",
+      "unstructured": "Melissa P. Johnston. 2017. Secondary data analysis: A method of which the time has come. Qualitative and quantitative methods in libraries 3, 3 (2017), 619–626."
+    },
+    {
+      "key": "e_1_3_2_1_50_1",
+      "volume-title": "Privacy Without Screens & the Internet of Other People’s Things. SSRN Scholarly Paper ID 2614066. Social Science Research Network",
+      "author": "Jones Meg Leta",
+      "unstructured": "Meg Leta Jones. 2015. Privacy Without Screens & the Internet of Other People’s Things. SSRN Scholarly Paper ID 2614066. Social Science Research Network, Rochester, NY. https://papers.ssrn.com/abstract=2614066"
+    },
+    {
+      "key": "e_1_3_2_1_51_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/10705432_17"
+    },
+    {
+      "key": "e_1_3_2_1_52_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s00779-004-0283-x"
+    },
+    {
+      "key": "e_1_3_2_1_53_1",
+      "volume-title": "Research Guides: Organizing Your Social Sciences Research Paper: 5. The Literature Review.",
+      "author": "Labaree V.",
+      "year": "2009",
+      "unstructured": "Robert V. Labaree. 2009. Research Guides: Organizing Your Social Sciences Research Paper: 5. The Literature Review. (2009)."
+    },
+    {
+      "key": "e_1_3_2_1_54_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3322276.3322366"
+    },
+    {
+      "key": "e_1_3_2_1_55_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1518701.1519023"
+    },
+    {
+      "key": "e_1_3_2_1_56_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.2478/popets-2019-0068"
+    },
+    {
+      "key": "e_1_3_2_1_57_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3301293.3302371"
+    },
+    {
+      "key": "e_1_3_2_1_58_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1753326.1753421"
+    },
+    {
+      "key": "e_1_3_2_1_59_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1978942.1979245"
+    },
+    {
+      "key": "e_1_3_2_1_60_1",
+      "volume-title": "Interrater reliability: the kappa statistic. Biochemia medica: Biochemia medica 22, 3",
+      "author": "McHugh L.",
+      "year": "2012",
+      "unstructured": "Mary L. McHugh. 2012. Interrater reliability: the kappa statistic. Biochemia medica: Biochemia medica 22, 3 (2012), 276–282. Publisher: Medicinska naklada."
+    },
+    {
+      "key": "e_1_3_2_1_61_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-3-642-31205-2_10"
+    },
+    {
+      "key": "e_1_3_2_1_62_1",
+      "volume-title": "Thirteenth Symposium on Usable Privacy and Security (${$SOUPS$}$",
+      "author": "Naeini Pardis Emami",
+      "year": "2017",
+      "unstructured": "Pardis Emami Naeini, Sruti Bhagavatula, Hana Habib, Martin Degeling, Lujo Bauer, Lorrie Faith Cranor, and Norman Sadeh. 2017. Privacy expectations and preferences in an IoT world. In Thirteenth Symposium on Usable Privacy and Security (${$SOUPS$}$ 2017). 399–412."
+    },
+    {
+      "key": "e_1_3_2_1_63_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1409635.1409661"
+    },
+    {
+      "key": "e_1_3_2_1_64_1",
+      "volume-title": "Fourteenth Symposium on Usable Privacy and Security (SOUPS",
+      "author": "Nthala Norbert",
+      "year": "2018",
+      "unstructured": "Norbert Nthala and Ivan Flechais. 2018. Informal support networks: an investigation into home data security practices. In Fourteenth Symposium on Usable Privacy and Security (SOUPS 2018). 63–82."
+    },
+    {
+      "key": "e_1_3_2_1_65_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3334480.3382815"
+    },
+    {
+      "key": "e_1_3_2_1_66_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2370216.2370224"
+    },
+    {
+      "key": "e_1_3_2_1_67_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/642611.642635"
+    },
+    {
+      "key": "e_1_3_2_1_68_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1394445.1394494"
+    },
+    {
+      "key": "e_1_3_2_1_69_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/1-85233-854-7_12"
+    },
+    {
+      "key": "e_1_3_2_1_70_1",
+      "volume-title": "Measures of personality and social psychological attitudes: Measures of social psychological attitudes. Vol. 1",
+      "author": "Robinson P.",
+      "unstructured": "John P. Robinson, Phillip R. Shaver, and Lawrence S. Wrightsman. 2013. Measures of personality and social psychological attitudes: Measures of social psychological attitudes. Vol. 1. Academic Press."
+    },
+    {
+      "key": "e_1_3_2_1_71_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/EuroSP.2016.13"
+    },
+    {
+      "key": "e_1_3_2_1_72_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1240624.1240712"
+    },
+    {
+      "key": "e_1_3_2_1_73_1",
+      "unstructured": "Dale Smith. 2020. Fix 3 common Google Home music glitches before they happen. https://www.cnet.com/how-to/fix-3-common-google-home-music-glitches-before-they-happen/"
+    },
+    {
+      "key": "e_1_3_2_1_74_1",
+      "unstructured": "Daniel J. Solove. 2008. Understanding privacy. (2008)."
+    },
+    {
+      "key": "e_1_3_2_1_75_1",
+      "volume-title": "Enigma 2019 (Enigma",
+      "author": "Soltani Ashkan",
+      "year": "2019",
+      "unstructured": "Ashkan Soltani. 2019. Abusability testing: Considering the ways your technology might be used for harm. In Enigma 2019 (Enigma 2019)."
+    },
+    {
+      "key": "e_1_3_2_1_76_1",
+      "volume-title": "Secondary research: Information sources and methods. Vol. 4",
+      "author": "Stewart W.",
+      "unstructured": "David W. Stewart, David W. Stewart, and Michael A. Kamins. 1993. Secondary research: Information sources and methods. Vol. 4. Sage."
+    },
+    {
+      "key": "e_1_3_2_1_77_1",
+      "unstructured": "Elizabeth A. Suter. 2000. Focus groups in ethnography of communication: Expanding topics of inquiry beyond participant observation. The Qualitative Report 5 1 (2000) 1–14."
+    },
+    {
+      "key": "e_1_3_2_1_78_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-1-84800-031-5_18"
+    },
+    {
+      "key": "e_1_3_2_1_79_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/IEMBS.2011.6091176"
+    },
+    {
+      "key": "e_1_3_2_1_80_1",
+      "first-page": "433",
+      "article-title": "The right to erasure: Privacy, data brokers, and the indefinite retention of data",
+      "volume": "49",
+      "author": "Tsesis Alexander",
+      "year": "2014",
+      "unstructured": "Alexander Tsesis. 2014. The right to erasure: Privacy, data brokers, and the indefinite retention of data. Wake Forest L. Rev. 49(2014), 433. Publisher: HeinOnline.",
+      "journal-title": "Wake Forest L. Rev."
+    },
+    {
+      "key": "e_1_3_2_1_81_1",
+      "volume-title": "Workshop on Home Usable Privacy and Security (HUPS), Vol. 29",
+      "author": "Ur Blase",
+      "year": "2013",
+      "unstructured": "Blase Ur, Jaeyeon Jung, and Stuart Schechter. 2013. The current state of access control for smart devices in homes. In Workshop on Home Usable Privacy and Security (HUPS), Vol. 29. HUPS 2014, 209–218."
+    },
+    {
+      "key": "e_1_3_2_1_82_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2632048.2632107"
+    },
+    {
+      "key": "e_1_3_2_1_83_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1111/nhs.12048"
+    },
+    {
+      "key": "e_1_3_2_1_84_1",
+      "volume-title": "Eleventh Symposium On Usable Privacy and Security (${$SOUPS$}$",
+      "author": "Wash Rick",
+      "year": "2015",
+      "unstructured": "Rick Wash and Emilee Rader. 2015. Too much knowledge? security beliefs and protective behaviors among united states internet users. In Eleventh Symposium On Usable Privacy and Security (${$SOUPS$}$ 2015). 309–325."
+    },
+    {
+      "key": "e_1_3_2_1_85_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/PST.2017.00029"
+    },
+    {
+      "key": "e_1_3_2_1_86_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/s00779-014-0813-0"
+    },
+    {
+      "key": "e_1_3_2_1_87_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.enpol.2016.12.047"
+    },
+    {
+      "key": "e_1_3_2_1_88_1",
+      "volume-title": "Proceedings of the 2015 ACM international joint conference on pervasive and ubiquitous computing. ACM, 779–790",
+      "author": "Lim Woo",
+      "year": "2015",
+      "unstructured": "Jong-bum Woo and Youn-kyung Lim. 2015. User experience in do-it-yourself-style smart homes. In Proceedings of the 2015 ACM international joint conference on pervasive and ubiquitous computing. ACM, 779–790."
+    },
+    {
+      "key": "e_1_3_2_1_89_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/1240624.1240710"
+    },
+    {
+      "key": "e_1_3_2_1_90_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/2493432.2493489"
+    },
+    {
+      "key": "e_1_3_2_1_91_1",
+      "volume-title": "Qualitative research from start to finish",
+      "author": "Yin K.",
+      "unstructured": "Robert K. Yin. 2015. Qualitative research from start to finish. Guilford publications."
+    },
+    {
+      "key": "e_1_3_2_1_92_1",
+      "volume-title": "Thirteenth Symposium on Usable Privacy and Security (SOUPS",
+      "author": "Zeng Eric",
+      "year": "2017",
+      "unstructured": "Eric Zeng, Shrirang Mare, and Franziska Roesner. 2017. End user security and privacy concerns with smart homes. In Thirteenth Symposium on Usable Privacy and Security (SOUPS 2017). 65–80."
+    },
+    {
+      "key": "e_1_3_2_1_93_1",
+      "volume-title": "28th USENIX Security Symposium (USENIX Security 19)",
+      "author": "Zeng Eric",
+      "year": "2019",
+      "unstructured": "Eric Zeng and Franziska Roesner. 2019. Understanding and improving security and privacy in multi-user smart homes: a design exploration and in-home user study. In 28th USENIX Security Symposium (USENIX Security 19). 159–176."
+    },
+    {
+      "key": "e_1_3_2_1_94_1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/3274469"
+    }
+  ],
+  "event": {
+    "name": "CHI '21: CHI Conference on Human Factors in Computing Systems",
+    "location": "Yokohama Japan",
+    "acronym": "CHI '21",
+    "sponsor": [
+      "SIGCHI ACM Special Interest Group on Computer-Human Interaction"
+    ]
+  },
+  "container-title": [
+    "Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems"
+  ],
+  "original-title": [],
+  "link": [
+    {
+      "URL": "https://dl.acm.org/doi/10.1145/3411764.3445691",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+    },
+    {
+      "URL": "https://dl.acm.org/doi/pdf/10.1145/3411764.3445691",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+    }
+  ],
+  "deposited": {
+    "date-parts": [
+      [
+        2026,
+        9,
+        21
+      ]
+    ],
+    "date-time": "2026-09-21T14:15:04Z",
+    "timestamp": 1790000104000
+  },
+  "score": 1,
+  "resource": {
+    "primary": {
+      "URL": "https://dl.acm.org/doi/10.1145/3411764.3445691"
+    }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+    "date-parts": [
+      [
+        2021,
+        5,
+        6
+      ]
+    ]
+  },
+  "references-count": 94,
+  "alternative-id": [
+    "10.1145/3411764.3445691",
+    "10.1145/3411764"
+  ],
+  "URL": "https://doi.org/10.1145/3411764.3445691",
+  "relation": {},
+  "subject": [],
+  "published": {
+    "date-parts": [
+      [
+        2021,
+        5,
+        6
+      ]
+    ]
+  },
+  "assertion": [
+    {
+      "value": "2021-05-07",
+      "order": 3,
+      "name": "published",
+      "label": "Published",
+      "group": {
+        "name": "publication_history",
+        "label": "Publication History"
+      }
+    }
+  ]
+}

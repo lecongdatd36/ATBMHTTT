@@ -1,0 +1,2 @@
+﻿n,evaluated_n,unknown_n,tp,tn,fp,fn,accuracy,strict_accuracy,precision,recall,f1,specificity,false_positive_rate,false_negative_rate,coverage,insufficient_information_rate
+900,900,0,300,275,25,300,0.6388888888888888,0.6388888888888888,0.9230769230769231,0.5,0.6486486486486487,0.9166666666666666,0.08333333333333333,0.5,1.0,0.0

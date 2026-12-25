@@ -1,0 +1,76 @@
+implement aspects of cyber security and data protection practice, both in private, public 
+and corporate settings. She holds an MPA in Digital Technologies and Public Policy from 
+the UCL’s department of Science, Technology, Engineering and Public Policy, as well as an 
+MBA, and LLB, and an MA in Literae Humaniores from the University of Oxford. Prior to 
+returning to academia, she spent a decade working in financial services.
+Rea Gill: Rea Gill is a PhD student in Psychology at the University of Reading. Her research 
+looks at the sensorimotor optimisation of bimanual telerobotics from a human user 
+perspective, using methods from virtual reality, haptics, and psychophysics. She is inter­
+ested in applications within the nuclear industry, particularly when solving human user 
+issues in challenging remote environments. Her PhD is jointly-funded by the South East 
+Network for Social Sciences Doctoral Training Partnership (SeNSS DTP) and EUROfusion. 
+Rea also has wider research interests in technological user experience research and digital 
+mental health solutions.
+Rachael Payler: Rachael Payler is an MSc graduate from the University of Reading, 
+having completed research investigating the influence of risk-seeking attitudes, levels of 
+curiosity and intolerance to uncertainty on individuals’ attitudes to spoilers and the 
+likelihood of seeking spoilers out. She has also completed research relating to mental well- 
+being, escapism, video game exposure, and loneliness. She is currently working as an 
+online data analyst and is preparing to return to university to complete a PhD. Her other 
+research interests remain broad, with particular interest in serious games, social psy­
+chology, data analysis, AI and user research.
+Etienne Roesch: Etienne Roesch is Professor of Applied Statistics and Cognitive Science, 
+in the School of Psychology and Clinical Language Sciences, at the University of Reading. 
+He works in a wide remit of fundamental research and industrial applications, including 
+reproducibility of science, climate change science, machine learning, neuroscience and 
+cyber psychology. He is on the founding steering group of the UK Reproducible Network, 
+and a Fellow of the Royal Statistical Society.
+Kevin McAreavey: Kevin McAreavey is a Research Fellow and Lecturer in Data Science at 
+the University of Bristol. He received his PhD in artificial intelligence (AI) from Queens 
+University Belfast in 2014. He has almost 40 publications, including in leading AI venues 
+(e.g. AAMAS, AAAI), and also regularly reviews for leading AI venues (e.g. AIJ, IJCAI). He 
+has contributed to numerous multi-disciplinary research projects supported by EPSRC, 
+Horizon 2020, and Innovate UK, including with leadership roles. His current research 
+interests include explainable AI, AI planning, reinforcement learning, and reasoning under 
+uncertainty.
+Kim Bauters: Kim Bauters worked as a senior research associate at the University of 
+Bristol, including on topics such as epistemology, belief representation, epistemic 
+uncertainty, and explainable artificial intelligence. He has been involved, both as a 
+lecturer and as a senior research fellow, on a number of EPSRC projects. Kim received his 
+PhD in Theoretical Computer Science from both the Vrije Universiteit Brussel and Ghent 
+University in Belgium on the topic of computability and epistemology.
+Weiru Liu: Weiru Liu holds Chair of Artificial Intelligence (AI) at the University of Bristol. 
+Her research interests include: explainable AI, data-driven intelligent autonomous sys­
+tems; smart cyber-physical systems; large-scale sensor network event modelling, reasoning 
+and correlation in uncertain environments; information fusion under uncertainty, with a 
+wide range of applications such as security, healthcare, robotics. She has published over 
+200 peer-reviewed papers, chaired several international conferences, and was an invited 
+keynote at a few international conferences. She has a sustained track record of securing 
+peer-reviewed, highly competitive funding from a diverse range of funding bodies.
+Hsueh-Ju Chen: Hsueh-Ju Chen is a Research Associate in Data Analytics at Lough­
+borough University. He was a Research Fellow in the Centre for Sustainable Cyber Security 
+at the University of Greenwich University. He received his PhD in control systems from the 
+University of Manchester. His research interests include data analytics, cybersecurity risk 
+mitigation and negative imaginary systems.
+Dennis Ivory: Dennis is a PhD student and Researcher in the Centre for Sustainable Cyber 
+Security at the University of Greenwich, London, UK. His research looks at Human-in-the- 
+loop approaches in cybersecurity and its applications in IoT environments, and into un­
+derstanding human cognitive behaviour in detecting AI attacks, looking to understand user 
+susceptibility to these types of cyber-attack.
+Manos Panaousis: Manos Panaousis is a Professor Cyber Security and Deputy Head of the 
+Centre for Sustainable Cyber Security at the University of Greenwich, London, UK. He 
+specialises in analysing and mitigating cybersecurity and privacy risks, particularly in 
+scenarios involving artificial intelligence and machine learning. His work has received 
+funding from several prestigious entities, including the European Commission, UK 
+Research and Innovation (UKRI), the UK National Cyber Security Centre (NCSC), and the 
+Engineering and Physical Sciences Research Council (EPSRC).
+George Loukas: George Loukas is a Professor of Cyber Security and Head of the Centre for 
+Sustainable Cyber Security at the University of Greenwich, London, UK. He has been 
+project coordinator or principal investigator in seven national and international research 
+projects related to the security of modern digital infrastructures, from robotic vehicles and 
+smart buildings to new augmented reality environments. Prof. Loukas has a PhD from 
+Imperial College (2006). He is currently on the Editorial Board of IEEE Transactions in 
+Information Forensics and Security.
+A. Vasalou et al.                                                                                                                                                                                                                                
+Computers & Security 148 (2025) 104112 
+19 

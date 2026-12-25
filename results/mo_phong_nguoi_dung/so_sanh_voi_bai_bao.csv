@@ -1,0 +1,10 @@
+﻿tan_cong,tieu_chi,bai_bao_pct,mo_phong_pct,chenh_lech_diem_pct
+A1,Phat hien,100,100.0,0.0
+A1,Chan doan,90,45.0,-45.0
+A1,Khac phuc,93,65.0,-28.0
+A2,Phat hien,95,95.0,0.0
+A2,Chan doan,45,25.0,-20.0
+A2,Khac phuc,93,80.0,-13.0
+A3,Phat hien,40,40.0,0.0
+A3,Chan doan,10,10.0,0.0
+A3,Khac phuc,0,20.0,20.0

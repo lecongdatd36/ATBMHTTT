@@ -1,0 +1,132 @@
+four out of the ten households.
+As the study progressed, and the distractions of everyday life took 
+over, five participants transitioned from a proactive approach to 
+reacting to the sensory cues only. Debora explained: “The first ones we 
+were actively looking at, we were expecting it. I think the last one or two, how 
+many we had, four I think. Yes, probably the first two we were actively 
+looking for it and the last two we saw. I forgot about it and realised the room 
+was cold”. Proactive and reactive approaches were also simultaneously 
+adopted by different members of the same household, signalling a di­
+vision of tasks in accordance with household’s dynamics. Sam and Mara 
+were an example of this, with Sam reactively noticing some attacks due 
+to being more at home and Mara routinely looking for them on the app 
+after arriving late from work.
+6.2.2. Experiencing the helper tool and applying remediating actions
+Following their initial diagnostic interaction with Squid, as reported 
+in 6.2.1, participants performed the helper tool checks each time there 
+was a suspected attack, which was an artefact of the study design, with 
+most completing this as soon as the attack was suspected. As they gained 
+more experience mitigating the first attacks, however, many partici­
+pants considered the use of the tool a way to verify what they 
+perceived they could already do, providing the benefit of reassur­
+ance. For example, Kevin explained: “I used the tool every time, even I 
+know how I should do it, but I would still use it to make sure. I just make 
+everything right.”
+In the context of their growing confidence, and other demands in the 
+home (e.g., children’s bedtime), several participants began to interact 
+with the tool’s question-checks quickly. The middle column of Fig. 6
+sheds light into whether participants answered the tool’s checks accu­
+rately and, thus, if they received the correct attack type assessment and 
+action. A1 was identified correctly 90% of the time. Despite a few par­
+ticipants answering the question-checks correctly during A2 and A3, 
+overall, they were incorrect 60% of the time and were most often led 
+toward the A1 pathway. Given these findings, it is not surprising, that 
+one key issue reported was the opinion that the question checks, and 
+recommended steps were the same each time. For instance, Maya 
+explained: “I was using the helper tool but then it says the same thing, al­
+ways, it’s the same information all the time so I learned the information, at 
+some point, and, after a while, I checked, myself, these pages”. Although 
+interestingly, three participants who reported this did manage to iden­
+tify one A2 attack correctly, but did not demonstrate an awareness of 
+observing this different pathway. This perception reinforced a consensus 
+amongst those who used Squid the most that the helper tool should have 
+been less prominent with the passage of time. Only one participant, 
+Carrie, recognised the possibility of different attack types and thus the 
+importance of using the helper tool to disambiguate them: “my only 
+hesitation of doing that was because you said (during the training) there were 
+different routes through the helper tool and there might be different things 
+happening so that’s why I thought I needed to use the helper tool to make sure 
+I was getting to the right outcome, if you like.”
+Additionally, during one third of the attacks and in all ten house­
+holds, participants reset the affected profile (i.e., completed the 
+remediation action) before using the helper tool to diagnose the attack 
+type (indicated with *), as Fig. 7 illustrates. Many, like Debora, were 
+driven to take the action due to their sense of efficacy and their confi­
+dence in having acquired transferable skills: “We used the help in the 
+beginning in the first time. afterwards we didn’t need them anymore. It was 
+quite straight forward and that’s why we kept doing the same.” Additionally, 
+there were specific and sometimes persistent situational reasons for 
+performing the time-efficient action of resetting before using the helper 
+tool, which required more time, e.g., being in the middle of making 
+dinner, having a work deadline, or feeling unwell. Simone explained: 
+“Then there were times when I would diagnose things on days [reset the 
+profile] I was working and so I was busier and I thought, “Right, I’ll 
+remember, I’ll do that later.” Then I got the flu and then, kind of, every… I 
+saw things and then I thought, “I’ll do it another time.” It felt like it’d [using 
+the helper tool] get later and later every time.”
+Finally, after users had completed the question-checks, the helper 
+tool presented a video connecting the visual indicators with an attack 
+type and recommending a remedial action. For A1 & 2 this consisted of 
+resetting the profile whereas A3 required a switch from the auto to 
+manual mode. Overwhelmingly, participants reported watching the 
+video only once, after the first attack, which was in all but one case for 
+A1. This reinforced participants’ perception that resetting the profile 
+attack in their first experience was the appropriate action for all attacks. 
+Only one participant, Carrie, watched the videos throughout the study 
+duration and explicitly recognised their benefits: “[The video] was almost 
+the most useful part, actually. Yes, because it just talked you through 
+everything so I thought that was the most useful bit of it”.
+6.3. RQ3: how do people negotiate cybersecurity in the context of AI?
+6.3.1. Learning one’s normal in the context of AI
+All participants reported some level of understanding of what a 
+“normal” temperature was for their Squid, which they checked using its 
+features. Three participants elaborated on how they expected the AI to 
+set the temperature within a range that was acceptable to them based 
+on their previous temperature inputs. Temperatures that contradicted 
+this expectation were perceived to be an indicator of an attack. For 
+example, Mara noticed a drop in temperature, but she did not deem it 
+“drastic” enough to be an attack. In making sense of temperature as a 
+range, Carrie speculated how the AI finds an average between all her 
+temperature inputs: “I got confused that week because I was looking at the 
+average temperatures and how I’d been setting them and realised that I’d 
+been… I got confused because it was setting it quite low, and I wasn’t sure 
+whether that was the AI having learned from me or whether it was actually an 
+attack. It wasn’t an attack. It was the AI”. As this quote also illustrates, the 
+fluctuating temperatures set by the AI introduced constant ambiguity 
+and required participants to assess if a target temperature was normal or 
+anomalous, which was possible if participants continued to maintain 
+their engagement with Squid: “Yes, because you see how these things, how 
+they should be so for example how it should look. When something is off, you 
+understand immediately that there something happened [Debora]”.
+Participants’ intuitive knowledge about their AI temperature ranges, 
+however, was disrupted during the study. In contrast to the efforts they 
+had taken to calibrate Squid’s heating profiles in the first phase, as Fig. 7
+shows, eight households did not consistently undertake retraining after 
+resetting a profile that might have been compromised. A range of rea­
+sons were reported during the interviews, such as not realising that re- 
+training was necessary for optimal use or opting for the baseline 
+model where it was perceived to operate within an acceptable level 
+considering the effort involved to retrain a heating profile. For instance, 
+Carrie regularly monitored Squid via the notification logs and felt that 
+the baseline model would set the temperature within an acceptable 
+range for her: “Yes, I stopped trying to teach it quite so much because I 
+realised, actually, it was setting it close to… The result was closer to what I 
+wanted than 22◦in any case”.
+Participants’ generally weak understanding of the baseline model 
+– and its more extreme temperature settings – made it unclear to them 
+whether a temperature drop was the outcome of the AI heating model or 
+a genuine attack, with many struggling to disambiguate this. Maya re­
+ported resolving this challenge by inspecting the slope steepness of the 
+AI summary to confirm the normality of AI. Others, however, remained 
+confused or questioned their abilities, such as Carrie who used the 
+helper tool to verify a false positive, or Simone and Theo who were 
+unable to explain why an infected profile (that had not been retrained) 
+was not behaving as they expected: “I still didn’t quite understand it 
+because I thought we’d, sort of, calibrated it in the first few weeks but it kept 
+on- Even though we kept on setting it at 18◦, it kept on bringing it down and 
+down… I didn’t judge it as being an attack because it was always trying to set 
+it at like 15◦”.
+The importance of understanding “one’s normal” in AI also extended 
+A. Vasalou et al.                                                                                                                                                                                                                                
+Computers & Security 148 (2025) 104112 
+13 

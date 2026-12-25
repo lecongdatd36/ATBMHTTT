@@ -1,0 +1,20 @@
+{
+  "config": {
+    "temperature_delta_c": 0.18,
+    "mean_window_points": 4
+  },
+  "validation": {
+    "temperature_delta_c": 0.18,
+    "mean_window_points": 4,
+    "A1_recall": 1.0,
+    "A2_recall": 1.0,
+    "A3_recall": 1.0,
+    "A0_false_alarm": 0.0,
+    "N_PRICE_false_alarm": 0.0,
+    "N_CHANGE_false_alarm": 0.0,
+    "macro_recall": 1.0,
+    "healthy_false_alarm": 0.0,
+    "feasible": true,
+    "selection_score": 1.0
+  }
+}

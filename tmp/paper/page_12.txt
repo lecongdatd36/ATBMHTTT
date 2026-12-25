@@ -1,0 +1,4 @@
+Fig. 7. Timeline of attacks and user interactions with Squid and the helper tool.
+A. Vasalou et al.                                                                                                                                                                                                                                
+Computers & Security 148 (2025) 104112 
+12 

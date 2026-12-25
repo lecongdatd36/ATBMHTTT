@@ -1,0 +1,165 @@
+Frik, A., Nurgalieva, L., Bernd, J., Lee, J.S., Schaub, F., Egelman, S., 2019. Privacy and 
+security threat models and mitigation strategies of older adults. In: Fifteenth 
+Symposium on Usable Privacy and Security (SOUPS 2019), pp. 21–40.
+Guardian, 2023. Energy bills: 13m British homes ‘did not turn on heating when cold last 
+winter’.
+Hammi, B., Zeadally, S., Khatoun, R., Nebhen, J., 2022. Survey on smart homes: 
+vulnerabilities, risks, and countermeasures. Comput. Secur. 117, 102677. https:// 
+doi.org/10.1016/j.cose.2022.102677.
+Heartfield, R., Loukas, G., 2018a. Detecting semantic social engineering attacks with the 
+weakest link: implementation and empirical evaluation of a human-as-a-security- 
+sensor framework. Comput. Secur. 76, 101–127.
+Heartfield, R., Loukas, G., 2018b. Detecting semantic social engineering attacks with the 
+weakest link: implementation and empirical evaluation of a human-as-a-security- 
+sensor framework. Comput. Secur. 76, 101–127. https://doi.org/10.1016/j. 
+cose.2018.02.020.
+Heartfield, R., Loukas, G., Budmir, S., Bezemskij, A., Fontaine, J.R.J., Filippoupolitis, A., 
+Roesch, E., 2018. A taxonomy of cyber-physical threats and impact in the smart 
+home. Comput. Secur. 78, 398–428.
+Huijts, N.M.A., Haans, A., Budimir, S., Fontaine, J.R.J., Loukas, G., Bezemskij, A., 
+Oostveen, A., Filippoupolitis, A., Ras, I., IJsselsteijn, W.A., Roesch, E.B., 2023. User 
+experiences with simulated cyber-physical attacks on smart home IoT. Pers Ubiquit. 
+Comput.
+Jensen, R.H., Kjeldskov, J., Skov, M.B., 2018a. Assisted Shifting of Electricity Use: a 
+Long-Term Study of Managing Residential Heating. ACM Transact. Comput. Hum. 
+Interact. 25, 1–33. https://doi.org/10.1145/3210310.
+Jensen, R.H., Strengers, Y., Kjeldskov, J., Nicholls, L., Skov, M.B., 2018b. Designing the 
+Desirable Smart Home: a Study of Household Experiences and Energy Consumption 
+Impacts. In: Proceedings of the 2018 CHI Conference on Human Factors in 
+Computing Systems. Presented at the CHI ’18: CHI Conference on Human Factors in 
+Computing Systems. ACM, Montreal QC Canada, pp. 1–14. https://doi.org/10.1145/ 
+3173574.3173578.
+Jeong, J.J., Oliver, G., Kang, E., Creese, S., Thomas, P., 2021. The current state of 
+research on people, culture and cybersecurity. Person. Ubiquit. Comput. 25, 
+809–812.
+Kuzlu, M., Fair, C., Guler, O., 2021. Role of artificial intelligence in the Internet of Things 
+(IoT) cybersecurity. Discov. Internet Thing. 1, 7. https://doi.org/10.1007/s43926- 
+020-00001-4.
+Loukas, G., 2015. Cyber-Physical Attacks: A Growing Invisible Threat. Butterworth- 
+Heinemann.
+Meneghello, F., Calore, M., Zucchetto, D., Polese, M., Zanella, A., 2019. IoT: Internet of 
+Threats? A survey of practical security vulnerabilities in real IoT devices. IEEE 
+Internet Thing. J. 6, 8182–8201. https://doi.org/10.1109/JIOT.2019.2935189.
+Mennicken, S., Vermeulen, J., Huang, E.M., 2014. From today’s augmented houses to 
+tomorrow’s smart homes: new directions for home automation research. In: 
+Proceedings of the 2014 ACM International Joint Conference on Pervasive and 
+Ubiquitous Computing. Presented at the UbiComp, 14. ACM, Seattle Washington, 
+pp. 105–115. https://doi.org/10.1145/2632048.2636076. The 2014 ACM 
+Conference on Ubiquitous Computing. 
+Murdoch, W.J., Singh, C., Kumbier, K., Abbasi-Asl, R., Yu, B., 2019. Definitions, methods, 
+and Applications in Interpretable Machine Learning, 116. Proceedings of the 
+National Academy of Sciences, pp. 22071–22080.
+Nagaraju, V., Fiondella, L., Wandji, T., 2017. A survey of fault and attack tree modeling 
+and analysis for cyber risk management. In: 2017 IEEE International Symposium on 
+Technologies for Homeland Security (Hst). IEEE, pp. 1–6.
+Nicholls, L., Strengers, Y., Sadowski, J., 2020. Social impacts and control in the smart 
+home. Nat. Energy 5, 180–182.
+Peters, U., 2023. Explainable AI lacks regulative reasons: why AI and human decision- 
+making are not equally opaque. AI Ethic. 3, 963–974.
+Pink, S., Leder Mackley, K., Morosanu, R., Mitchell, V., Bhamra, T., 2017. Home: 
+Ethnography and design, Home. Bloomsbury Academic, London ; New York. 
+Pitropakis, N., Panaousis, E., Giannetsos, T., Anastasiadis, E., Loukas, G., 2019. 
+A taxonomy and survey of attacks against machine learning. Comput. Sci. Rev. 34, 
+100199. https://doi.org/10.1016/j.cosrev.2019.100199.
+Rahman, T., Rohan, R., Pal, D., Kanthamanon, P., 2021. Human Factors in Cybersecurity: 
+a Scoping Review. In: The 12th International Conference on Advances in Information 
+Technology. Presented at the IAIT2021: The 12th International Conference on 
+Advances in Information Technology. ACM, Bangkok Thailand, pp. 1–11. https:// 
+doi.org/10.1145/3468784.3468789.
+Roba Abbas, K.M., Pitt, J., Vogel, K.M., Zaferirakopoulos, M., 2023. Artificial Intelligence 
+(AI) in Cybersecurity: a Socio-Technical Research Roadmap. The Alan Turing 
+Insitute.
+Rodriguez, E., Fukkink, M., Parkin, S., van Eeten, M., Ganan, C., 2022. Difficult for Thee, 
+But Not for Me: measuring the Difficulty and User Experience of Remediating 
+Persistent IoT Malware. In: 2022 IEEE 7th European Symposium on Security and 
+Privacy (EuroS&P). Presented at the 2022 IEEE 7th European Symposium on 
+Security and Privacy (EuroS&P). IEEE, Genoa, Italy, pp. 392–409. https://doi.org/ 
+10.1109/EuroSP53844.2022.00032.
+Rostami, A., Vigren, M., Raza, S., Brown, B., 2022. Being hacked: understanding victims’ 
+experiences of IoT hacking. In: Eighteenth Symposium on Usable Privacy and 
+Security (SOUPS 2022), pp. 613–631.
+Slupska, J., Dawson Duckworth, S.D., Ma, L., Neff, G., 2021. Participatory threat 
+modelling: exploring paths to reconfigure cybersecurity. In: Extended Abstracts of 
+the 2021 CHI Conference on Human Factors in Computing Systems. Presented at the 
+CHI ’21: CHI Conference on Human Factors in Computing Systems. ACM, Yokohama 
+Japan, pp. 1–6. https://doi.org/10.1145/3411763.3451731.
+Spero, E., Biddle, R., 2019. Security begins at home: everyday security behaviour and 
+lessons for cybersecurity research. In: Proceedings of the 26th Conference on Pattern 
+Languages of Programs, pp. 1–9.
+Still, J.D., 2016. Cybersecurity needs you! interactions 23, 54–58. doi:10.1145/2899383.
+Turner, S., Nurse, J.R.C., Li, S., 2021. When Googling it doesn’t work: the challenge of 
+finding security advice for smart home devices. pp. 115–126. doi:10.1007/978 
+-3-030-81111-2_10.
+Turner, S., Pattnaik, N., Nurse, J.R.C., Li, S., 2022. “You just assume it is in there, I 
+guess”: understanding UK families’ application and knowledge of smart home cyber 
+security. Proceed. ACM Hum. Comput. Interact. 6, 1–34. https://doi.org/10.1145/ 
+3555159.
+Vasalou, A., Gauthier, A., Serta, A., Besevli, C., Turner, S., Payler, R., Gill, R., 
+McAreavey, K., Benton, L., Loukas, G., Liu, W., Beneito-Montagut, R., 2024. In 
+pursuit of comfort: an exploration of smart heating in everyday life. Int. J. Hum. 
+Comput. Stud.
+Vuong, T.P., Loukas, G., Gan, D., Bezemskij, A., 2015. Decision tree-based detection of 
+denial of service and command injection attacks on robotic vehicles. 2015 IEEE 
+International Workshop On Information Forensics and Security (WIFS). IEEE, 
+pp. 1–6.
+Warford, N., Matthews, T., Yang, K., Akgul, O., Consolvo, S., Kelley, P.G., Malkin, N., 
+Mazurek, M.L., Sleeper, M., Thomas, K., 2022. SoK: a framework for unifying at-risk 
+user research. In: 2022 IEEE Symposium on Security and Privacy (SP). Presented at 
+the 2022 IEEE Symposium on Security and Privacy (SP). IEEE, San Francisco, CA, 
+USA, pp. 2344–2360. https://doi.org/10.1109/SP46214.2022.9833643.
+Zeng, E., Mare, S., Roesner, F., 2017. End user security & privacy concerns with smart 
+homes. In: Thirteenth Symposium on Usable Privacy and Security (SOUPS 2017), 
+pp. 65–80.
+Zimmermann, V., Renaud, K., 2019. Moving from a ‘human-as-problem” to a ‘human-as- 
+solution” cybersecurity mindset. Int. J. Hum. Comput. Stud. 131, 169–187. https:// 
+doi.org/10.1016/j.ijhcs.2019.05.005.
+Asimina Vasalou: Mina Vasalou is a Professor of Interaction Design at UCL. Her research 
+broadly explores how digital technologies are embedded in everyday life and their social 
+implications. She has been involved in a range of projects with a focus on learning, 
+communication and more recently environmental sustainability. Based at UCL IOE’s 
+knowledge lab, she regularly engages communities, schools and third sector organisations 
+within her teaching, research, and enterprise.
+Laura Benton: Laura Benton is an honorary research fellow at the UCL IOE Knowledge 
+Lab. She holds a PhD in Human-Computer Interaction from the University of Bath. Her 
+research interests focus on the areas of digital technology, interaction design, learning, 
+cybersecurity and user-centred design methods, with particular concerns around the 
+involvement of diverse stakeholders in the technology design process. Her most recent 
+work has investigated users’ security concerns around smart devices within the home as 
+well as how to design supports to help people better understand, identify and respond to 
+artificial intelligence (AI) cyber attacks within the home.
+Ana Luisa Sert˜a: Ana Luisa Sert˜a is completing a joint PhD programme between Birk­
+beck’s Geography Department and UCL IOE Knowledge Lab. Her doctoral research in­
+vestigates intersections between digital media and labour migration networks amongst 
+Brazilian domestic workers in London. Ana’s research interests include mobility, tech­
+nology and home practices, with attention to intersectionality and the evolving possibil­
+ities of ethnographic approaches across urban, digital, and domestic spaces. She serves as 
+an honorary research assistant at UCL IOE Knowledge Lab and has held positions as an 
+associate lecturer in Digital Ethnography at Birkbeck and a research fellow at UCL. Prior to 
+her doctoral studies, Ana was a lead researcher at the Nucleus of Urban Anthropology at 
+the University of S˜ao Paulo (NAU/USP), where she conducted long-term projects with 
+indigenous women in urban Amazonia.
+Andrea Gauthier: Andrea Gauthier (PhD, MScBMC, BAA) is a lecturer and research fellow 
+in Education & Technology at the UCL IOE Knowledge Lab. Her research investigates how 
+the design of visual media and digital technologies can influence (for better or worse) the 
+ways in which people think, feel, and behave. Her current area of focus is on the design and 
+use of interactive data-driven technologies (e.g., data-visualisation dashboards, AI- 
+enabled decision aids) to support complex decision making and community interconnec­
+tedness in the domains of climate change/sustainability and medicine. She has a profes­
+sional background in visual communication, science/medical illustration, and interactive 
+media design.
+Ceylan Besevli: Ceylan Besevli is a Design Researcher and Research Fellow at the MSD 
+group at UCL. She works on the Smell Care project, investigating people’s engagement 
+with digital smell training and the future of olfactory interfaces. She holds a Ph.D. in 
+Interaction Design from Koç University (KU). Her doctoral research focused on developing 
+tangible interfaces for young children’s mathematical development. Ceylan served as the 
+coordinator of the Design Thinking Group at KU and developed a course on Play & 
+Innovation. Her research encompasses multi-sensory interfaces, child-computer interac­
+tion, design futuring, participatory design, and in-the-wild user research.
+Sarah Turner: Sarah Turner is a Research Associate in the Institute of Cyber Security for 
+Society (iCSS) and School of Computing at the University of Kent, UK. She is also a 
+Research Fellow at UCL’s Knowledge Lab and a Researcher at the 5Rights Foundation, and 
+has been a Research Associate at PETRAS, the National Centre of Excellence for IoT Sys­
+tems Cybersecurity. Her research looks at how individuals and groups understand and 
+A. Vasalou et al.                                                                                                                                                                                                                                
+Computers & Security 148 (2025) 104112 
+18 

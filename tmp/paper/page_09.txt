@@ -1,0 +1,166 @@
+on how people experienced their heating, we asked participants to select 
+a radiator in a room they frequently used. Since the technology set-up 
+consisted of a single smart valve, we wished to install the smart valve 
+in a room that had one radiator. If there was a second radiator, we 
+consulted participants if they were happy to switch it off for the duration 
+of the study, which two households did. Participants were given an 8- 
+inch tablet hosting only the Squid app. This ensured that all house­
+holds experienced Squid at the same screen resolution. Following the 
+installation, a semi-structured entry interview explored participants’ 
+routines and everyday experiences with technology in the home as they 
+related to cybersecurity and heating. This is reported in (blind for 
+review).
+Participants then received a 30-minute training session on how to use 
+Squid, with a focus on supporting households’ understanding of energy 
+tariffs/dynamic pricing, the AI algorithm, and Squid’s explainable AI 
+features. Specifically, through hands-on interactions with Squid, par­
+ticipants used the app’s features, learned how to set up profiles, set their 
+temperature by consulting the current price, evaluate the chart relations 
+and log content. To ensure participants’ understanding of Squid, the 
+same topics were reinforced through four 1-minute info videos sent to 
+the households over the course of two weeks via email (two videos per 
+week).
+We aimed for each household to use Squid for three weeks during the 
+familiarisation period. This was possible except for one instance 
+(Simone & Theo) where we had to limit the period to two weeks due to 
+the household’s scheduling constraints. Participants were encouraged to 
+calibrate the AI during this period and use the features introduced in the 
+training as they saw fit. To maintain their participation and ensure there 
+were no technical issues, the research team held 15-minute online 
+check-ins with each household weekly. The check-ins were held with 
+one household member to maintain a flexible approach. Thus, through 
+the check-ins and the training, our aim was to support participants to 
+understand Squid’s design rationale and embed it in their heating 
+practices.
+5.3.2. Phase 2: experiencing and mitigating cyber attacks
+Following the familiarisation phase, we visited again the households 
+and trained them in the cybersecurity intervention. The 30-minute 
+training aimed to support participants in using the helper tool to di­
+agnose and adequately act upon an attack on the AI. A live cyber-attack 
+was performed on Squid, in front of them, allowing us to contextualise 
+the training to the real experience of an attack. The training focused on 
+A1 as an exemplar (detailed in 4.1), while we ensured participants were 
+aware that other attacks could manifest in different ways.
+Thus, using the helper tool during the training, participants were 
+supported to recognise the cyber-attack indicators and use Squid to di­
+agnose, as well as mitigate, the attack as recommended by the helper 
+tool. We paid attention to supporting participants to associate the 
+questions posed by the helper tool to Squid’s explainable AI features. 
+The helper tool was also used as if the attack was retroactive, reflecting 
+that cyber-attacks could occur when participants were not at home. 
+Since A1 required the resetting of an infected profile, participants were 
+guided on how to accurately identify which heating profile had been 
+affected (through the notifications-log page), reset it (through the pro­
+files page), and retrain it by using the side panel. Table 5 summarises the 
+training content and tasks the participants engaged in.
+This second research phase lasted four weeks for all households. 
+During this period, households experienced two simulated cyber-attacks 
+for each attack type (six attacks in total), usually timed to occur when 
+participants reported being most at home. We note that the order of the 
+attack types was randomised within certain constraints. These included 
+a technical requirement for A3 to happen for all households at the same 
+time, and knock-on implications of having different start dates for each 
+household as we strived to maintain at least one day between each A1/2 
+attacks.
+5.4. Data collection
+At the start of phase 2, a semi-structured interview was carried out 
+with all household members to get a baseline understanding of how 
+Squid was being used. The dynamics arising from participants’ use of 
+Squid offered valuable insights to our interpretation of how they later 
+engaged with Squid’s cybersecurity intervention. We also collected in­
+formation about the times household members were most likely at home 
+ensuring we could time the cyber-attacks to when they would be most 
+noticed. The interview questions centred on (i) participants’ under­
+standing of Squid’s AI and its relevance to how they made heating de­
+cisions; (ii) their understanding and use of Squid’s features; (iii) the 
+times of day they used Squid and (iv) who used Squid the most and why, 
+if the household included more than one adult.
+During phase 2, a range of data were collected to capture what 
+participants did during the one-month period the cyber-attacks 
+occurred. Due to the longer-term nature of the study, there were con­
+cerns around participants forgetting key events and actions, making it 
+important to include methods that could prompt their memory in the 
+final interview. We also wanted to ensure we could capture behaviour- 
+related data alongside participants’ reported experiences, which led us 
+to follow a mixed method approach. This data included:
+• Fieldnotes generated from the 15-minute weekly online check-ins 
+that continued during phase 2 with each household.
+• Online diary entries kept by participants after each perceived attack 
+answering contextual prompts about it (who was present, what they 
+perceived, if the helper tool was intuitive, how they felt).
+• Logs from the helper tool recording when it was accessed, and 
+which paths participants followed.
+Table 4 
+Summary of field study.
+Phase 1: Familiarisation 
+with Squid (3 weeks)
+Phase 2: Using the 
+cybersecurity intervention (4 
+weeks)
+Engagement with 
+household
+One house visit (install 
+technology) 
+Training on how to use 
+Squid to heat the focal room 
+Weekly online check-ins
+Two house visits (uninstall 
+technology) 
+Training on how to use Squid to 
+use the cybersecurity 
+intervention 
+Weekly online check-ins
+Data collection
+One interview 
+Weekly fieldnotes 
+Squid interaction logs
+Two interviews 
+Weekly fieldnotes 
+Diaries 
+Squid interaction logs, helper 
+tool logs
+Table 5 
+Training content and approach.
+Training aim
+Interaction with 
+Squid
+Training activity
+Learn how to access 
+the helper tool
+n.a
+Opening the helper tool in their 
+mobile phone
+Learn how to notice a 
+live attack
+n.a
+Use senses to detect the smart 
+valve buzzing and the colder room 
+temperature
+Learn how to notice a 
+retroactive attack
+Access the profile 
+page
+Perform a check of the gauge
+Learn how to 
+interpret the helper 
+tool questions
+Features as suggested 
+by the helper tool
+Perform checks using Squid’s 
+features
+Learn how to reset 
+the infected profile
+Notifications page 
+and Profile page
+Identify the name of the infected 
+profile from the log and select the 
+correct profile to reset under the 
+profiles page
+Learn to retrain the 
+profile
+Side panel
+Use the side panel to input the 
+preferred temperature
+A. Vasalou et al.                                                                                                                                                                                                                                
+Computers & Security 148 (2025) 104112 
+9 

@@ -1,0 +1,19 @@
+{
+  "ngay_du_lieu": "2019-01-01",
+  "seeds": [
+    10,
+    20,
+    30,
+    42,
+    123
+  ],
+  "so_lan_chay": 5,
+  "profile_bi_tan_cong": "Profile_4",
+  "a1_so_mau_gia": 40,
+  "a2_so_mau_gia": 120,
+  "a3_so_moc_can_thiep": 10,
+  "a3_he_so_gia": 3.0,
+  "nhiet_do_gia_min": 7.5,
+  "nhiet_do_gia_max": 10.0,
+  "ghi_chu": "Gia dien Octopus 2019; thao tac nguoi dung va thong so tan cong do nhom mo phong. A3 la kich ban co dinh, khong co tham so ngau nhien."
+}
